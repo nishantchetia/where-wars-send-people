@@ -1,0 +1,1822 @@
+year,conflict_id,side_a,side_b,organization,location,region,deaths_low,deaths_best,deaths_high
+1989,4854,"Beni Halba Baggara, Salamat Baggara",Fur,communal identity groups,Sudan,Africa,2000,2000,2400
+1989,4902,Hindus (India),Muslims (India),communal identity groups,India,Asia,441,441,441
+1989,4846,EPRLF,LTTE,formally organized groups,Sri Lanka,Asia,225,225,247
+1989,4894,Mauritanian,Senegalese,communal identity groups,"Mauritania, Senegal",Africa,221,221,637
+1989,4771,Amal,Hezbollah,formally organized groups,Lebanon,Middle East,213,213,245
+1989,4711,Hizb-i Islami-yi Afghanistan,Jam'iyyat-i Islami-yi Afghanistan,formally organized groups,Afghanistan,Asia,167,167,511
+1989,4841,Supporters of IFP,Supporters of UDF,supporters of parties or other organizations,South Africa,Africa,161,161,321
+1989,10676,Assamese,Bodo,communal identity groups,India,Asia,121,121,152
+1989,4899,Meskhetian Turk,Uzbek,communal identity groups,Russia (Soviet Union),Europe,0,97,97
+1989,4707,Harakat-i Inqilab-i Islami-yi Afghanistan,Ittihad-i Islami Bara-yi Azadi-yi Afghanistan,formally organized groups,Afghanistan,Asia,70,70,80
+1989,10621,Mohajir,Sindhi,communal identity groups,Pakistan,Asia,67,67,67
+1989,4774,Forces of Michel Aoun,Lebanese Forces,formally organized groups,Lebanon,Middle East,56,66,75
+1989,4840,Supporters of ANC,Supporters of IFP,supporters of parties or other organizations,South Africa,Africa,65,65,66
+1989,4928,Dassanetch,"Nyangatom , Toposa",communal identity groups,Kenya,Africa,60,60,60
+1989,4847,LTTE,PLOTE,formally organized groups,Sri Lanka,Asia,51,51,53
+1989,10620,Mohajir,Pashtun,communal identity groups,Pakistan,Asia,45,47,47
+1989,4809,Armenian,Azeri,communal identity groups,Russia (Soviet Union),Europe,0,42,42
+1989,4911,Forces of Michel Aoun,PSP,formally organized groups,Lebanon,Middle East,31,31,32
+1989,11484,Muslims (Sri Lanka),Tamil,communal identity groups,Sri Lanka,Asia,25,25,25
+1990,4902,Hindus (India),Muslims (India),communal identity groups,India,Asia,1878,1878,2215
+1990,4840,Supporters of ANC,Supporters of IFP,supporters of parties or other organizations,South Africa,Africa,899,899,1366
+1990,4774,Forces of Michel Aoun,Lebanese Forces,formally organized groups,Lebanon,Middle East,714,786,1034
+1990,4841,Supporters of IFP,Supporters of UDF,supporters of parties or other organizations,South Africa,Africa,312,312,425
+1990,4771,Amal,Hezbollah,formally organized groups,Lebanon,Middle East,244,271,286
+1990,10621,Mohajir,Sindhi,communal identity groups,Pakistan,Asia,252,252,252
+1990,4785,MTA,UWSA,formally organized groups,Myanmar (Burma),Asia,102,234,266
+1990,4900,Kyrgyz,Uzbek,communal identity groups,Russia (Soviet Union),Europe,171,171,171
+1990,4772,Fatah,Fatah Revolutionary Council,formally organized groups,Lebanon,Middle East,78,78,83
+1990,4816,Abgal clan (Hawiye),Galgalo,communal identity groups,Somalia,Africa,50,50,150
+1990,4847,LTTE,PLOTE,formally organized groups,Sri Lanka,Asia,50,50,50
+1990,4775,INPFL,NPFL,formally organized groups,Liberia,Africa,45,45,102
+1990,4729,Cali Cartel,Medellín Cartel,formally organized groups,Colombia,Americas,41,41,46
+1990,4711,Hizb-i Islami-yi Afghanistan,Jam'iyyat-i Islami-yi Afghanistan,formally organized groups,Afghanistan,Asia,36,36,36
+1990,4886,Pari,Toposa,communal identity groups,Sudan,Africa,35,35,35
+1990,4838,Supporters of ANC,Supporters of AZAPO,supporters of parties or other organizations,South Africa,Africa,32,32,41
+1990,10631,Jatoi,Meher,communal identity groups,Pakistan,Asia,28,28,28
+1990,4809,Armenian,Azeri,communal identity groups,Russia (Soviet Union),Europe,27,27,187
+1990,10691,Supporters of MQM,Supporters of PPP,supporters of parties or other organizations,Pakistan,Asia,26,26,26
+1991,4857,SPLM/A,SSDF,formally organized groups,Sudan,Africa,1002,1002,1002
+1991,4840,Supporters of ANC,Supporters of IFP,supporters of parties or other organizations,South Africa,Africa,612,615,953
+1991,4785,MTA,UWSA,formally organized groups,"Myanmar (Burma), Thailand",Asia,357,357,357
+1991,4895,Christians (Nigeria),Muslims (Nigeria),communal identity groups,Nigeria,Africa,300,350,550
+1991,4777,NPFL,ULIMO,formally organized groups,"Liberia, Sierra Leone",Africa,313,313,313
+1991,4711,Hizb-i Islami-yi Afghanistan,Jam'iyyat-i Islami-yi Afghanistan,formally organized groups,Afghanistan,Asia,200,200,200
+1991,4873,Republic of Croatia,SAO Krajina,formally organized groups,Serbia (Yugoslavia),Europe,161,189,189
+1991,4902,Hindus (India),Muslims (India),communal identity groups,India,Asia,96,96,162
+1991,4611,Dizi,Suri,communal identity groups,Ethiopia,Africa,91,91,91
+1991,4783,Naparama,Renamo,formally organized groups,Mozambique,Africa,88,88,119
+1991,4812,Republic of Georgia,Republic of South Ossetia,formally organized groups,Russia (Soviet Union),Europe,87,87,93
+1991,4872,Republic of Croatia,"SAO Eastern Slavonia, Baranja and Western Symria",formally organized groups,Serbia (Yugoslavia),Europe,83,83,88
+1991,4710,Hizb-i Islami-yi Afghanistan,Jamiat-ul-Dawa,formally organized groups,Afghanistan,Asia,51,51,51
+1991,4927,Ari,Mursi,communal identity groups,Ethiopia,Africa,51,51,51
+1991,4724,Banya,"Foulbe, Hausa",communal identity groups,Cameroon,Africa,9,50,100
+1991,13440,MRTA,Sendero Luminoso,formally organized groups,Peru,Americas,50,50,50
+1991,4898,Supporters of Jean-Bertrand Aristide,Supporters of Roger Lafontant,supporters of parties or other organizations,Haiti,Americas,37,40,50
+1991,4845,Lagunya,Webta,formally organized groups,South Africa,Africa,31,31,58
+1991,4862,Moba,Chakosi,communal identity groups,Togo,Africa,31,31,31
+1991,4749,Gonja,"Konkomba, Nawuri",communal identity groups,Ghana,Africa,30,30,52
+1991,4795,Jukun,Tiv,communal identity groups,Nigeria,Africa,30,30,1050
+1991,4739,Amhara,Oromo,communal identity groups,Ethiopia,Africa,25,25,61
+1992,4827,Republic of Somaliland,SNM - 'Calan cas',formally organized groups,Somalia,Africa,2500,2500,2500
+1992,4871,Republic of Bosnia-Herzegovina,Serbian Republic of Bosnia-Herzegovina,formally organized groups,Serbia (Yugoslavia),Europe,1045,1090,1092
+1992,4857,SPLM/A,SSDF,formally organized groups,Sudan,Africa,1001,1001,1001
+1992,4840,Supporters of ANC,Supporters of IFP,supporters of parties or other organizations,South Africa,Africa,649,649,808
+1992,4831,AIAI,SSDF,formally organized groups,Somalia,Africa,625,625,625
+1992,4889,Atyap,Hausa,communal identity groups,Nigeria,Africa,547,582,1925
+1992,4874,Republic of Croatia,Serbian Republic of Krajina,formally organized groups,Serbia (Yugoslavia),Europe,507,523,525
+1992,4902,Hindus (India),Muslims (India),communal identity groups,India,Asia,451,462,1053
+1992,4995,PFT,UTO,formally organized groups,Tajikistan,Asia,408,408,544
+1992,4597,Borana,"Gabra, Garre",communal identity groups,Ethiopia,Africa,381,381,381
+1992,4740,Arbore,Borana,communal identity groups,Ethiopia,Africa,317,317,317
+1992,4830,SPM,SPM/SNA,formally organized groups,Somalia,Africa,300,300,300
+1992,4756,Dereiat,al-Shaman,communal identity groups,Iraq,Middle East,266,266,266
+1992,4703,Toposa,Turkana,communal identity groups,Sudan,Africa,200,200,200
+1992,4895,Christians (Nigeria),Muslims (Nigeria),communal identity groups,Nigeria,Africa,4,200,200
+1992,4746,Rer Liban subclan of Habr Awal (Issaq),Rer Samatar subclan of Habr Awal (Issaq),communal identity groups,Ethiopia,Africa,100,100,100
+1992,4795,Jukun,Tiv,communal identity groups,Nigeria,Africa,100,100,1050
+1992,4714,Jam'iyyat-i Islami-yi Afghanistan,Junbish-i Milli-yi Islami,formally organized groups,Afghanistan,Asia,90,90,90
+1992,4763,Kalenjin,Luhya,communal identity groups,Kenya,Africa,69,69,69
+1992,4749,Gonja,"Konkomba, Nawuri",communal identity groups,Ghana,Africa,63,63,80
+1992,4801,Ogoni,Okrika (Ijaw),communal identity groups,Nigeria,Africa,60,60,60
+1992,4828,SNF,USC/SNA,formally organized groups,Somalia,Africa,60,60,60
+1992,4777,NPFL,ULIMO,formally organized groups,Liberia,Africa,55,55,1555
+1992,4741,Borana,Degodia,communal identity groups,Ethiopia,Africa,51,51,51
+1992,4910,PKK,PUK,formally organized groups,Iraq,Middle East,50,50,50
+1992,10698,Khadadkhel,Oatizai,communal identity groups,Pakistan,Asia,50,50,50
+1992,4656,Kalenjin,Kikuyu,communal identity groups,Kenya,Africa,42,42,90
+1992,4764,Kalenjin,"Kisii, Luo",communal identity groups,Kenya,Africa,40,40,40
+1992,4856,SPLM/A,SPLM/A - WN,formally organized groups,Sudan,Africa,40,40,100
+1992,4773,Hezbollah,SLA,formally organized groups,Lebanon,Middle East,30,30,36
+1992,4757,IMK,PUK,formally organized groups,Iraq,Middle East,29,29,29
+1992,4725,Choa Arab,Kotoko,communal identity groups,Cameroon,Africa,25,25,110
+1993,9268,Hutu,Tutsi,communal identity groups,Burundi,Africa,3937,4082,17374
+1993,4735,Banyarwanda,"Hunde, Nyanga",communal identity groups,DR Congo (Zaire),Africa,300,3000,6000
+1993,4857,SPLM/A,SSDF,formally organized groups,Sudan,Africa,2732,2732,3731
+1993,4786,Adoni,Ogoni,communal identity groups,Nigeria,Africa,1085,1085,1085
+1993,4851,Jikany Nuer,Lou Nuer,communal identity groups,Sudan,Africa,1001,1001,1001
+1993,4840,Supporters of ANC,Supporters of IFP,supporters of parties or other organizations,South Africa,Africa,612,612,887
+1993,4754,Kuki,Naga,communal identity groups,India,Asia,211,211,383
+1993,4834,SSDF,USC/SNA,formally organized groups,Somalia,Africa,200,200,200
+1993,4830,SPM,SPM/SNA,formally organized groups,Somalia,Africa,184,184,249
+1993,4613,Nyangatom,Turkana,communal identity groups,Kenya,Africa,157,157,157
+1993,14003,Meitei,Pangal,communal identity groups,India,Asia,129,129,144
+1993,4757,IMK,PUK,formally organized groups,Iraq,Middle East,122,122,164
+1993,4856,SPLM/A,SPLM/A - WN,formally organized groups,Sudan,Africa,114,114,114
+1993,4734,Hunde,Hutu,communal identity groups,DR Congo (Zaire),Africa,109,109,109
+1993,4848,Awlad Omran clan (Misseriya),Awlad al-Zuid clan (Misseriya),communal identity groups,Sudan,Africa,108,108,108
+1993,4983,RUF,ULIMO,formally organized groups,Liberia,Africa,99,99,99
+1993,4801,Ogoni,Okrika (Ijaw),communal identity groups,Nigeria,Africa,90,90,95
+1993,4753,Hizbul-Mujahideen,JKLF,formally organized groups,India,Asia,75,75,75
+1993,4611,Dizi,Suri,communal identity groups,Ethiopia,Africa,62,62,62
+1993,4766,Kikuyu,Maasai,communal identity groups,Kenya,Africa,52,60,60
+1993,4855,SPLM/A,SPLM/A - AH,formally organized groups,Sudan,Africa,55,55,55
+1993,4725,Choa Arab,Kotoko,communal identity groups,Cameroon,Africa,32,47,69
+1993,4730,Medellín Cartel,PEPES,formally organized groups,Colombia,Americas,45,45,45
+1993,4905,Christians (Philippines),Muslims (Philippines),communal identity groups,Philippines,Asia,43,43,58
+1993,4828,SNF,USC/SNA,formally organized groups,Somalia,Africa,39,39,39
+1993,4656,Kalenjin,Kikuyu,communal identity groups,Kenya,Africa,12,35,35
+1993,10699,Supporters of Yousaf Ali Khan Magsi,Supporters of Zulfikar Ali Khan Magsi,supporters of parties or other organizations,Pakistan,Asia,33,33,33
+1993,4825,Habar Gidir clan (Hawiye),Marehan subclan (Darod),communal identity groups,Somalia,Africa,30,30,30
+1993,4837,ANC - 'Greens',ANC - 'Reds',formally organized groups,South Africa,Africa,30,30,41
+1993,4720,BCP,PBCP,formally organized groups,Bangladesh,Asia,27,27,30
+1993,4763,Kalenjin,Luhya,communal identity groups,Kenya,Africa,27,27,27
+1993,4782,Garcia,Peña Rojas,communal identity groups,Mexico,Americas,27,27,27
+1993,4773,Hezbollah,SLA,formally organized groups,Lebanon,Middle East,19,26,28
+1993,4842,Mangweni,Mgodini,communal identity groups,South Africa,Africa,26,26,26
+1994,4750,"Dagomba, Gonja, Nanumba",Konkomba,communal identity groups,Ghana,Africa,1004,2004,10024
+1994,4758,KDP,PUK,formally organized groups,Iraq,Middle East,646,646,944
+1994,4840,Supporters of ANC,Supporters of IFP,supporters of parties or other organizations,South Africa,Africa,422,422,551
+1994,4822,Forces of Abdurahman Ahmed Ali 'Tur',Republic of Somaliland,formally organized groups,Somalia,Africa,320,320,320
+1994,4779,ULIMO - J,ULIMO - K,formally organized groups,"Liberia, Sierra Leone",Africa,303,303,423
+1994,4776,LPC,NPFL,formally organized groups,Liberia,Africa,191,192,192
+1994,4810,Chechen Republic of Ichkeria,Forces of Ruslan Labazanov,formally organized groups,Russia (Soviet Union),Europe,180,180,300
+1994,4857,SPLM/A,SSDF,formally organized groups,Sudan,Africa,150,150,150
+1994,4735,Banyarwanda,"Hunde, Nyanga",communal identity groups,DR Congo (Zaire),Africa,146,146,4000
+1994,13607,Sabaneta - Pavilion I gang,Sabaneta - Re-education sector gang,formally organized groups,Venezuela,Americas,127,127,127
+1994,9268,Hutu,Tutsi,communal identity groups,Burundi,Africa,107,107,393
+1994,4805,MQM,MQM-H,formally organized groups,Pakistan,Asia,87,87,87
+1994,4713,Hizb-i Islami-yi Afghanistan,Taleban,formally organized groups,Afghanistan,Asia,16,66,66
+1994,4811,Chechen Republic of Ichkeria,Provisional Council of the Chechen Republic,formally organized groups,Russia (Soviet Union),Europe,64,64,70
+1994,4757,IMK,PUK,formally organized groups,Iraq,Middle East,62,62,62
+1994,4773,Hezbollah,SLA,formally organized groups,Lebanon,Middle East,48,48,49
+1994,4754,Kuki,Naga,communal identity groups,India,Asia,41,41,41
+1994,4824,Habar Gidir clan (Hawiye),Xawaadle clan (Hawiye),communal identity groups,Somalia,Africa,38,38,40
+1994,4839,CATA,Codeta,formally organized groups,South Africa,Africa,35,35,35
+1994,4725,Choa Arab,Kotoko,communal identity groups,Cameroon,Africa,30,34,34
+1994,4780,"ARLA, FIAA, FPLA",MPA,formally organized groups,Mali,Africa,30,30,30
+1994,4799,Ndoki,Ogoni,communal identity groups,Nigeria,Africa,20,30,30
+1994,4830,SPM,SPM/SNA,formally organized groups,Somalia,Africa,28,30,77
+1994,4906,Supporters of PA,Supporters of UNP,supporters of parties or other organizations,Sri Lanka,Asia,29,29,29
+1994,4601,Comando Vermelho,Terceiro Comando,formally organized groups,Brazil,Americas,28,28,28
+1994,4656,Kalenjin,Kikuyu,communal identity groups,Kenya,Africa,28,28,46
+1994,4712,Hizb-i Islami-yi Afghanistan,Junbish-i Milli-yi Islami,formally organized groups,Afghanistan,Asia,27,27,27
+1994,4709,Hizb-i Islami-yi Afghanistan,Hizb-i Wahdat,formally organized groups,Afghanistan,Asia,25,25,25
+1995,4785,MTA,UWSA,formally organized groups,Myanmar (Burma),Asia,1042,1042,1542
+1995,4745,Gedeo,Guji,communal identity groups,Ethiopia,Africa,1000,1000,1000
+1995,4734,Hunde,Hutu,communal identity groups,DR Congo (Zaire),Africa,465,465,465
+1995,4759,KDP,PKK,formally organized groups,Iraq,Middle East,338,338,694
+1995,4758,KDP,PUK,formally organized groups,Iraq,Middle East,330,330,330
+1995,4750,"Dagomba, Gonja, Nanumba",Konkomba,communal identity groups,Ghana,Africa,155,155,172
+1995,4822,Forces of Abdurahman Ahmed Ali 'Tur',Republic of Somaliland,formally organized groups,"Djibouti, Somalia",Africa,145,145,337
+1995,4840,Supporters of ANC,Supporters of IFP,supporters of parties or other organizations,South Africa,Africa,143,143,175
+1995,4833,RRA,USC/SNA,formally organized groups,Somalia,Africa,103,103,378
+1995,4754,Kuki,Naga,communal identity groups,India,Asia,74,74,74
+1995,4860,SPLM/A,WNBF,formally organized groups,Sudan,Africa,64,64,64
+1995,4719,AIS,GIA,formally organized groups,Algeria,Africa,51,51,64
+1995,4776,LPC,NPFL,formally organized groups,"Ivory Coast, Liberia",Africa,50,50,218
+1995,4836,USC/SNA,USC-PM,formally organized groups,Somalia,Africa,46,46,46
+1995,4704,Pokot,Turkana,communal identity groups,Kenya,Africa,44,44,44
+1995,4713,Hizb-i Islami-yi Afghanistan,Taleban,formally organized groups,Afghanistan,Asia,42,42,202
+1995,4805,MQM,MQM-H,formally organized groups,Pakistan,Asia,42,42,45
+1995,4601,Comando Vermelho,Terceiro Comando,formally organized groups,Brazil,Americas,40,40,40
+1995,4984,Kamajors,RUF,formally organized groups,Sierra Leone,Africa,40,40,40
+1995,10072,Forces of Sayed Mansur Naderi,Hizb-i Islami-yi Afghanistan,formally organized groups,Afghanistan,Asia,40,40,40
+1995,4662,LRA,SPLM/A,formally organized groups,Sudan,Africa,36,36,36
+1995,4773,Hezbollah,SLA,formally organized groups,Lebanon,Middle East,36,36,43
+1995,4825,Habar Gidir clan (Hawiye),Marehan subclan (Darod),communal identity groups,Somalia,Africa,31,31,54
+1995,4835,USC/SNA,USC/SNA - OA,formally organized groups,Somalia,Africa,31,31,34
+1995,9268,Hutu,Tutsi,communal identity groups,Burundi,Africa,31,31,31
+1995,4716,Jam'iyyat-i Islami-yi Afghanistan,Shura-yi Nazar-i Shomali,formally organized groups,Afghanistan,Asia,25,25,25
+1995,4726,Hells Angels,Rock Machine,formally organized groups,"Canada, Mexico",Americas,25,25,25
+1996,4778,"NPFL, ULIMO - K","AFL, LPC, ULIMO - J",formally organized groups,Liberia,Africa,347,2000,3000
+1996,4835,USC/SNA,USC/SNA - OA,formally organized groups,Somalia,Africa,360,361,407
+1996,4712,Hizb-i Islami-yi Afghanistan,Junbish-i Milli-yi Islami,formally organized groups,Afghanistan,Asia,20,200,200
+1996,4752,Bodo,Santhal,communal identity groups,India,Asia,185,185,216
+1996,4853,Rizeigat Abbala,Zaghawa,communal identity groups,Sudan,Africa,166,166,206
+1996,4662,LRA,SPLM/A,formally organized groups,Sudan,Africa,152,152,152
+1996,4758,KDP,PUK,formally organized groups,Iraq,Middle East,130,130,265
+1996,4734,Hunde,Hutu,communal identity groups,DR Congo (Zaire),Africa,119,119,1326
+1996,4833,RRA,USC/SNA,formally organized groups,Somalia,Africa,104,104,420
+1996,4715,Jam'iyyat-i Islami-yi Afghanistan,Mahaz-i Milli-yi Islami-yi Afghanistan,formally organized groups,Afghanistan,Asia,100,100,100
+1996,4796,Fulani,Karimjo,communal identity groups,Nigeria,Africa,40,80,80
+1996,4839,CATA,Codeta,formally organized groups,South Africa,Africa,71,71,71
+1996,4612,DKBA,KNU,formally organized groups,"Myanmar (Burma), Thailand",Asia,66,66,93
+1996,4840,Supporters of ANC,Supporters of IFP,supporters of parties or other organizations,South Africa,Africa,54,55,156
+1996,4926,Samburu,Turkana,communal identity groups,Kenya,Africa,54,54,54
+1996,4770,"Pokot, Samburu",Turkana,communal identity groups,Kenya,Africa,51,51,51
+1996,4860,SPLM/A,WNBF,formally organized groups,Sudan,Africa,49,49,49
+1996,4733,AFDL,Mayi Mayi,formally organized groups,DR Congo (Zaire),Africa,48,48,48
+1996,9268,Hutu,Tutsi,communal identity groups,"Burundi, Rwanda",Africa,46,46,46
+1996,4930,Samburu,Somali,communal identity groups,Kenya,Africa,40,40,40
+1996,4813,Abdalle subclan of Habar Awal clan (Isaaq),Aidagalla subclan of Habar Garhadjis clan (Isaaq),communal identity groups,Somalia,Africa,34,34,34
+1996,4844,Supporters of NUM,Supporters of Uwusa,supporters of parties or other organizations,South Africa,Africa,30,30,60
+1996,4901,Taleban - Ali Dad faction,Taleban - Mola Khel faction,formally organized groups,Afghanistan,Asia,30,30,30
+1996,4708,Hizb-i Wahdat,Hizb-i Wahdat - Akbari faction,formally organized groups,Afghanistan,Asia,25,25,25
+1997,4914,CNDD,Palipehutu-FNL,formally organized groups,Burundi,Africa,1024,1024,1324
+1997,4643,Ijaw,Itsekiri,communal identity groups,Nigeria,Africa,418,418,418
+1997,4755,Dayak,Madurese,communal identity groups,Indonesia,Asia,361,361,374
+1997,4719,AIS,GIA,formally organized groups,Algeria,Africa,250,250,250
+1997,4759,KDP,PKK,formally organized groups,Iraq,Middle East,229,229,269
+1997,4859,SPLM/A,UNRF II,formally organized groups,Sudan,Africa,210,210,210
+1997,4857,SPLM/A,SSDF,formally organized groups,Sudan,Africa,200,200,200
+1997,4932,Forces of General Morgan,Forces of Omar Jess,formally organized groups,Somalia,Africa,188,188,188
+1997,4792,Ife,Modakeke,communal identity groups,Nigeria,Africa,144,144,144
+1997,4908,Kuki,Paite,communal identity groups,India,Asia,136,136,297
+1997,4732,AFDL,ALiR,formally organized groups,DR Congo (Zaire),Africa,120,120,120
+1997,4662,LRA,SPLM/A,formally organized groups,Sudan,Africa,100,100,100
+1997,4860,SPLM/A,WNBF,formally organized groups,Sudan,Africa,100,100,100
+1997,4949,Dassanetch,Gabra,communal identity groups,Kenya,Africa,100,100,100
+1997,4758,KDP,PUK,formally organized groups,Iraq,Middle East,99,99,103
+1997,9268,Hutu,Tutsi,communal identity groups,Rwanda,Africa,81,81,81
+1997,4805,MQM,MQM-H,formally organized groups,Pakistan,Asia,73,73,73
+1997,4754,Kuki,Naga,communal identity groups,India,Asia,70,70,72
+1997,4765,Kisii,Maasai,communal identity groups,Kenya,Africa,57,57,62
+1997,4586,AUC,FARC,formally organized groups,Colombia,Americas,46,46,72
+1997,4833,RRA,USC/SNA,formally organized groups,Somalia,Africa,41,41,159
+1997,4835,USC/SNA,USC/SNA - OA,formally organized groups,Somalia,Africa,39,39,42
+1997,4850,Dinka,Nuer,communal identity groups,Sudan,Africa,35,35,35
+1997,4601,Comando Vermelho,Terceiro Comando,formally organized groups,Brazil,Americas,34,34,34
+1997,4781,Fulani,Tuareg,communal identity groups,"Mali, Niger",Africa,34,34,34
+1997,4733,AFDL,Mayi Mayi,formally organized groups,DR Congo (Zaire),Africa,33,33,33
+1997,13514,El Dorado long-term inmates,Former Sabaneta inmates,communal identity groups,Venezuela,Americas,30,30,30
+1997,4672,Dassanetch,Turkana,communal identity groups,Kenya,Africa,28,28,28
+1997,4748,Republic of Abkhazia,White Legion,formally organized groups,Georgia,Europe,26,26,36
+1998,4745,Gedeo,Guji,communal identity groups,Ethiopia,Africa,140,700,700
+1998,5002,"Bafulero, Bavira",Banyamulenge,communal identity groups,DR Congo (Zaire),Africa,250,250,250
+1998,4861,SSDF,SSUM/A,formally organized groups,Sudan,Africa,249,249,251
+1998,4932,Forces of General Morgan,Forces of Omar Jess,formally organized groups,Somalia,Africa,214,240,251
+1998,4741,Borana,Degodia,communal identity groups,"Ethiopia, Kenya",Africa,225,225,362
+1998,4586,AUC,FARC,formally organized groups,Colombia,Americas,136,136,342
+1998,4869,Karimojong,Pokot,communal identity groups,Uganda,Africa,134,134,134
+1998,4656,Kalenjin,Kikuyu,communal identity groups,Kenya,Africa,127,127,127
+1998,10066,Hizb-i Wahdat,Junbish-i Milli-yi Islami,formally organized groups,Afghanistan,Asia,101,101,101
+1998,4852,Masalit,Rizeigat Abbala,communal identity groups,Sudan,Africa,100,100,100
+1998,4752,Bodo,Santhal,communal identity groups,India,Asia,94,94,119
+1998,4612,DKBA,KNU,formally organized groups,Myanmar (Burma),Asia,86,86,96
+1998,4833,RRA,USC/SNA,formally organized groups,Somalia,Africa,72,72,108
+1998,4717,GIA - El Ahd Battalion,GIA - El Khadra Battalion,formally organized groups,Algeria,Africa,62,62,62
+1998,4637,Hausa,Yoruba,communal identity groups,Nigeria,Africa,60,60,100
+1998,4662,LRA,SPLM/A,formally organized groups,Sudan,Africa,58,58,58
+1998,4718,GIA - El Forkane,GIA - El Khadra Battalion,formally organized groups,Algeria,Africa,56,56,56
+1998,4728,AUC,ELN,formally organized groups,Colombia,Americas,53,53,53
+1998,4723,Bafanji,Balikumbat,communal identity groups,Cameroon,Africa,51,51,60
+1998,4793,Ijaw,Ilaje,communal identity groups,Nigeria,Africa,50,50,50
+1998,4896,Bini,Urhobo,communal identity groups,Nigeria,Africa,50,50,50
+1998,5000,"ALiR, Mayi Mayi",RCD,formally organized groups,DR Congo (Zaire),Africa,19,47,356
+1998,4731,MPA/Republic of Anjouan,MPA - SOC,formally organized groups,Comoros,Africa,40,40,60
+1998,15660,Pasal,Yukap,communal identity groups,Papua New Guinea,Asia,40,40,40
+1998,4754,Kuki,Naga,communal identity groups,India,Asia,39,39,39
+1998,4747,"Forest Brothers, White Legion",Republic of Abkhazia,formally organized groups,Georgia,Europe,38,38,38
+1998,4805,MQM,MQM-H,formally organized groups,Pakistan,Asia,38,38,66
+1998,4768,Nandi,Pokot,communal identity groups,Kenya,Africa,35,35,35
+1998,4792,Ife,Modakeke,communal identity groups,Nigeria,Africa,34,34,40
+1998,4802,Igbo,Tiv,communal identity groups,Nigeria,Africa,32,32,32
+1998,4773,Hezbollah,SLA,formally organized groups,Lebanon,Middle East,31,31,33
+1998,4794,Ijaw,Urhobo,communal identity groups,Nigeria,Africa,30,30,30
+1998,4808,Hadji Faizal Abdulkarim,Hadji Masir Ahalul,communal identity groups,Philippines,Asia,30,30,30
+1998,4689,Mayi Mayi,RCD,formally organized groups,DR Congo (Zaire),Africa,29,29,32
+1998,4843,Supporters of ANC,Supporters of UDM,supporters of parties or other organizations,South Africa,Africa,29,29,124
+1998,4726,Hells Angels,Rock Machine,formally organized groups,Canada,Americas,27,27,27
+1998,4643,Ijaw,Itsekiri,communal identity groups,Nigeria,Africa,25,25,36
+1998,4719,AIS,GIA,formally organized groups,Algeria,Africa,25,25,25
+1999,4638,Hema,Lendu,communal identity groups,DR Congo (Zaire),Africa,1405,1405,6405
+1999,4903,Christians (Indonesia),Muslims (Indonesia),communal identity groups,Indonesia,Asia,653,1120,1509
+1999,4803,Aguleri,Umuleri,communal identity groups,Nigeria,Africa,97,420,420
+1999,4864,Bokora Karimojong,Matheniko Karimojong,communal identity groups,Uganda,Africa,352,352,572
+1999,4852,Masalit,Rizeigat Abbala,communal identity groups,"Chad, Sudan",Africa,300,300,380
+1999,4861,SSDF,SSUM/A,formally organized groups,Sudan,Africa,241,241,243
+1999,4586,AUC,FARC,formally organized groups,Colombia,Americas,173,173,254
+1999,4929,"Dayak, Malay (Indonesia)",Madurese,communal identity groups,Indonesia,Asia,172,172,209
+1999,4704,Pokot,Turkana,communal identity groups,Kenya,Africa,89,150,150
+1999,4643,Ijaw,Itsekiri,communal identity groups,Nigeria,Africa,120,120,200
+1999,4689,Mayi Mayi,RCD,formally organized groups,DR Congo (Zaire),Africa,118,118,190
+1999,4821,Forces of Hussein Ali Ahmed,USC/SSA,formally organized groups,Somalia,Africa,113,113,116
+1999,4833,RRA,USC/SNA,formally organized groups,Somalia,Africa,94,107,204
+1999,4789,Fulani,Wurukum,communal identity groups,Nigeria,Africa,100,100,100
+1999,4791,Hausa,Ninzam,communal identity groups,Nigeria,Africa,100,100,100
+1999,4637,Hausa,Yoruba,communal identity groups,Nigeria,Africa,93,93,133
+1999,5001,"ALiR, CNDD-FDD , Mayi Mayi",RCD,formally organized groups,DR Congo (Zaire),Africa,44,91,91
+1999,4738,Mayi Mayi,RCD-ML,formally organized groups,DR Congo (Zaire),Africa,80,84,173
+1999,4654,Forces of General Morgan,JVA,formally organized groups,Somalia,Africa,78,78,82
+1999,4682,Ogaden clan (Darod),Sheikhal clan (Dir),communal identity groups,Somalia,Africa,70,70,70
+1999,4793,Ijaw,Ilaje,communal identity groups,Nigeria,Africa,70,70,70
+1999,9270,RCD,RCD-ML,formally organized groups,DR Congo (Zaire),Africa,68,68,68
+1999,4904,Akibu,Tonakau,communal identity groups,Papua New Guinea,Asia,60,60,60
+1999,4888,Arab,Kounta,communal identity groups,Mali,Africa,59,59,77
+1999,4829,SNF - MSAB,SNF,formally organized groups,Somalia,Africa,51,51,51
+1999,4956,Oleh (Isoko),Olmoro (Isoko),communal identity groups,Nigeria,Africa,47,47,47
+1999,4651,Jie,Turkana,communal identity groups,Kenya,Africa,40,40,40
+1999,4804,"Ijaw, Urhobo",Itsekiri,communal identity groups,Nigeria,Africa,39,39,39
+1999,4870,Matheniko Karimojong,Pokot,communal identity groups,Uganda,Africa,36,36,36
+1999,4832,DSA,USC/SNA,formally organized groups,Somalia,Africa,35,35,46
+1999,11906,Barriga gang,Sujeirinha gang,formally organized groups,Brazil,Americas,32,32,32
+1999,4819,Abdalle-Aroneh subclan of Abgal clan (Hawiye),Eli-Omar subclan of Abgal clan (Hawiye),communal identity groups,Somalia,Africa,31,31,40
+1999,4927,Ari,Mursi,communal identity groups,Ethiopia,Africa,31,31,41
+1999,4773,Hezbollah,SLA,formally organized groups,Lebanon,Middle East,28,30,30
+1999,13624,Borana,Hamar (Ethiopia),communal identity groups,Ethiopia,Africa,26,26,26
+1999,4800,Eleme,Okrika (Ijaw),communal identity groups,Nigeria,Africa,25,25,30
+2000,4895,Christians (Nigeria),Muslims (Nigeria),communal identity groups,Nigeria,Africa,1348,1853,5211
+2000,9270,RCD,RCD-ML,formally organized groups,DR Congo (Zaire),Africa,789,789,789
+2000,4638,Hema,Lendu,communal identity groups,DR Congo (Zaire),Africa,656,656,656
+2000,4903,Christians (Indonesia),Muslims (Indonesia),communal identity groups,Indonesia,Asia,468,493,493
+2000,4858,SPLM/A,SSUM/A,formally organized groups,Sudan,Africa,390,390,390
+2000,4586,AUC,FARC,formally organized groups,Colombia,Americas,363,367,446
+2000,4931,Bokora Karimojong,"Jie, Matheniko Karimojong, Turkana",communal identity groups,Uganda,Africa,213,213,213
+2000,4672,Dassanetch,Turkana,communal identity groups,Kenya,Africa,142,142,142
+2000,4866,Dodoth,Jie,communal identity groups,Uganda,Africa,135,135,135
+2000,4739,Amhara,Oromo,communal identity groups,Ethiopia,Africa,108,108,108
+2000,4689,Mayi Mayi,RCD,formally organized groups,DR Congo (Zaire),Africa,107,107,107
+2000,4722,"Interahamwe, ex-FAR",Palipehutu-FNL,formally organized groups,Burundi,Africa,100,100,300
+2000,4736,"CNDD-FDD , Mayi Mayi",RCD,formally organized groups,DR Congo (Zaire),Africa,70,98,98
+2000,4910,PKK,PUK,formally organized groups,Iraq,Middle East,92,92,105
+2000,4788,Efik,Ibibio,communal identity groups,Nigeria,Africa,90,90,90
+2000,11361,Tripura Non-Tribal Communities,Tripura Tribal Communities,communal identity groups,India,Asia,85,85,86
+2000,4761,Ajuran,Garre,communal identity groups,"Ethiopia, Kenya",Africa,78,78,90
+2000,4738,Mayi Mayi,RCD-ML,formally organized groups,DR Congo (Zaire),Africa,10,75,75
+2000,4737,RCD-ML,RCD-K-ML,formally organized groups,DR Congo (Zaire),Africa,74,74,92
+2000,11446,BNLF,NLFT,formally organized groups,Bangladesh,Asia,74,74,175
+2000,4727,Khozam,Oulad Rachid,communal identity groups,Chad,Africa,72,72,72
+2000,4743,"Borana, Guji",Garre,communal identity groups,Ethiopia,Africa,72,72,72
+2000,4784,MDA,MDA - LM,formally organized groups,Myanmar (Burma),Asia,70,70,250
+2000,4915,Dodoth,Turkana,communal identity groups,Uganda,Africa,70,70,70
+2000,4742,Borana,Garre,communal identity groups,Ethiopia,Africa,68,68,68
+2000,4741,Borana,Degodia,communal identity groups,Ethiopia,Africa,65,65,65
+2000,4826,Galje'el clan (Hawiye),Xawaadle clan (Hawiye),communal identity groups,Somalia,Africa,60,62,72
+2000,4792,Ife,Modakeke,communal identity groups,Nigeria,Africa,61,61,69
+2000,4865,Bokora Karimojong,"Matheniko Karimojong, Turkana",communal identity groups,Uganda,Africa,60,60,60
+2000,4869,Karimojong,Pokot,communal identity groups,Uganda,Africa,60,60,60
+2000,4635,Hausa,Igbo,communal identity groups,Nigeria,Africa,50,50,450
+2000,4721,Laime,Qaqachaca,communal identity groups,Bolivia,Americas,46,50,50
+2000,4863,Bokora Karimojong,"Jie, Matheniko Karimojong",communal identity groups,Uganda,Africa,48,48,48
+2000,4867,Dodoth,"Toposa, Turkana",communal identity groups,Uganda,Africa,43,43,43
+2000,4823,Garre subclan of Digil clan (Digil-Mirifle),Jiddo subclan of Digil clan (Digil-Mirifle),communal identity groups,Somalia,Africa,29,42,54
+2000,4817,SPM,Forces of Omar Jess,formally organized groups,Somalia,Africa,37,41,50
+2000,4683,Oromo,Somali,communal identity groups,Ethiopia,Africa,40,40,40
+2000,4759,KDP,PKK,formally organized groups,Iraq,Middle East,40,40,40
+2000,4728,AUC,ELN,formally organized groups,Colombia,Americas,38,38,146
+2000,4953,Degodia,Garre,communal identity groups,Ethiopia,Africa,37,37,37
+2000,4955,Dodoth,"Jie, Matheniko Karimojong",communal identity groups,Uganda,Africa,33,33,33
+2000,4751,Torma,Torma Manian,communal identity groups,Guinea,Africa,31,31,34
+2000,4892,Supporters of Laurent Gbagbo,Supporters of Alassane Outtara,supporters of parties or other organizations,Ivory Coast,Africa,31,31,31
+2000,4658,Kusasi,Mamprusi,communal identity groups,Ghana,Africa,7,30,68
+2000,5001,"ALiR, CNDD-FDD , Mayi Mayi",RCD,formally organized groups,DR Congo (Zaire),Africa,30,30,30
+2000,4601,Comando Vermelho,Terceiro Comando,formally organized groups,Brazil,Americas,29,29,30
+2000,13079,AUC,"ELN, FARC",formally organized groups,Colombia,Americas,28,28,28
+2000,15318,ACC,FARC,formally organized groups,Colombia,Americas,28,28,28
+2000,4773,Hezbollah,SLA,formally organized groups,Lebanon,Middle East,26,27,27
+2000,11318,CPI-ML-VM,PWG,formally organized groups,India,Asia,27,27,29
+2000,4814,Abdalleh-Agon-Yar subclan of Abgal clan (Hawiye),Eli-Agon-Yar subclan of Abgal clan (Hawiye),communal identity groups,Somalia,Africa,22,26,26
+2001,4790,"Afisare, Anaguta, Birom","Fulani, Hausa",communal identity groups,Nigeria,Africa,1000,1000,3000
+2001,4586,AUC,FARC,formally organized groups,"Colombia, Ecuador",Americas,597,597,670
+2001,4795,Jukun,Tiv,communal identity groups,Nigeria,Africa,545,545,545
+2001,4755,Dayak,Madurese,communal identity groups,Indonesia,Asia,496,496,663
+2001,4638,Hema,Lendu,communal identity groups,DR Congo (Zaire),Africa,474,474,524
+2001,4787,Azara,Tiv,communal identity groups,Nigeria,Africa,200,200,200
+2001,4890,Hausa,"Igbo, Yoruba",communal identity groups,Nigeria,Africa,200,200,200
+2001,4760,Supporters of JLP,Supporters of PNP,supporters of parties or other organizations,Jamaica,Americas,116,116,126
+2001,4739,Amhara,Oromo,communal identity groups,Ethiopia,Africa,100,100,100
+2001,4742,Borana,Garre,communal identity groups,Ethiopia,Africa,93,93,93
+2001,4601,Comando Vermelho,Terceiro Comando,formally organized groups,Brazil,Americas,74,74,74
+2001,4849,Awlad Zeid,Zaghawa,communal identity groups,Sudan,Africa,70,70,70
+2001,4769,"Orma, Wardei",Pokomo,communal identity groups,Kenya,Africa,66,66,78
+2001,13079,AUC,"ELN, FARC",formally organized groups,Colombia,Americas,66,66,66
+2001,4767,Marakwet,Pokot,communal identity groups,Kenya,Africa,65,65,79
+2001,4728,AUC,ELN,formally organized groups,Colombia,Americas,55,63,73
+2001,4679,NSCN-IM,NSCN-K,formally organized groups,India,Asia,59,59,59
+2001,4591,Supporters of Awami League,Supporters of BNP,supporters of parties or other organizations,Bangladesh,Asia,51,56,68
+2001,4903,Christians (Indonesia),Muslims (Indonesia),communal identity groups,Indonesia,Asia,39,55,55
+2001,4575,Alur,Lendu,communal identity groups,DR Congo (Zaire),Africa,24,50,100
+2001,4658,Kusasi,Mamprusi,communal identity groups,Ghana,Africa,50,50,50
+2001,4797,Kwala,Tiv,communal identity groups,Nigeria,Africa,46,50,50
+2001,4818,Ayr subclan of Habar Gidir clan (Hawiye),Sa'ad subclan of Habar Gidir clan (Hawiye),communal identity groups,Somalia,Africa,50,50,100
+2001,4958,Forces of Abdullahi Yusuf,Forces of Yussuf Hajji Nur,formally organized groups,Somalia,Africa,42,42,62
+2001,4692,RCD-K-ML,"MLC, RCD-N",formally organized groups,DR Congo (Zaire),Africa,40,40,49
+2001,4744,Derashe,Zeyle,communal identity groups,Ethiopia,Africa,40,40,40
+2001,10444,Buddhists (Myanmar),Muslims (Myanmar),communal identity groups,Myanmar (Burma),Asia,22,37,40
+2001,4807,Unjamap,Wogia-Tunjup,communal identity groups,Papua New Guinea,Asia,36,36,56
+2001,4705,USC/SSA,USC/SSA - OMF,formally organized groups,Somalia,Africa,17,34,34
+2001,4921,Suri,Tishana-Me’en,communal identity groups,Ethiopia,Africa,34,34,34
+2001,4815,Abdulleh-Galmaha subclan of Abgal clan (Hawiye),Kabaloh subclan of Abgal clan (Hawiye),communal identity groups,Somalia,Africa,33,33,33
+2001,4820,Forces of Abdirizak Bihi,Forces of Ahmed Sheikh Buraleh,formally organized groups,Somalia,Africa,33,33,33
+2001,4868,Iteso,Karimojong,communal identity groups,Uganda,Africa,32,32,32
+2001,4923,Geri,Makahin,communal identity groups,Ethiopia,Africa,32,32,32
+2001,4743,"Borana, Guji",Garre,communal identity groups,Ethiopia,Africa,31,31,31
+2001,4762,Borana,Samburu,communal identity groups,Kenya,Africa,30,30,30
+2001,11313,FLC,Mayi Mayi,formally organized groups,DR Congo (Zaire),Africa,27,27,27
+2001,4806,Wagia subclan of Takima,Wayai subclan of Takima,communal identity groups,Papua New Guinea,Asia,25,25,25
+2001,4957,Abgal clan (Hawiye),Garre subclan of Digil clan (Digil-Mirifle),communal identity groups,Somalia,Africa,25,25,25
+2002,4638,Hema,Lendu,communal identity groups,DR Congo (Zaire),Africa,1906,1946,2267
+2002,4586,AUC,FARC,formally organized groups,Colombia,Americas,697,816,998
+2002,4682,Ogaden clan (Darod),Sheikhal clan (Dir),communal identity groups,Ethiopia,Africa,435,435,435
+2002,4689,Mayi Mayi,RCD,formally organized groups,DR Congo (Zaire),Africa,315,315,423
+2002,4690,FRF,RCD,formally organized groups,DR Congo (Zaire),Africa,237,237,537
+2002,4920,RCD-K-ML,UPC,formally organized groups,DR Congo (Zaire),Africa,217,217,217
+2002,4895,Christians (Nigeria),Muslims (Nigeria),communal identity groups,Nigeria,Africa,196,201,479
+2002,4692,RCD-K-ML,"MLC, RCD-N",formally organized groups,DR Congo (Zaire),Africa,173,173,310
+2002,4694,RRA,RRA - MH,formally organized groups,Somalia,Africa,154,154,189
+2002,4714,Jam'iyyat-i Islami-yi Afghanistan,Junbish-i Milli-yi Islami,formally organized groups,Afghanistan,Asia,136,136,156
+2002,4622,Forces of Amanullah Khan,Forces of Ismail Khan,formally organized groups,Afghanistan,Asia,90,110,162
+2002,4582,Anuak,Nuer,communal identity groups,Ethiopia,Africa,101,101,106
+2002,4637,Hausa,Yoruba,communal identity groups,Nigeria,Africa,50,100,100
+2002,4572,Agon-Yar subclan of Abgal clan (Hawiye),Warsangeli subclan of Abgal clan (Hawiye),communal identity groups,Somalia,Africa,82,94,94
+2002,13079,AUC,"ELN, FARC",formally organized groups,Colombia,Americas,89,89,138
+2002,4580,Ansar al-Islam,PUK,formally organized groups,Iraq,Middle East,85,85,160
+2002,4857,SPLM/A,SSDF,formally organized groups,Sudan,Africa,82,82,82
+2002,4893,Supporters of Didier Ratsiraka,Supporters of Marc Ravalomanana,supporters of parties or other organizations,Madagascar (Malagasy),Africa,79,79,79
+2002,4570,Afar,Issa (Dir),communal identity groups,Ethiopia,Africa,75,75,248
+2002,4620,Forces of Abdullahi Yusuf,Forces of Jama Ali Jama,formally organized groups,Somalia,Africa,68,70,238
+2002,4700,Sa'ad subclan of Habar Gidir clan (Hawiye),Saleban Abdalla subclan of Surre clan (Dir),communal identity groups,Somalia,Africa,55,65,70
+2002,4705,USC/SSA,USC/SSA - OMF,formally organized groups,Somalia,Africa,62,62,77
+2002,4902,Hindus (India),Muslims (India),communal identity groups,India,Asia,60,60,61
+2002,4666,Ma'aliyah,Rizeigat Baggara,communal identity groups,Sudan,Africa,27,53,53
+2002,4625,Fulani,Mambila,communal identity groups,Nigeria,Africa,30,50,50
+2002,5000,"ALiR, Mayi Mayi",RCD,formally organized groups,DR Congo (Zaire),Africa,50,50,50
+2002,4601,Comando Vermelho,Terceiro Comando,formally organized groups,Brazil,Americas,48,48,52
+2002,4948,Birom,Fulani,communal identity groups,Nigeria,Africa,48,48,48
+2002,4950,Burkinabé,Guéré,communal identity groups,Ivory Coast,Africa,17,45,45
+2002,4581,Anuak,Dinka,communal identity groups,Ethiopia,Africa,41,41,41
+2002,4997,Isenasawo,Isongo-furo,formally organized groups,Nigeria,Africa,39,39,59
+2002,4685,PDF,SSDF,formally organized groups,Sudan,Africa,38,38,38
+2002,4574,Ali-Gaf subclan of Abgal clan (Hawiye),Mahadade subclan of Abgal clan (Hawiye),communal identity groups,Somalia,Africa,37,37,37
+2002,4566,Abudu,Andani,communal identity groups,Ghana,Africa,25,36,40
+2002,4611,Dizi,Suri,communal identity groups,Ethiopia,Africa,35,35,35
+2002,4636,Hausa,Tarok,communal identity groups,Nigeria,Africa,25,35,35
+2002,4569,Afar,Kereyou,communal identity groups,Ethiopia,Africa,29,29,29
+2002,4823,Garre subclan of Digil clan (Digil-Mirifle),Jiddo subclan of Digil clan (Digil-Mirifle),communal identity groups,Somalia,Africa,26,28,32
+2002,4903,Christians (Indonesia),Muslims (Indonesia),communal identity groups,Indonesia,Asia,22,26,26
+2002,4907,Santiago Xochiltepec,Santo Domingo Teojomulco,communal identity groups,Mexico,Americas,26,26,26
+2002,14936,"Mayi Mayi Luwotu, RNL",RCD-K-ML,formally organized groups,DR Congo (Zaire),Africa,25,25,35
+2003,4918,FNI,UPC,formally organized groups,DR Congo (Zaire),Africa,289,289,328
+2003,4590,Bi'idyahan subclan of Majerteen clan (Darod),Ismail subclan of Makahil clan (Darod),communal identity groups,Ethiopia,Africa,280,280,280
+2003,4919,"FNI, FRPI",UPC,formally organized groups,DR Congo (Zaire),Africa,273,273,1102
+2003,4586,AUC,FARC,formally organized groups,Colombia,Americas,197,205,219
+2003,4648,Janjaweed,JEM,formally organized groups,Sudan,Africa,186,186,186
+2003,4917,FNI,PUSIC,formally organized groups,DR Congo (Zaire),Africa,90,159,280
+2003,4714,Jam'iyyat-i Islami-yi Afghanistan,Junbish-i Milli-yi Islami,formally organized groups,Afghanistan,Asia,94,158,180
+2003,4950,Burkinabé,Guéré,communal identity groups,Ivory Coast,Africa,155,155,166
+2003,4638,Hema,Lendu,communal identity groups,"DR Congo (Zaire), Uganda",Africa,144,144,477
+2003,4643,Ijaw,Itsekiri,communal identity groups,Nigeria,Africa,105,105,136
+2003,4669,Fiqi Muhumud subclan (Dir),Marehan subclan (Darod),communal identity groups,Somalia,Africa,102,104,125
+2003,4592,Bokora Karimojong,Jie,communal identity groups,Uganda,Africa,102,102,178
+2003,4624,Fulani,Yugur,communal identity groups,Nigeria,Africa,100,100,110
+2003,4694,RRA,RRA - MH,formally organized groups,Somalia,Africa,80,80,131
+2003,4705,USC/SSA,USC/SSA - OMF,formally organized groups,Somalia,Africa,72,72,89
+2003,4585,Arrow Boys,LRA,formally organized groups,Uganda,Africa,71,71,71
+2003,4578,Supporters of ANPP,Supporters of PDP,supporters of parties or other organizations,Nigeria,Africa,66,66,82
+2003,4580,Ansar al-Islam,PUK,formally organized groups,Iraq,Middle East,62,66,316
+2003,4599,CNDD-FDD,Palipehutu-FNL,formally organized groups,Burundi,Africa,63,64,78
+2003,4675,Mohamed Muse subclan of Abgal clan (Hawiye),Warsangeli subclan of Abgal clan (Hawiye),communal identity groups,Somalia,Africa,64,64,76
+2003,13623,Hamar (Ethiopia),Nyangatom,communal identity groups,Ethiopia,Africa,61,61,61
+2003,4708,Hizb-i Wahdat,Hizb-i Wahdat - Akbari faction,formally organized groups,Afghanistan,Asia,59,59,67
+2003,4606,Dawa,Gura,communal identity groups,Ethiopia,Africa,55,55,55
+2003,4869,Karimojong,Pokot,communal identity groups,Uganda,Africa,53,53,53
+2003,4700,Sa'ad subclan of Habar Gidir clan (Hawiye),Saleban Abdalla subclan of Surre clan (Dir),communal identity groups,Somalia,Africa,35,50,50
+2003,4689,Mayi Mayi,RCD,formally organized groups,DR Congo (Zaire),Africa,46,46,103
+2003,4691,RCD-K-ML,RCD-N,formally organized groups,DR Congo (Zaire),Africa,45,45,45
+2003,4569,Afar,Kereyou,communal identity groups,Ethiopia,Africa,40,40,40
+2003,13824,Bloque Central Bolívar,"ELN, FARC",formally organized groups,Colombia,Americas,40,40,40
+2003,11523,Assamese,Bihari,communal identity groups,India,Asia,38,38,41
+2003,4582,Anuak,Nuer,communal identity groups,Ethiopia,Africa,36,36,106
+2003,4601,Comando Vermelho,Terceiro Comando,formally organized groups,Brazil,Americas,35,35,35
+2003,4686,Pian Karimojong,Pokot,communal identity groups,Uganda,Africa,34,34,34
+2003,4683,Oromo,Somali,communal identity groups,Ethiopia,Africa,33,33,33
+2003,4897,Supporters of PDP,Supporters of UNPP,supporters of parties or other organizations,Nigeria,Africa,31,31,31
+2003,4593,Bokora Karimojong,Pian Karimojong,communal identity groups,Uganda,Africa,30,30,30
+2003,4687,Pokot,Sabiny,communal identity groups,Uganda,Africa,30,30,50
+2003,4568,Supporters of AD,Supporters of PDP,supporters of parties or other organizations,Nigeria,Africa,29,29,36
+2003,4641,Huaorani,Tagaeri,communal identity groups,Ecuador,Americas,15,26,31
+2003,4619,Forces of Abdul Rahman Khan,Forces of Amanullah,formally organized groups,Afghanistan,Asia,20,25,30
+2003,4653,JVA,JVA faction,formally organized groups,Somalia,Africa,25,25,110
+2004,4895,Christians (Nigeria),Muslims (Nigeria),communal identity groups,Nigeria,Africa,901,1281,1456
+2004,4578,Supporters of ANPP,Supporters of PDP,supporters of parties or other organizations,Nigeria,Africa,439,439,458
+2004,4586,AUC,FARC,formally organized groups,Colombia,Americas,271,271,282
+2004,4695,Sa'ad subclan of Habar Gidir clan (Hawiye),Suleiman subclan of Habar Gidir clan (Hawiye),communal identity groups,Somalia,Africa,156,156,174
+2004,4662,LRA,SPLM/A,formally organized groups,Sudan,Africa,142,142,142
+2004,4617,FRCI,FN - IC,formally organized groups,Ivory Coast,Africa,134,134,150
+2004,4605,Da'ud subclan of Abgal clan (Hawiye),Warsangeli subclan of Abgal clan (Hawiye),communal identity groups,Somalia,Africa,128,132,143
+2004,4580,Ansar al-Islam,PUK,formally organized groups,Iraq,Middle East,117,126,165
+2004,4609,Dir clan,Marehan subclan (Darod),communal identity groups,Somalia,Africa,121,121,132
+2004,4884,Fulani,Tarok,communal identity groups,Nigeria,Africa,120,120,140
+2004,4916,Anuak,Highlanders,communal identity groups,Ethiopia,Africa,114,114,236
+2004,4696,Gulf Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,106,106,106
+2004,4666,Ma'aliyah,Rizeigat Baggara,communal identity groups,Sudan,Africa,69,69,69
+2004,4698,Rer Ahmad subclan (Hawiye),Hawarsame Rer Hasan and Habar Ya'qub subclan of Marehan clan (Darod),communal identity groups,"Kenya, Somalia",Africa,69,69,90
+2004,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,61,61,61
+2004,4663,LTTE,LTTE - K,formally organized groups,Sri Lanka,Asia,60,60,80
+2004,4678,NDPVF,NDV,formally organized groups,Nigeria,Africa,59,59,60
+2004,4599,CNDD-FDD,Palipehutu-FNL,formally organized groups,Burundi,Africa,58,58,66
+2004,4671,Majerteen subclan (Darod),Ogaden clan (Darod),communal identity groups,Ethiopia,Africa,54,54,54
+2004,11897,Amigos dos Amigos,Comando Vermelho,formally organized groups,Brazil,Americas,51,51,51
+2004,4903,Christians (Indonesia),Muslims (Indonesia),communal identity groups,Indonesia,Asia,40,49,56
+2004,13408,Sinaloa Cartel,Tijuana Cartel,formally organized groups,Mexico,Americas,49,49,49
+2004,4603,Dabare subclan of Digil clan (Digil-Mirifle),Luway subclan of Mirifle clan (Digil-Mirifle),communal identity groups,Somalia,Africa,47,47,87
+2004,4614,Duduble subclan of Gorgorte clan (Hawiye),Suleiman subclan of Habar Gidir clan (Hawiye),communal identity groups,Somalia,Africa,47,47,47
+2004,4615,FAPC,FNI,formally organized groups,DR Congo (Zaire),Africa,47,47,47
+2004,4622,Forces of Amanullah Khan,Forces of Ismail Khan,formally organized groups,Afghanistan,Asia,42,42,100
+2004,4950,Burkinabé,Guéré,communal identity groups,Ivory Coast,Africa,38,38,38
+2004,4654,Forces of General Morgan,JVA,formally organized groups,Somalia,Africa,37,37,112
+2004,4601,Comando Vermelho,Terceiro Comando,formally organized groups,Brazil,Americas,34,34,34
+2004,4688,Puntland State of Somalia,Republic of Somaliland,formally organized groups,Somalia,Africa,34,34,125
+2004,15839,La Raza,M18,formally organized groups,El Salvador,Americas,34,34,34
+2004,11942,Al-Maraziq,Al-Saida,communal identity groups,Yemen (North Yemen),Middle East,28,29,30
+2004,4571,Abtisame subclan of Galje'el clan (Hawiye),Afi subclan of Galje'el clan (Hawiye),communal identity groups,Somalia,Africa,26,26,30
+2004,9940,Bete,Senufo,communal identity groups,Ivory Coast,Africa,24,25,29
+2005,4640,Hotiya Baggara,"Mahamid, Mahariba, Newiba",communal identity groups,Sudan,Africa,210,251,260
+2005,4586,AUC,FARC,formally organized groups,Colombia,Americas,211,211,229
+2005,4696,Gulf Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,204,204,225
+2005,4695,Sa'ad subclan of Habar Gidir clan (Hawiye),Suleiman subclan of Habar Gidir clan (Hawiye),communal identity groups,Somalia,Africa,123,134,161
+2005,9691,Northern Sudanese,Southern Sudanese,communal identity groups,Sudan,Africa,130,130,130
+2005,4699,RCSS,UWSA,formally organized groups,Myanmar (Burma),Asia,102,110,140
+2005,4683,Oromo,Somali,communal identity groups,Ethiopia,Africa,102,102,102
+2005,4646,Izzi (Igbo),Ukele,communal identity groups,Nigeria,Africa,50,100,100
+2005,4630,Garre subclan of Digil clan (Digil-Mirifle),Marehan subclan (Darod),communal identity groups,Somalia,Africa,89,99,139
+2005,4924,Borana,Gabra,communal identity groups,Kenya,Africa,68,68,95
+2005,4952,Guéré,Senufo,communal identity groups,Ivory Coast,Africa,58,65,103
+2005,4631,Garre subclan of Digil clan (Digil-Mirifle),Murule subclan of Gugundabe clan (Hawiye),communal identity groups,Kenya,Africa,60,63,105
+2005,4998,Forces of Agala,Forces of Edu,formally organized groups,Nigeria,Africa,62,62,62
+2005,16723,M18,MS-13,formally organized groups,Guatemala,Americas,56,56,56
+2005,4697,SLM/A,SLM/A - MM,formally organized groups,Sudan,Africa,45,45,45
+2005,4650,Janjaweed - Bin Kulaib faction,Janjaweed - Moro faction,formally organized groups,Sudan,Africa,44,44,44
+2005,4627,Gabra,Guji,communal identity groups,Ethiopia,Africa,43,43,43
+2005,4628,Galje'el clan (Hawiye),Jejele subclan of Jibedi clan (Hawiye),communal identity groups,Somalia,Africa,36,36,36
+2005,4672,Dassanetch,Turkana,communal identity groups,"Ethiopia, Kenya",Africa,36,36,36
+2005,4642,Huber subclan of Mirifle clan (Digil-Mirifle),Yantar subclan of Mirifle clan (Digil-Mirifle),communal identity groups,Somalia,Africa,35,35,38
+2005,4951,Dioula,Guéré,communal identity groups,Ivory Coast,Africa,35,35,68
+2005,4694,RRA,RRA - MH,formally organized groups,Somalia,Africa,34,34,34
+2005,4649,Janjaweed,SLM/A,formally organized groups,Sudan,Africa,30,30,30
+2005,4663,LTTE,LTTE - K,formally organized groups,Sri Lanka,Asia,30,30,58
+2005,4866,Dodoth,Jie,communal identity groups,Uganda,Africa,30,30,30
+2005,4679,NSCN-IM,NSCN-K,formally organized groups,India,Asia,22,29,30
+2005,4593,Bokora Karimojong,Pian Karimojong,communal identity groups,Uganda,Africa,28,28,28
+2005,4618,FRCI,MILOCI,formally organized groups,Ivory Coast,Africa,28,28,50
+2005,4704,Pokot,Turkana,communal identity groups,Kenya,Africa,28,28,28
+2005,4891,Jie,Matheniko Karimojong,communal identity groups,Uganda,Africa,26,26,26
+2006,4696,Gulf Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,610,610,793
+2006,4584,ARPCT,ARS/UIC,formally organized groups,Somalia,Africa,532,562,636
+2006,4634,Habaniya,Rizeigat Baggara,communal identity groups,Sudan,Africa,150,150,150
+2006,4660,Lou Nuer,Murle,communal identity groups,Sudan,Africa,150,150,150
+2006,4895,Christians (Nigeria),Muslims (Nigeria),communal identity groups,Nigeria,Africa,141,141,181
+2006,4604,Darsalim,Kibete,communal identity groups,Chad,Africa,140,140,300
+2006,4673,MFDC Front Nord - MD,MFDC - S,formally organized groups,Senegal,Africa,124,124,124
+2006,4595,Borana,Guji,communal identity groups,Ethiopia,Africa,101,101,151
+2006,4670,Majerteen subclan (Darod),Marehan subclan (Darod),communal identity groups,Ethiopia,Africa,100,100,100
+2006,4663,LTTE,LTTE - K,formally organized groups,Sri Lanka,Asia,97,97,136
+2006,4695,Sa'ad subclan of Habar Gidir clan (Hawiye),Suleiman subclan of Habar Gidir clan (Hawiye),communal identity groups,Somalia,Africa,66,78,102
+2006,4701,Tama,Zaghawa,communal identity groups,Chad,Africa,74,74,74
+2006,4924,Borana,Gabra,communal identity groups,Kenya,Africa,74,74,74
+2006,4679,NSCN-IM,NSCN-K,formally organized groups,India,Asia,67,68,80
+2006,4583,Agar Dinka,Gok Dinka,communal identity groups,Sudan,Africa,60,60,60
+2006,4677,Murle,Nuer,communal identity groups,Ethiopia,Africa,59,59,59
+2006,13408,Sinaloa Cartel,Tijuana Cartel,formally organized groups,Mexico,Americas,59,59,59
+2006,4681,"Nyangatom , Toposa",Turkana,communal identity groups,Kenya,Africa,58,58,58
+2006,4697,SLM/A,SLM/A - MM,formally organized groups,Sudan,Africa,57,57,117
+2006,4598,Burji,Guji,communal identity groups,Ethiopia,Africa,37,37,37
+2006,4616,Fatah,Hamas,formally organized groups,Israel,Middle East,36,36,46
+2006,4621,Forces of Amanullah Khan,Forces of Arbab Basir,formally organized groups,Afghanistan,Asia,36,36,36
+2006,4704,Pokot,Turkana,communal identity groups,"Kenya, Uganda",Africa,33,34,39
+2006,4985,Deebam,Deewell,formally organized groups,Nigeria,Africa,34,34,56
+2006,4613,Nyangatom,Turkana,communal identity groups,Ethiopia,Africa,31,31,31
+2006,4576,Amaro,Guji,communal identity groups,Ethiopia,Africa,30,30,30
+2006,4629,Gamai,Pan,communal identity groups,Nigeria,Africa,20,25,100
+2006,4664,Lumad,Moro,communal identity groups,Philippines,Asia,25,25,25
+2006,4925,Pokot,Samburu,communal identity groups,Kenya,Africa,25,25,25
+2007,4696,Gulf Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,1481,1488,1675
+2007,4693,Rizeigat Abbala,Terjam,communal identity groups,Sudan,Africa,382,382,382
+2007,4644,IMU,Lashkhar of Wazir,formally organized groups,Pakistan,Asia,319,319,376
+2007,13408,Sinaloa Cartel,Tijuana Cartel,formally organized groups,Mexico,Americas,315,315,315
+2007,4616,Fatah,Hamas,formally organized groups,Israel,Middle East,233,235,254
+2007,4667,Mangal,Turi,communal identity groups,Pakistan,Asia,187,187,273
+2007,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,136,136,346
+2007,4701,Tama,Zaghawa,communal identity groups,Chad,Africa,126,126,156
+2007,4633,Fulani,Habaniya,communal identity groups,Sudan,Africa,125,125,200
+2007,4645,IS,RJF,formally organized groups,Iraq,Middle East,123,123,123
+2007,4594,Bor Dinka,Murle,communal identity groups,Sudan,Africa,106,106,106
+2007,4986,"Black Axe, Bush Boys, Deebam, KK, NDV",Outlaws,formally organized groups,Nigeria,Africa,100,100,100
+2007,4679,NSCN-IM,NSCN-K,formally organized groups,India,Asia,76,76,82
+2007,4660,Lou Nuer,Murle,communal identity groups,Sudan,Africa,60,60,80
+2007,4608,Didinga,Toposa,communal identity groups,Sudan,Africa,54,54,54
+2007,4684,Palipehutu-FNL,Palipehutu-FNL - LP,formally organized groups,Burundi,Africa,46,52,52
+2007,4612,DKBA,KNU,formally organized groups,Myanmar (Burma),Asia,45,45,45
+2007,4887,Al-Shabaab,ONLF,formally organized groups,Ethiopia,Africa,40,40,40
+2007,4579,Ansaar ul-Islam,Lashkar-e-Islam,formally organized groups,Pakistan,Asia,34,34,50
+2007,4592,Bokora Karimojong,Jie,communal identity groups,Uganda,Africa,34,34,34
+2007,4702,Tijuana Cartel,Tijuana Cartel - El Teo,formally organized groups,Mexico,Americas,32,32,32
+2007,4602,CPN-M,MJF,formally organized groups,Nepal,Asia,30,30,33
+2007,15096,"Bena Kapuya (Bena Lulua, Luba), Bena Mwembya (Bena Lubilanji, Luba)","Bena Nshimba (Bena Lubilanji, Luba)",communal identity groups,DR Congo (Zaire),Africa,30,30,34
+2007,4704,Pokot,Turkana,communal identity groups,Kenya,Africa,27,27,27
+2007,4924,Borana,Gabra,communal identity groups,"Ethiopia, Kenya",Africa,27,27,27
+2007,4564,1920 Revolution Brigades,IS,formally organized groups,Iraq,Middle East,25,25,25
+2008,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,1793,1800,1926
+2008,11053,Beltrán Leyva Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,1153,1153,1153
+2008,4696,Gulf Cartel,Sinaloa Cartel,formally organized groups,"Guatemala, Mexico",Americas,635,635,650
+2008,4588,Bangesh,Turi,communal identity groups,Pakistan,Asia,449,449,570
+2008,4702,Tijuana Cartel,Tijuana Cartel - El Teo,formally organized groups,Mexico,Americas,218,218,277
+2008,4790,"Afisare, Anaguta, Birom","Fulani, Hausa",communal identity groups,Nigeria,Africa,200,200,200
+2008,4633,Fulani,Habaniya,communal identity groups,Sudan,Africa,150,150,150
+2008,4632,Gumuz,Oromo,communal identity groups,Ethiopia,Africa,145,145,145
+2008,4579,Ansaar ul-Islam,Lashkar-e-Islam,formally organized groups,Pakistan,Asia,88,88,177
+2008,4704,Pokot,Turkana,communal identity groups,"Kenya, Uganda",Africa,88,88,128
+2008,4657,Kalenjin,Kisii,communal identity groups,Kenya,Africa,81,81,81
+2008,4656,Kalenjin,Kikuyu,communal identity groups,Kenya,Africa,78,78,95
+2008,4674,Misseriya,Rizeigat Abbala,communal identity groups,Sudan,Africa,67,67,67
+2008,4573,Ahlu Sunna Waljamaca,Al-Shabaab,formally organized groups,Somalia,Africa,54,64,66
+2008,16577,Dhu Mohammed,Sufyan,communal identity groups,Yemen (North Yemen),Middle East,62,62,62
+2008,4600,CNDP,PARECO,formally organized groups,DR Congo (Zaire),Africa,60,60,160
+2008,4655,Kachai sub-tribe of Bangesh,Mishti,communal identity groups,Pakistan,Asia,58,58,58
+2008,4667,Mangal,Turi,communal identity groups,Pakistan,Asia,58,58,58
+2008,4651,Jie,Turkana,communal identity groups,Kenya,Africa,57,57,57
+2008,4658,Kusasi,Mamprusi,communal identity groups,Ghana,Africa,54,55,57
+2008,4647,Forces of Shah Sahib,TTP,formally organized groups,Pakistan,Asia,51,51,66
+2008,4679,NSCN-IM,NSCN-K,formally organized groups,India,Asia,51,51,59
+2008,4596,Borana,Konso,communal identity groups,Ethiopia,Africa,46,46,46
+2008,4665,Kikuyu,Luo,communal identity groups,Kenya,Africa,42,42,82
+2008,4706,Ma'aliyah,Zaghawa,communal identity groups,Sudan,Africa,41,41,51
+2008,4626,Gaadsan subclan of Biimaal clan (Dir),Ma'alin Weyne subclan of Mirifle clan (Digil-Mirifle),communal identity groups,Somalia,Africa,38,40,62
+2008,4639,Hezbollah,PSP,formally organized groups,Lebanon,Middle East,23,38,64
+2008,4680,NSCN-IM,NSCN-U,formally organized groups,India,Asia,36,36,49
+2008,4659,Lashkar of Salarzai,TTP,formally organized groups,Pakistan,Asia,34,34,40
+2008,4567,Supporters of ACN,Supporters of PDP,supporters of parties or other organizations,Nigeria,Africa,33,33,33
+2008,4607,Derashe,Konso,communal identity groups,Ethiopia,Africa,33,33,33
+2008,4676,MDF,SLDF,formally organized groups,Kenya,Africa,32,32,32
+2008,4565,Abgal clan (Hawiye),Xawaadle clan (Hawiye),communal identity groups,Somalia,Africa,31,31,55
+2008,4631,Garre subclan of Digil clan (Digil-Mirifle),Murule subclan of Gugundabe clan (Hawiye),communal identity groups,Kenya,Africa,31,31,31
+2008,4661,Hol Dinka,Lou Nuer,communal identity groups,Sudan,Africa,31,31,36
+2008,4587,Bangadi militia,LRA,formally organized groups,DR Congo (Zaire),Africa,27,27,36
+2008,4703,Toposa,Turkana,communal identity groups,Kenya,Africa,25,25,33
+2009,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,2954,2986,2998
+2009,4696,Gulf Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,1845,1917,1919
+2009,4660,Lou Nuer,Murle,communal identity groups,Sudan,Africa,1195,1195,1195
+2009,4702,Tijuana Cartel,Tijuana Cartel - El Teo,formally organized groups,Mexico,Americas,731,731,749
+2009,4573,Ahlu Sunna Waljamaca,Al-Shabaab,formally organized groups,Somalia,Africa,500,548,633
+2009,4674,Misseriya,Rizeigat Abbala,communal identity groups,Sudan,Africa,244,244,264
+2009,4661,Hol Dinka,Lou Nuer,communal identity groups,Sudan,Africa,191,191,198
+2009,10310,Han Chinese,Uighur,communal identity groups,China,Asia,187,187,683
+2009,4878,Al-Shabaab,Hizbul Islam,formally organized groups,Somalia,Africa,101,121,165
+2009,4879,Ngok Dinka,Shiluk,communal identity groups,Sudan,Africa,121,121,134
+2009,4588,Bangesh,Turi,communal identity groups,Pakistan,Asia,115,115,115
+2009,4913,Forces of Turkestan Bhittani,TTP,formally organized groups,Pakistan,Asia,101,101,121
+2009,4633,Fulani,Habaniya,communal identity groups,Sudan,Africa,99,99,108
+2009,4877,Supporters of Andry Rajoelina,Supporters of Marc Ravalomanana,supporters of parties or other organizations,Madagascar (Malagasy),Africa,55,82,119
+2009,4851,Jikany Nuer,Lou Nuer,communal identity groups,Sudan,Africa,71,71,71
+2009,4992,Dimasa,Zeme Naga,communal identity groups,India,Asia,65,70,74
+2009,4672,Dassanetch,Turkana,communal identity groups,"Ethiopia, Kenya",Africa,54,54,54
+2009,10732,Lashkar of Mohmand,TTP,formally organized groups,Pakistan,Asia,53,53,53
+2009,4882,Aliap Dinka,Mundari,communal identity groups,Sudan,Africa,52,52,52
+2009,4925,Pokot,Samburu,communal identity groups,Kenya,Africa,43,51,54
+2009,4579,Ansaar ul-Islam,Lashkar-e-Islam,formally organized groups,Pakistan,Asia,48,48,48
+2009,15059,Bor Dinka,Lou Nuer,communal identity groups,Sudan,Africa,46,46,46
+2009,4875,Forces of Jing Caludtiag,Forces of Randy Karon,formally organized groups,Philippines,Asia,44,44,44
+2009,4880,Bari,Mundari,communal identity groups,Sudan,Africa,41,41,52
+2009,11897,Amigos dos Amigos,Comando Vermelho,formally organized groups,Brazil,Americas,40,40,45
+2009,4866,Dodoth,Jie,communal identity groups,Uganda,Africa,38,38,38
+2009,4881,Bor Dinka,Mundari,communal identity groups,Sudan,Africa,37,37,37
+2009,4742,Borana,Garre,communal identity groups,Ethiopia,Africa,34,34,34
+2009,4876,Afor,Fulani,communal identity groups,Nigeria,Africa,33,33,71
+2009,4883,Luac Jang Dinka,Awan Dinka,communal identity groups,Sudan,Africa,30,30,30
+2009,13096,Hamas,Jund Ansar Allah,formally organized groups,Israel,Middle East,28,28,28
+2009,4912,Lashkar of Orakzai,TTP,formally organized groups,Pakistan,Asia,27,27,27
+2010,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,3663,3671,3797
+2010,15468,"Gulf Cartel, La Familia, Sinaloa Cartel",Los Zetas,formally organized groups,Mexico,Americas,1276,1277,1283
+2010,14674,Jalisco Cartel New Generation,La Familia,formally organized groups,Mexico,Americas,404,404,404
+2010,4674,Misseriya,Rizeigat Abbala,communal identity groups,Sudan,Africa,342,342,342
+2010,11125,Birom,"Fulani, Hausa",communal identity groups,Nigeria,Africa,333,333,400
+2010,4948,Birom,Fulani,communal identity groups,Nigeria,Africa,265,329,694
+2010,4934,Beltrán Leyva Cartel,Beltrán Leyva Cartel - Valdez Villareal faction,formally organized groups,Mexico,Americas,247,256,319
+2010,4933,Gulf Cartel,Los Zetas,formally organized groups,"Mexico, United States of America",Americas,245,245,371
+2010,4850,Dinka,Nuer,communal identity groups,Sudan,Africa,228,228,316
+2010,4573,Ahlu Sunna Waljamaca,Al-Shabaab,formally organized groups,Somalia,Africa,196,202,223
+2010,4940,Bangesh,Mangal,communal identity groups,Pakistan,Asia,165,165,178
+2010,4702,Tijuana Cartel,Tijuana Cartel - El Teo,formally organized groups,Mexico,Americas,109,110,159
+2010,4944,Mujahideen in the Golis Mountains,Puntland State of Somalia,formally organized groups,Somalia,Africa,96,109,161
+2010,4895,Christians (Nigeria),Muslims (Nigeria),communal identity groups,Nigeria,Africa,104,104,284
+2010,4713,Hizb-i Islami-yi Afghanistan,Taleban,formally organized groups,Afghanistan,Asia,99,99,99
+2010,4878,Al-Shabaab,Hizbul Islam,formally organized groups,Somalia,Africa,79,88,98
+2010,4942,Suleiman subclan of Habar Gidir clan (Hawiye),Qubeys subclan (Dir),communal identity groups,Somalia,Africa,88,88,88
+2010,4939,TTP - MR,TTP - MT,formally organized groups,Pakistan,Asia,77,80,88
+2010,4696,Gulf Cartel,Sinaloa Cartel,formally organized groups,"Honduras, Mexico",Americas,75,75,79
+2010,4938,Forces of Momin Afridi,TTP - TA,formally organized groups,Pakistan,Asia,70,74,99
+2010,11057,La Familia,Los Zetas,formally organized groups,Mexico,Americas,73,73,73
+2010,4937,Lashkar-e-Islam,TTP,formally organized groups,Pakistan,Asia,53,63,69
+2010,11053,Beltrán Leyva Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,63,63,108
+2010,4704,Pokot,Turkana,communal identity groups,Kenya,Africa,55,55,56
+2010,4947,Ahlu Sunna Waljamaca,Hizbul Islam,formally organized groups,Somalia,Africa,45,45,49
+2010,4900,Kyrgyz,Uzbek,communal identity groups,Kyrgyzstan,Asia,44,44,468
+2010,16723,M18,MS-13,formally organized groups,"El Salvador, Honduras",Americas,39,39,45
+2010,4936,Los Zetas,Sinaloa Cartel,formally organized groups,Mexico,Americas,32,32,42
+2010,4945,Boje,Nsadop,communal identity groups,Nigeria,Africa,30,30,35
+2010,4943,Gok Dinka,Rek Dinka,communal identity groups,Sudan,Africa,28,28,56
+2010,4946,Atuot Dinka,Ciek Dinka,communal identity groups,Sudan,Africa,27,27,54
+2010,4935,Ansarallah,AQAP,formally organized groups,Yemen (North Yemen),Middle East,17,26,26
+2011,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,1695,1695,1889
+2011,4660,Lou Nuer,Murle,communal identity groups,"South Sudan, Sudan",Africa,1415,1415,1425
+2011,4933,Gulf Cartel,Los Zetas,formally organized groups,Mexico,Americas,945,947,947
+2011,4895,Christians (Nigeria),Muslims (Nigeria),communal identity groups,Nigeria,Africa,880,880,1167
+2011,11053,Beltrán Leyva Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,878,878,878
+2011,4936,Los Zetas,Sinaloa Cartel,formally organized groups,Mexico,Americas,611,611,656
+2011,15575,Ansarallah,Islah,formally organized groups,Yemen (North Yemen),Middle East,81,402,782
+2011,4974,Misseriya,Ngok Dinka,communal identity groups,Sudan,Africa,212,212,245
+2011,4973,Fulani,Tiv,communal identity groups,Nigeria,Africa,172,181,298
+2011,4980,Cartel Independiente de Acapulco,La Barredora,formally organized groups,Mexico,Americas,75,163,308
+2011,4850,Dinka,Nuer,communal identity groups,"South Sudan, Sudan",Africa,133,133,133
+2011,4967,Lashkar-e-Islam,Lashkar of Zakakhel,formally organized groups,Pakistan,Asia,128,128,151
+2011,4978,La Familia,Los Caballeros Templarios,formally organized groups,Mexico,Americas,115,115,115
+2011,5004,Ansarallah,Dar al-Hadith,formally organized groups,Yemen (North Yemen),Middle East,86,115,122
+2011,4948,Birom,Fulani,communal identity groups,Nigeria,Africa,112,112,140
+2011,4979,Jalisco Cartel New Generation,Los Zetas,formally organized groups,Mexico,Americas,101,101,148
+2011,16612,AQAP,Free Yemeni Army,formally organized groups,Yemen (North Yemen),Middle East,93,99,102
+2011,4975,Gony Dinka,Thiyic Dinka,communal identity groups,"South Sudan, Sudan",Africa,95,95,95
+2011,4977,Laskhar of Masozai Qaumi,TTP,formally organized groups,Pakistan,Asia,79,79,81
+2011,4982,Lashkar of Kukikhel,TTP,formally organized groups,Pakistan,Asia,69,69,69
+2011,4672,Dassanetch,Turkana,communal identity groups,Kenya,Africa,55,55,78
+2011,4969,CPJP,Seleka,formally organized groups,Central African Republic,Africa,53,53,53
+2011,4972,Ezilo,Ezza,communal identity groups,Nigeria,Africa,38,50,60
+2011,4703,Toposa,Turkana,communal identity groups,"Kenya, Sudan",Africa,47,47,47
+2011,4594,Bor Dinka,Murle,communal identity groups,South Sudan,Africa,44,44,44
+2011,4976,Atuot Dinka,Jur Beli,communal identity groups,Sudan,Africa,43,43,43
+2011,4968,Lashkar-e-Islam,TTP - TA,formally organized groups,Pakistan,Asia,41,41,41
+2011,4695,Sa'ad subclan of Habar Gidir clan (Hawiye),Suleiman subclan of Habar Gidir clan (Hawiye),communal identity groups,Somalia,Africa,30,40,40
+2011,4971,Hausa,Sayawa,communal identity groups,Nigeria,Africa,35,40,123
+2011,4679,NSCN-IM,NSCN-K,formally organized groups,India,Asia,37,37,37
+2011,4962,Guéré,Malinké,communal identity groups,Ivory Coast,Africa,37,37,40
+2011,4961,Al-Shabaab,SVA,formally organized groups,Somalia,Africa,29,36,49
+2011,4981,Jalisco Cartel New Generation,La Resistencia,formally organized groups,Mexico,Americas,34,34,34
+2011,4944,Mujahideen in the Golis Mountains,Puntland State of Somalia,formally organized groups,Somalia,Africa,27,33,33
+2011,10823,Black Axe,Eyie,formally organized groups,Nigeria,Africa,33,33,33
+2011,4960,Copts (Egypt),Muslims (Egypt),communal identity groups,Egypt,Middle East,31,31,31
+2011,4964,BIFM,MILF,formally organized groups,Philippines,Asia,31,31,31
+2011,11934,Comando Vermelho,Terceiro Comando Puro,formally organized groups,Brazil,Americas,31,31,31
+2011,4965,Opponents of al-Assad,Supporters of al-Assad,supporters of parties or other organizations,Syria,Middle East,30,30,30
+2011,4970,Borana,Turkana,communal identity groups,Kenya,Africa,21,29,29
+2011,4988,Greenlanders,NDV,formally organized groups,Nigeria,Africa,29,29,30
+2011,11427,NURTW-Auxiliary,NURTW-Tokyo,formally organized groups,Nigeria,Africa,27,27,31
+2011,4567,Supporters of ACN,Supporters of PDP,supporters of parties or other organizations,Nigeria,Africa,26,26,46
+2011,4963,FDC,FDLR-FOCA,formally organized groups,DR Congo (Zaire),Africa,26,26,28
+2011,4713,Hizb-i Islami-yi Afghanistan,Taleban,formally organized groups,Afghanistan,Asia,25,25,27
+2011,4966,Kpelle,Malinké,communal identity groups,Guinea,Africa,25,25,36
+2012,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,2181,2181,2184
+2012,4933,Gulf Cartel,Los Zetas,formally organized groups,Mexico,Americas,1474,1475,1509
+2012,11053,Beltrán Leyva Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,1042,1087,1087
+2012,4936,Los Zetas,Sinaloa Cartel,formally organized groups,Mexico,Americas,771,771,840
+2012,4660,Lou Nuer,Murle,communal identity groups,"Ethiopia, South Sudan",Africa,424,424,424
+2012,15575,Ansarallah,Islah,formally organized groups,Yemen (North Yemen),Middle East,200,406,452
+2012,11993,Nova Okaida,Estados Unidos,formally organized groups,Brazil,Americas,262,262,262
+2012,11052,Jalisco Cartel New Generation,Los Caballeros Templarios,formally organized groups,Mexico,Americas,185,189,201
+2012,5046,FDLR-FOCA,Raia Mutomboki,formally organized groups,DR Congo (Zaire),Africa,168,168,554
+2012,14391,"Awlad Busayf, Awlad Suleiman",Toubou,communal identity groups,Libya,Africa,163,163,163
+2012,5038,Orma,Pokomo,communal identity groups,Kenya,Africa,156,160,172
+2012,10938,SSC-Khatumo Administration,Republic of Somaliland,formally organized groups,Somalia,Africa,158,158,170
+2012,16044,EGC,Autodefensas Conquistadoras de la Sierra Nevada,formally organized groups,Colombia,Americas,151,151,151
+2012,13732,Toubou,Zuwaya,communal identity groups,Libya,Africa,136,136,137
+2012,10444,Buddhists (Myanmar),Muslims (Myanmar),communal identity groups,Myanmar (Burma),Asia,124,134,160
+2012,4895,Christians (Nigeria),Muslims (Nigeria),communal identity groups,Nigeria,Africa,126,126,133
+2012,4594,Bor Dinka,Murle,communal identity groups,South Sudan,Africa,118,118,125
+2012,4973,Fulani,Tiv,communal identity groups,Nigeria,Africa,112,112,129
+2012,11094,Los Zetas,Los Zetas - Velazquez Caballero faction,formally organized groups,Mexico,Americas,98,98,117
+2012,4967,Lashkar-e-Islam,Lashkar of Zakakhel,formally organized groups,Pakistan,Asia,93,93,93
+2012,4948,Birom,Fulani,communal identity groups,Nigeria,Africa,87,87,87
+2012,5043,Bul Nuer,Luac Jang Dinka,communal identity groups,South Sudan,Africa,87,87,101
+2012,4943,Gok Dinka,Rek Dinka,communal identity groups,South Sudan,Africa,81,81,81
+2012,4996,"Gontrar, Zintan",Mashashia,communal identity groups,Libya,Africa,78,78,105
+2012,4994,Supporters of al-Ahly football team,Supporters of al-Masry football team,supporters of parties or other organizations,Egypt,Middle East,74,74,74
+2012,10780,Bangladeshi Immigrants,Bodo,communal identity groups,India,Asia,72,73,73
+2012,5004,Ansarallah,Dar al-Hadith,formally organized groups,Yemen (North Yemen),Middle East,69,69,71
+2012,4987,Alago,Eggon,communal identity groups,Nigeria,Africa,60,60,60
+2012,4674,Misseriya,Rizeigat Abbala,communal identity groups,Sudan,Africa,58,58,116
+2012,10948,Akul,Kambrip,communal identity groups,Papua New Guinea,Asia,57,57,57
+2012,4978,La Familia,Los Caballeros Templarios,formally organized groups,Mexico,Americas,27,56,119
+2012,11680,"Ghuraba al-Sham, Jabhat Fateh al-Sham",PYD,formally organized groups,Syria,Middle East,56,56,83
+2012,4944,Mujahideen in the Golis Mountains,Puntland State of Somalia,formally organized groups,Somalia,Africa,55,55,89
+2012,10289,NSCN-K,NSCN-K-K,formally organized groups,India,Asia,52,54,54
+2012,14972,"Jabhat Fateh al-Sham, Salahadin Brigade",PYD,formally organized groups,Syria,Middle East,48,54,60
+2012,4999,Alawite (Lebanon),Sunni (Lebanon),communal identity groups,Lebanon,Middle East,52,52,55
+2012,4988,Greenlanders,NDV,formally organized groups,Nigeria,Africa,48,48,55
+2012,11780,Ikpanya (Ibibio),Efik,communal identity groups,Nigeria,Africa,41,41,41
+2012,10773,Lashkar-e-Islam,Tawheed ul-Islam,formally organized groups,Pakistan,Asia,39,39,43
+2012,4614,Duduble subclan of Gorgorte clan (Hawiye),Suleiman subclan of Habar Gidir clan (Hawiye),communal identity groups,Somalia,Africa,30,38,38
+2012,4963,FDC,FDLR-FOCA,formally organized groups,DR Congo (Zaire),Africa,35,35,46
+2012,4990,Lashkar-e-Islam,Lashkar of Akakhel tribe,formally organized groups,Pakistan,Asia,33,33,40
+2012,11330,Ganda Iso,CMA,formally organized groups,Mali,Africa,31,31,35
+2012,4953,Degodia,Garre,communal identity groups,Kenya,Africa,30,30,37
+2012,4968,Lashkar-e-Islam,TTP - TA,formally organized groups,Pakistan,Asia,30,30,30
+2012,4979,Jalisco Cartel New Generation,Los Zetas,formally organized groups,Mexico,Americas,30,30,30
+2012,5039,Dogon,Fulani,communal identity groups,Mali,Africa,30,30,41
+2012,5042,APCLS,M23,formally organized groups,DR Congo (Zaire),Africa,30,30,30
+2012,16675,AQAP,Popular Committee - Rada'a,formally organized groups,Yemen (North Yemen),Middle East,23,30,30
+2012,4935,Ansarallah,AQAP,formally organized groups,Yemen (North Yemen),Middle East,17,28,30
+2012,5045,Balanda,Dinka,communal identity groups,South Sudan,Africa,28,28,28
+2012,4924,Borana,Gabra,communal identity groups,Kenya,Africa,27,27,31
+2012,5040,"AQIM, JAS, MUJAO",CMA,formally organized groups,Mali,Africa,26,26,26
+2012,5041,CMA,"MUJAO, Signed-in-Blood Battalion",formally organized groups,Mali,Africa,25,25,25
+2012,15543,Yare I - The Towers sector gang,Yare I - The Workshop sector gang,formally organized groups,Venezuela,Americas,25,25,35
+2013,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,1786,1786,1786
+2013,4933,Gulf Cartel,Los Zetas,formally organized groups,Mexico,Americas,1235,1304,1311
+2013,11052,Jalisco Cartel New Generation,Los Caballeros Templarios,formally organized groups,Mexico,Americas,929,929,929
+2013,11721,Misseriya,Salamat Baggara,communal identity groups,Sudan,Africa,311,456,751
+2013,13019,"Ahrar al-Sham, al-Tawhid Brigade, IS, Jabhat Fateh al-Sham",PYD,formally organized groups,Syria,Middle East,321,342,369
+2013,4936,Los Zetas,Sinaloa Cartel,formally organized groups,Mexico,Americas,331,331,331
+2013,11708,Beni Hussein,Rizeigat Abbala,communal identity groups,Sudan,Africa,255,311,894
+2013,11704,anti-Balaka,FPRC,formally organized groups,Central African Republic,Africa,242,242,334
+2013,4666,Ma'aliyah,Rizeigat Baggara,communal identity groups,Sudan,Africa,229,229,248
+2013,11715,Ansaar ul-Islam,TTP,formally organized groups,Pakistan,Asia,211,211,211
+2013,4973,Fulani,Tiv,communal identity groups,Nigeria,Africa,205,205,205
+2013,12994,"IS, Jabhat Fateh al-Sham",PYD,formally organized groups,"Syria, Turkey",Middle East,174,181,230
+2013,11712,Beni Halba Baggara,Gimir,communal identity groups,Sudan,Africa,177,177,235
+2013,5004,Ansarallah,Dar al-Hadith,formally organized groups,Yemen (North Yemen),Middle East,97,173,241
+2013,14973,"Ahrar al-Sham, al-Tawhid Brigade, IS, Islamic Kurdish Front, Jabhat Fateh al-Sham",PYD,formally organized groups,Syria,Middle East,140,162,197
+2013,11072,Opponents of Morsi,Supporters of Morsi,supporters of parties or other organizations,Egypt,Middle East,145,146,163
+2013,14967,"Ahfad al Rasoul Brigade, Ahrar al-Sham, al-Farouq Brigades, Ghuraba al-Sham, IS, Jabhat Fateh al-Sham, Jazeera-Euphrates Liberation Front, Liwa al-Fateh",PYD,formally organized groups,Syria,Middle East,138,140,147
+2013,11675,Agatu,Fulani,communal identity groups,Nigeria,Africa,136,136,168
+2013,4660,Lou Nuer,Murle,communal identity groups,South Sudan,Africa,118,118,488
+2013,4884,Fulani,Tarok,communal identity groups,Nigeria,Africa,118,118,135
+2013,13017,"Ahfad al Rasoul Brigade, Ahrar al-Sham, IS, Islamic Kurdish Front, Jabhat Fateh al-Sham",PYD,formally organized groups,Syria,Middle East,80,103,105
+2013,15575,Ansarallah,Islah,formally organized groups,Yemen (North Yemen),Middle East,42,102,132
+2013,9637,Konianke,Kpelle,communal identity groups,Guinea,Africa,98,98,98
+2013,11480,JAS,Yan Gora,formally organized groups,Nigeria,Africa,92,92,131
+2013,11709,Awlad Heiban clan (Misseriya),"Awlad Metanin clan (Misseriya), Awlad Serur clan (Misseriya)",communal identity groups,Sudan,Africa,80,80,80
+2013,11500,Atakar,Fulani,communal identity groups,Nigeria,Africa,77,77,78
+2013,11502,Hausa,Jukun,communal identity groups,Nigeria,Africa,70,70,70
+2013,4902,Hindus (India),Muslims (India),communal identity groups,India,Asia,68,68,70
+2013,4999,Alawite (Lebanon),Sunni (Lebanon),communal identity groups,Lebanon,Middle East,67,67,69
+2013,11665,APCLS,NDC,formally organized groups,DR Congo (Zaire),Africa,66,66,177
+2013,4948,Birom,Fulani,communal identity groups,Nigeria,Africa,58,58,58
+2013,4953,Degodia,Garre,communal identity groups,Kenya,Africa,52,57,97
+2013,14961,"IS, Jabhat Fateh al-Sham",Jabhat al-Akrad,formally organized groups,Syria,Middle East,49,51,73
+2013,10444,Buddhists (Myanmar),Muslims (Myanmar),communal identity groups,Myanmar (Burma),Asia,50,50,101
+2013,13014,al-Tawhid Brigade,PYD,formally organized groups,Syria,Middle East,37,49,62
+2013,11191,Christians (CAR),Muslims (CAR),communal identity groups,Central African Republic,Africa,47,47,47
+2013,4850,Dinka,Nuer,communal identity groups,South Sudan,Africa,44,44,54
+2013,14937,Dawn of Freedom Brigades,IS,formally organized groups,Syria,Middle East,44,44,44
+2013,11632,Agatu,Tiv,communal identity groups,Nigeria,Africa,42,42,43
+2013,11649,M23,M23-R,formally organized groups,DR Congo (Zaire),Africa,36,41,412
+2013,10823,Black Axe,Eyie,formally organized groups,Nigeria,Africa,39,39,39
+2013,11936,Borana,"Burji, Gabra",communal identity groups,Kenya,Africa,39,39,174
+2013,11729,Hamar,Ma'aliyah,communal identity groups,Sudan,Africa,38,38,38
+2013,11940,Autodefensas Unidas de Michoacán,Los Caballeros Templarios,formally organized groups,Mexico,Americas,35,38,48
+2013,11671,Hezbollah,Jabhat Fateh al-Sham,formally organized groups,Lebanon,Middle East,37,37,51
+2013,14926,IS,Northern Storm Brigade,formally organized groups,Syria,Middle East,30,36,37
+2013,4987,Alago,Eggon,communal identity groups,Nigeria,Africa,35,35,55
+2013,11949,Gulf Cartel - Ramirez Treviño faction,Gulf Cartel - Villareal faction,formally organized groups,Mexico,Americas,2,35,50
+2013,13013,"Jabhat al-Akrad, PYD","IS, Jabhat Fateh al-Sham",formally organized groups,Syria,Middle East,29,32,46
+2013,10513,Supporters of Awami League,Supporters of Jamaat-e-Islami,supporters of parties or other organizations,Bangladesh,Asia,24,31,33
+2013,4582,Anuak,Nuer,communal identity groups,South Sudan,Africa,28,28,28
+2013,11863,MAA,CMA,formally organized groups,Mali,Africa,28,28,28
+2013,4704,Pokot,Turkana,communal identity groups,Kenya,Africa,26,27,30
+2013,11955,La Mochomera,Sinaloa Cartel,formally organized groups,Mexico,Americas,27,27,27
+2013,14264,Arab Brabich,Idnan (Tuareg),communal identity groups,Algeria,Africa,27,27,27
+2013,14969,Hamza Asadullah Brigade,IS,formally organized groups,Syria,Middle East,26,27,29
+2013,11694,Brigades of Aisha,Hezbollah,formally organized groups,Lebanon,Middle East,21,26,27
+2013,11200,Amothnhom Dinka,Panyon Dinka,communal identity groups,South Sudan,Africa,25,25,25
+2013,13033,Ahfad al Rasoul Brigade,IS,formally organized groups,Syria,Middle East,25,25,92
+2014,13022,IS,PYD,formally organized groups,Syria,Middle East,2259,2344,2537
+2014,13403,IS,"Islamic Front, Mujahideen Army, SRF",formally organized groups,Syria,Middle East,1617,1690,1800
+2014,13744,Euphrates Vulcano,IS,formally organized groups,Syria,Middle East,1233,1286,1324
+2014,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,1097,1097,1097
+2014,13429,IS,"Islamic Front, Jabhat Fateh al-Sham",formally organized groups,Syria,Middle East,963,989,1117
+2014,11053,Beltrán Leyva Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,706,706,759
+2014,13397,IS,Islamic Front,formally organized groups,Syria,Middle East,574,593,604
+2014,4979,Jalisco Cartel New Generation,Los Zetas,formally organized groups,Mexico,Americas,558,558,742
+2014,4935,Ansarallah,AQAP,formally organized groups,Yemen (North Yemen),Middle East,549,549,700
+2014,14910,"Authenticity and Development Front, Islamic Front, Jabhat Fateh al-Sham",IS,formally organized groups,Syria,Middle East,514,528,572
+2014,11191,Christians (CAR),Muslims (CAR),communal identity groups,Central African Republic,Africa,503,516,574
+2014,13204,Benghazi Revolutionaries Shura Council,Forces of the House of Representatives,formally organized groups,Libya,Africa,513,513,513
+2014,11704,anti-Balaka,FPRC,formally organized groups,Central African Republic,Africa,454,495,614
+2014,11480,JAS,Yan Gora,formally organized groups,Nigeria,Africa,493,493,512
+2014,14699,IS,"al-Qa'qa Brigade, Army of Ahl al-Sunni wal Jamaa , Army of al-Ikhlas, Army of Maoata al-Islami, Authenticity and Development Front, Bayareq al-Shaaitat , Islamic Front, Jabhat Fateh al-Sham, Jaish al-Muhajireen wal-Ansar, Liwa al-Qadisiya",formally organized groups,Syria,Middle East,422,470,496
+2014,4933,Gulf Cartel,Los Zetas,formally organized groups,Mexico,Americas,440,440,761
+2014,4666,Ma'aliyah,Rizeigat Baggara,communal identity groups,Sudan,Africa,346,395,495
+2014,4895,Christians (Nigeria),Muslims (Nigeria),communal identity groups,Nigeria,Africa,329,336,474
+2014,4848,Awlad Omran clan (Misseriya),Awlad al-Zuid clan (Misseriya),communal identity groups,Sudan,Africa,324,324,324
+2014,14955,"Baz al-Islamiya, Dawn of Freedom Brigades, Islamic Front, Jabhat al-Akrad, Jabhat Fateh al-Sham, Liwa al-Sultan Murad, Majd al-Sham",IS,formally organized groups,Syria,Middle East,298,309,312
+2014,14338,Benghazi Revolutionaries Shura Council,LNA,formally organized groups,Libya,Africa,284,284,358
+2014,14938,"Dawn of Freedom Brigades, Euphrates Islamic Liberation Front, Islamic Front, Jabhat al-Akrad, Liwa Thuwar ar-Raqqa",IS,formally organized groups,Syria,Middle East,212,214,220
+2014,11755,Eggon,Fulani,communal identity groups,Nigeria,Africa,202,202,362
+2014,13332,Libya Dawn,Zintan Military Council,formally organized groups,Libya,Africa,196,196,196
+2014,14420,IS,"Jaysh al-Sanadid, PYD",formally organized groups,Syria,Middle East,195,195,195
+2014,14958,IS,"Islamic Front, Jabhat Fateh al-Sham, Liwa al-Jihad fi Sabeel Allah, Liwa Thuwar ar-Raqqa",formally organized groups,Syria,Middle East,129,192,202
+2014,11052,Jalisco Cartel New Generation,Los Caballeros Templarios,formally organized groups,Mexico,Americas,184,184,216
+2014,11058,Guerreros Unidos,Los Rojos,formally organized groups,Mexico,Americas,164,164,166
+2014,14749,IS,"Islamic Front, Jabhat al-Akrad, Mujahideen Army, SRF",formally organized groups,Syria,Middle East,150,151,161
+2014,13398,IS,SRF,formally organized groups,Syria,Middle East,135,136,138
+2014,13402,Jabhat Fateh al-Sham,SRF,formally organized groups,Syria,Middle East,115,131,144
+2014,13263,TTP-KM,TTP-SM,formally organized groups,Pakistan,Asia,128,128,128
+2014,14876,"Euphrates Islamic Liberation Front, Islamic Front, Jabhat Fateh al-Sham, Liwa Thuwar ar-Raqqa",IS,formally organized groups,Syria,Middle East,126,128,133
+2014,14959,Authenticity and Development Front,IS,formally organized groups,Syria,Middle East,115,118,136
+2014,14943,IS,"Islamic Front, Jabhat al-Akrad, Liwa Thuwar ar-Raqqa",formally organized groups,Syria,Middle East,105,105,120
+2014,4973,Fulani,Tiv,communal identity groups,Nigeria,Africa,101,101,223
+2014,4595,Borana,Guji,communal identity groups,Ethiopia,Africa,100,100,100
+2014,14956,"Dawn of Freedom Brigades, Harkat Hazm, Islamic Front, Jabhat al-Akrad, Jabhat Fateh al-Sham, Mujahideen Army, Nour al-Din Zenki, Sham Legion",IS,formally organized groups,Syria,Middle East,97,98,98
+2014,13034,IS,Jabhat Fateh al-Sham,formally organized groups,Syria,Middle East,77,97,119
+2014,14912,IS,"Jabhat Fateh al-Sham, Liwa al-Qadisiya, Omar al-Mukhtar Battalion",formally organized groups,Syria,Middle East,94,94,99
+2014,14339,"February 17 Martyrs Brigade, Rafallah al-Sahati Brigade",LNA,formally organized groups,Libya,Africa,79,79,79
+2014,4953,Degodia,Garre,communal identity groups,Kenya,Africa,77,77,129
+2014,13167,Fulani,Jukun,communal identity groups,Nigeria,Africa,77,77,94
+2014,11708,Beni Hussein,Rizeigat Abbala,communal identity groups,Sudan,Africa,76,76,76
+2014,14708,IS,"Islamic Front, Jabhat al-Akrad, Jabhat Fateh al-Sham, Mujahideen Army, SRF",formally organized groups,Syria,Middle East,75,75,75
+2014,13194,FDC,Groupe de Sécurité (Nyatura Kasongo),formally organized groups,DR Congo (Zaire),Africa,70,70,70
+2014,10823,Black Axe,Eyie,formally organized groups,Nigeria,Africa,64,64,64
+2014,13265,IS,JRTN,formally organized groups,Iraq,Middle East,64,64,64
+2014,13686,CMA,"CM-FPR, GATIA, MAA",formally organized groups,Mali,Africa,61,61,124
+2014,4936,Los Zetas,Sinaloa Cartel,formally organized groups,Mexico,Americas,60,60,83
+2014,11721,Misseriya,Salamat Baggara,communal identity groups,Sudan,Africa,57,57,57
+2014,13389,Eggon,Gwandere,communal identity groups,Nigeria,Africa,57,57,57
+2014,4974,Misseriya,Ngok Dinka,communal identity groups,Sudan,Africa,55,55,83
+2014,11729,Hamar,Ma'aliyah,communal identity groups,Sudan,Africa,52,52,56
+2014,13441,IS,"Islamic Front, Jabhat Fateh al-Sham, Mujahideen Army",formally organized groups,Syria,Middle East,48,51,51
+2014,14945,"Dawn of Freedom Brigades, Jabhat al-Akrad, Northern Storm Brigade",IS,formally organized groups,Syria,Middle East,51,51,51
+2014,15310,"Army of Maoata al-Islami, Authenticity and Development Front, Islamic Front, Jabhat Fateh al-Sham",IS,formally organized groups,Syria,Middle East,49,49,49
+2014,11671,Hezbollah,Jabhat Fateh al-Sham,formally organized groups,Lebanon,Middle East,46,46,53
+2014,4704,Pokot,Turkana,communal identity groups,Kenya,Africa,44,45,73
+2014,13240,Supporters of independence for Eastern Ukraine,Supporters of Ukrainian unity,supporters of parties or other organizations,Ukraine,Europe,45,45,45
+2014,13400,IS,Mujahideen Army,formally organized groups,Syria,Middle East,41,41,42
+2014,13362,Bafulero,"Banyamulenge, Barundi",communal identity groups,DR Congo (Zaire),Africa,39,39,39
+2014,14952,IS,"Islamic Front, Northern Storm Brigade",formally organized groups,Syria,Middle East,37,37,37
+2014,4999,Alawite (Lebanon),Sunni (Lebanon),communal identity groups,Lebanon,Middle East,36,36,40
+2014,14714,"16th Division, Islamic Front, Jabhat Fateh al-Sham",IS,formally organized groups,Syria,Middle East,35,35,35
+2014,4948,Birom,Fulani,communal identity groups,Nigeria,Africa,34,34,139
+2014,13202,Awlad Suleiman,Toubou,communal identity groups,Libya,Africa,34,34,40
+2014,13384,anti-Balaka,UPC,formally organized groups,Central African Republic,Africa,34,34,34
+2014,13391,Gulf Cartel - Dragones de Sheyla faction,Gulf Cartel - Los Fresitas faction,formally organized groups,Mexico,Americas,34,34,55
+2014,12994,"IS, Jabhat Fateh al-Sham",PYD,formally organized groups,Syria,Middle East,32,33,33
+2014,13427,"Jabhat Fateh al-Sham, Liwa al-Aqsa",SRF,formally organized groups,Syria,Middle East,31,31,32
+2014,13668,IS,Southern Front,formally organized groups,Syria,Middle East,31,31,31
+2014,16723,M18,MS-13,formally organized groups,"El Salvador, Honduras",Americas,31,31,31
+2014,4781,Fulani,Tuareg,communal identity groups,Mali,Africa,30,30,30
+2014,13221,Raia Mutomboki - Bravo,Raia Mutomboki - Makombo,formally organized groups,DR Congo (Zaire),Africa,30,30,30
+2014,13730,Toubou,Tuareg,communal identity groups,Libya,Africa,21,30,30
+2014,14340,ASL,LNA,formally organized groups,Libya,Africa,29,29,31
+2014,13196,Bani Hilal,Nubian Dabudiya,communal identity groups,Egypt,Middle East,28,28,28
+2014,13393,Sinaloa Cartel - Los Chavez Matamoros faction,Sinaloa Cartel - Los Salgueiro faction,formally organized groups,Mexico,Americas,28,28,28
+2014,14873,IS,"Islamic Front, SRF",formally organized groups,Syria,Middle East,22,27,31
+2014,14900,Ahrar Ghurayan,PYD,formally organized groups,Syria,Middle East,19,27,33
+2015,13702,IS,"Jaysh al-Sanadid, Khabour Guards, MFS, PYD",formally organized groups,Syria,Middle East,1346,1356,1378
+2015,4979,Jalisco Cartel New Generation,Los Zetas,formally organized groups,Mexico,Americas,1299,1299,1299
+2015,13744,Euphrates Vulcano,IS,formally organized groups,Syria,Middle East,1113,1132,1139
+2015,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,946,946,946
+2015,13745,Fatah Halab,IS,formally organized groups,Syria,Middle East,855,878,908
+2015,4980,Cartel Independiente de Acapulco,La Barredora,formally organized groups,Mexico,Americas,41,754,754
+2015,4933,Gulf Cartel,Los Zetas,formally organized groups,Mexico,Americas,606,606,606
+2015,13022,IS,PYD,formally organized groups,Syria,Middle East,535,537,549
+2015,13704,IS,"Jaysh al-Sanadid, MFS, PYD",formally organized groups,Syria,Middle East,537,537,546
+2015,13616,IS,SDF,formally organized groups,Syria,Middle East,491,496,519
+2015,13204,Benghazi Revolutionaries Shura Council,Forces of the House of Representatives,formally organized groups,Libya,Africa,418,428,430
+2015,13695,Forces of the House of Representatives,IS,formally organized groups,Libya,Africa,343,348,368
+2015,13748,"Ahrar al-Sham, Jabhat Fateh al-Sham",IS,formally organized groups,Syria,Middle East,324,325,330
+2015,13709,"Aknaf Bait al-Maqdis, Jaysh al-Islam, Sham al-Rasul Brigade, Southern Front",IS,formally organized groups,Syria,Middle East,272,296,366
+2015,13408,Sinaloa Cartel,Tijuana Cartel,formally organized groups,Mexico,Americas,292,292,292
+2015,13540,IS,Taleban,formally organized groups,Afghanistan,Asia,285,292,450
+2015,13587,AQAP,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,253,255,259
+2015,4666,Ma'aliyah,Rizeigat Baggara,communal identity groups,Sudan,Africa,171,252,252
+2015,11053,Beltrán Leyva Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,247,247,247
+2015,13558,Fulani,Salamat Baggara,communal identity groups,Sudan,Africa,245,245,245
+2015,13801,Mare’ Operations Room,IS,formally organized groups,Syria,Middle East,201,204,204
+2015,4634,Habaniya,Rizeigat Baggara,communal identity groups,Sudan,Africa,198,198,198
+2015,13725,Eastern Qalamoun Operations Room,IS,formally organized groups,Syria,Middle East,177,178,178
+2015,11675,Agatu,Fulani,communal identity groups,Nigeria,Africa,117,168,190
+2015,13384,anti-Balaka,UPC,formally organized groups,Central African Republic,Africa,164,164,188
+2015,13642,IS,Yan Gora,formally organized groups,Nigeria,Africa,142,142,142
+2015,13586,Taleban,High Council of Afghanistan Islamic Emirate,formally organized groups,Afghanistan,Asia,134,134,135
+2015,13705,DPF,IS,formally organized groups,Libya,Africa,122,133,139
+2015,13597,IS,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,128,128,128
+2015,11211,Al-Zayadia,Berti,communal identity groups,Sudan,Africa,127,127,127
+2015,13404,Harkat Hazm,Jabhat Fateh al-Sham,formally organized groups,Syria,Middle East,119,119,119
+2015,4948,Birom,Fulani,communal identity groups,Nigeria,Africa,117,117,123
+2015,11191,Christians (CAR),Muslims (CAR),communal identity groups,Central African Republic,Africa,111,111,111
+2015,4704,Pokot,Turkana,communal identity groups,Kenya,Africa,102,102,129
+2015,4850,Dinka,Nuer,communal identity groups,South Sudan,Africa,100,100,100
+2015,16723,M18,MS-13,formally organized groups,"Guatemala, Honduras, United States of America",Americas,8,93,93
+2015,13649,Luac Jang Dinka,Thiyic Dinka,communal identity groups,South Sudan,Africa,92,92,94
+2015,13732,Toubou,Zuwaya,communal identity groups,Libya,Africa,85,85,85
+2015,14506,IS,Shabab al-Tawhid wa al-Aqiyda,formally organized groups,Libya,Africa,39,85,101
+2015,14959,Authenticity and Development Front,IS,formally organized groups,Syria,Middle East,42,83,91
+2015,13730,Toubou,Tuareg,communal identity groups,"Libya, Niger",Africa,81,81,83
+2015,13681,"Kuei Dinka, Pakam Dinka",Rup Dinka,communal identity groups,South Sudan,Africa,78,78,78
+2015,13325,Hezbollah,IS,formally organized groups,Lebanon,Middle East,75,75,116
+2015,11058,Guerreros Unidos,Los Rojos,formally organized groups,Mexico,Americas,72,72,103
+2015,4973,Fulani,Tiv,communal identity groups,Nigeria,Africa,67,67,107
+2015,11777,Kuteb,Tiv,communal identity groups,Nigeria,Africa,64,64,64
+2015,13034,IS,Jabhat Fateh al-Sham,formally organized groups,Syria,Middle East,64,64,288
+2015,13739,Sinaloa Cartel - El Pepillo faction,Sinaloa Cartel - Los 28 faction,formally organized groups,Mexico,Americas,61,61,69
+2015,13712,Jaysh al Fatah Idlib,IS,formally organized groups,Syria,Middle East,53,59,59
+2015,13394,Los Ardillos,Los Rojos,formally organized groups,Mexico,Americas,56,56,69
+2015,13651,"High Council of Afghanistan Islamic Emirate, IS",Taleban,formally organized groups,Afghanistan,Asia,50,56,138
+2015,13737,Jalisco Cartel New Generation,Sinaloa Cartel,formally organized groups,Mexico,Americas,55,55,55
+2015,13738,Sinaloa Cartel,Forces of Damaso,formally organized groups,Mexico,Americas,55,55,63
+2015,4926,Samburu,Turkana,communal identity groups,Kenya,Africa,50,50,50
+2015,13533,Forces of Mullah Abdol Rauf Khadim,Taleban,formally organized groups,Afghanistan,Asia,50,50,50
+2015,13802,"Fatah Halab, Jabhat Fateh al-Sham",SDF,formally organized groups,Syria,Middle East,50,50,50
+2015,13808,"Ahrar al-Sham, Furqan Brigades, Jabhat Fateh al-Sham, Jaysh al-Islam, Yarmouk Army",Jaysh al-Jihad (Saraya al- Jihad),formally organized groups,Syria,Middle East,49,49,49
+2015,11480,JAS,Yan Gora,formally organized groups,Nigeria,Africa,44,48,48
+2015,4974,Misseriya,Ngok Dinka,communal identity groups,Sudan,Africa,46,47,47
+2015,11671,Hezbollah,Jabhat Fateh al-Sham,formally organized groups,Lebanon,Middle East,11,46,46
+2015,10823,Black Axe,Eyie,formally organized groups,Nigeria,Africa,43,43,43
+2015,11328,Ansar Dine,CMA,formally organized groups,Mali,Africa,42,42,42
+2015,13747,"Fatah Halab, Jabhat Fateh al-Sham",IS,formally organized groups,Syria,Middle East,42,42,42
+2015,13735,Sinaloa Cartel - Los Memos faction,Sinaloa Cartel - Los Salazar faction,formally organized groups,Mexico,Americas,41,41,41
+2015,13191,Supporters of APC,Supporters of PDP,supporters of parties or other organizations,Nigeria,Africa,39,39,45
+2015,13972,Comando Vermelho,PCC,formally organized groups,Brazil,Americas,38,38,38
+2015,4674,Misseriya,Rizeigat Abbala,communal identity groups,Sudan,Africa,23,29,29
+2015,4985,Deebam,Deewell,formally organized groups,Nigeria,Africa,29,29,29
+2015,13950,Eastern Ghouta Unified Military Command,IS,formally organized groups,Syria,Middle East,29,29,30
+2015,13746,Fatah Halab,SDF,formally organized groups,Syria,Middle East,28,28,28
+2015,13167,Fulani,Jukun,communal identity groups,Nigeria,Africa,27,27,35
+2015,15425,Anti-Bala,Bala na Cara,formally organized groups,Brazil,Americas,27,27,27
+2015,13729,Ajdabiya Revolutionaries Shura Council,Forces of the House of Representatives,formally organized groups,Libya,Africa,26,26,26
+2015,13741,Jaysh al-Mukhtar,MEK,formally organized groups,Iraq,Middle East,26,26,26
+2015,13937,BLA,UBA,formally organized groups,Pakistan,Asia,26,26,26
+2015,4895,Christians (Nigeria),Muslims (Nigeria),communal identity groups,Nigeria,Africa,25,25,25
+2015,10831,Black Axe,Maphite,formally organized groups,Nigeria,Africa,25,25,27
+2016,13616,IS,SDF,formally organized groups,Syria,Middle East,4097,4217,4551
+2016,11053,Beltrán Leyva Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,945,945,961
+2016,13832,Hawar Kilis Operations Room,IS,formally organized groups,Syria,Middle East,925,940,1020
+2016,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,934,934,934
+2016,13737,Jalisco Cartel New Generation,Sinaloa Cartel,formally organized groups,Mexico,Americas,725,725,725
+2016,4933,Gulf Cartel,Los Zetas,formally organized groups,Mexico,Americas,695,695,702
+2016,4979,Jalisco Cartel New Generation,Los Zetas,formally organized groups,Mexico,Americas,649,649,1400
+2016,13587,AQAP,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,590,593,605
+2016,14742,"Jabhat Fateh al-Sham, Rahman Corps",Jaysh al-Islam,formally organized groups,Syria,Middle East,534,576,720
+2016,13225,Luba,Batwa,communal identity groups,DR Congo (Zaire),Africa,81,508,859
+2016,13540,IS,Taleban,formally organized groups,Afghanistan,Asia,467,481,501
+2016,13786,"Ahrar al-Sham, Jabhat Fateh al-Sham, Southern Front",IS,formally organized groups,Syria,Middle East,425,433,440
+2016,13597,IS,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,415,415,423
+2016,14784,"Ahrar al-Sham, Jabhat Fateh al-Sham, Jaysh al-Islam, Jaysh Usud al-Sharqiya, Martyr Lieutenant Ahmed Abdou Brigades, Rahman Corps",IS,formally organized groups,Syria,Middle East,313,321,327
+2016,13833,Hawar Kilis Operations Room,SDF,formally organized groups,Syria,Middle East,264,268,307
+2016,13204,Benghazi Revolutionaries Shura Council,Forces of the House of Representatives,formally organized groups,Libya,Africa,230,230,287
+2016,13746,Fatah Halab,SDF,formally organized groups,Syria,Middle East,221,226,229
+2016,4973,Fulani,Tiv,communal identity groups,Nigeria,Africa,224,224,303
+2016,13802,"Fatah Halab, Jabhat Fateh al-Sham",SDF,formally organized groups,Syria,Middle East,186,192,238
+2016,13745,Fatah Halab,IS,formally organized groups,Syria,Middle East,179,186,189
+2016,13586,Taleban,High Council of Afghanistan Islamic Emirate,formally organized groups,Afghanistan,Asia,184,184,370
+2016,13408,Sinaloa Cartel,Tijuana Cartel,formally organized groups,Mexico,Americas,174,174,174
+2016,11675,Agatu,Fulani,communal identity groups,Nigeria,Africa,154,154,372
+2016,4677,Murle,Nuer,communal identity groups,Ethiopia,Africa,150,150,216
+2016,14241,"Anti-Balaka - Mokom, FPRC, MPC, RPRC",UPC,formally organized groups,Central African Republic,Africa,147,147,147
+2016,4895,Christians (Nigeria),Muslims (Nigeria),communal identity groups,Nigeria,Africa,117,129,147
+2016,13798,Ahrar al-Sham,Liwa al-Aqsa,formally organized groups,Syria,Middle East,53,124,197
+2016,13034,IS,Jabhat Fateh al-Sham,formally organized groups,"Lebanon, Syria",Middle East,104,104,134
+2016,4660,Lou Nuer,Murle,communal identity groups,South Sudan,Africa,101,101,101
+2016,13695,Forces of the House of Representatives,IS,formally organized groups,Libya,Africa,86,87,152
+2016,13864,"Panyar Dinka, Rek Dinka",Waat Dinka,communal identity groups,South Sudan,Africa,86,86,86
+2016,15425,Anti-Bala,Bala na Cara,formally organized groups,Brazil,Americas,83,83,88
+2016,13837,"Jaysh al-Islam, Jaysh Usud al-Sharqiya, Martyr Lieutenant Ahmed Abdou Brigades, Rahman Corps",Tahrir al- Sham Army,formally organized groups,Syria,Middle East,73,73,75
+2016,13912,"APCLS, FDLR-FOCA, Nyatura Love","Mayi Mayi Mazembe, NDC-R",formally organized groups,DR Congo (Zaire),Africa,73,73,73
+2016,15034,MDF,SPLM/A-North,formally organized groups,South Sudan,Africa,70,70,70
+2016,13683,CMA,GATIA,formally organized groups,Mali,Africa,65,66,112
+2016,13705,DPF,IS,formally organized groups,Libya,Africa,65,65,65
+2016,14352,Bahemba,Bambuti,communal identity groups,DR Congo (Zaire),Africa,0,65,65
+2016,13394,Los Ardillos,Los Rojos,formally organized groups,Mexico,Americas,62,62,177
+2016,13863,Panyar Dinka,Waat Dinka,communal identity groups,South Sudan,Africa,62,62,62
+2016,10823,Black Axe,Eyie,formally organized groups,Nigeria,Africa,59,59,60
+2016,13924,SDB,Forces of the House of Representatives,formally organized groups,Libya,Africa,50,58,68
+2016,14134,Bwatiye,Fulani,communal identity groups,Nigeria,Africa,58,58,63
+2016,13801,Mare’ Operations Room,IS,formally organized groups,Syria,Middle East,47,54,54
+2016,14777,"Aknaf Bait al-Maqdis, Jabhat Fateh al-Sham, Jaysh al-Islam, Sons of Yarmouk Movement, Southern Front",IS,formally organized groups,Syria,Middle East,45,50,55
+2016,13810,Los Zetas - Jorge Ivan Hernandez Cantu faction,Los Zetas - Juan Pedro Salvador Saldivar Farias faction,formally organized groups,Mexico,Americas,48,48,48
+2016,13361,Hutu,Nande,communal identity groups,DR Congo (Zaire),Africa,45,45,45
+2016,13558,Fulani,Salamat Baggara,communal identity groups,Sudan,Africa,45,45,45
+2016,13928,SRF,Subol Al-Salam Brigade,formally organized groups,Libya,Africa,44,44,44
+2016,11055,Los Zetas - Cártel del Noreste faction,Zetas Vieja Escuela,formally organized groups,Mexico,Americas,43,43,43
+2016,13842,Awlad Omran clan (Misseriya),Awlad Serur clan (Misseriya),communal identity groups,Sudan,Africa,43,43,43
+2016,13717,Ahrar al-Sham,Jabhat Fateh al-Sham,formally organized groups,Syria,Middle East,39,42,48
+2016,13668,IS,Southern Front,formally organized groups,"Jordan, Syria",Middle East,41,41,43
+2016,14072,Bahararsame subclan of Dhulbahante clan (Darod),Qayaad subclan of Dhulbahante clan (Darod),communal identity groups,Somalia,Africa,41,41,80
+2016,13584,Masalit,Rizeigat Baggara,communal identity groups,Sudan,Africa,39,39,39
+2016,13729,Ajdabiya Revolutionaries Shura Council,Forces of the House of Representatives,formally organized groups,Libya,Africa,11,39,39
+2016,13642,IS,Yan Gora,formally organized groups,Nigeria,Africa,37,37,37
+2016,4988,Greenlanders,NDV,formally organized groups,Nigeria,Africa,36,36,36
+2016,13712,Jaysh al Fatah Idlib,IS,formally organized groups,Syria,Middle East,31,36,37
+2016,13972,Comando Vermelho,PCC,formally organized groups,"Brazil, Paraguay",Americas,35,35,36
+2016,13384,anti-Balaka,UPC,formally organized groups,Central African Republic,Africa,33,33,33
+2016,13888,Fulani,"Koulango , Lobi, Malinké",communal identity groups,Ivory Coast,Africa,33,33,33
+2016,14763,IS,"Nour al-Din Zenki, Sham Legion",formally organized groups,Syria,Middle East,32,32,50
+2016,4767,Marakwet,Pokot,communal identity groups,Kenya,Africa,30,30,30
+2016,11859,Awlad Suleiman,Qadhadhfa,communal identity groups,Libya,Africa,30,30,33
+2016,13749,Bakonzo,Bamba,communal identity groups,Uganda,Africa,30,30,30
+2016,15614,"Bonde dos 13, PCC",Comando Vermelho,formally organized groups,Brazil,Americas,30,30,30
+2016,13728,DPF,Forces of the House of Representatives,formally organized groups,Libya,Africa,29,29,29
+2016,16723,M18,MS-13,formally organized groups,"El Salvador, Guatemala, Honduras, United States of America",Americas,29,29,29
+2016,4582,Anuak,Nuer,communal identity groups,Ethiopia,Africa,28,28,64
+2016,4666,Ma'aliyah,Rizeigat Baggara,communal identity groups,Sudan,Africa,27,27,27
+2016,13698,Deebam,NDV,formally organized groups,Nigeria,Africa,26,26,34
+2016,13920,Mahadi,Rizeigat Abbala,communal identity groups,Sudan,Africa,26,26,26
+2016,13796,IS,NSA,formally organized groups,Syria,Middle East,25,25,25
+2017,13616,IS,SDF,formally organized groups,Syria,Middle East,8379,9454,11727
+2017,14285,Comando Vermelho,GDE,formally organized groups,Brazil,Americas,2666,2666,2666
+2017,13737,Jalisco Cartel New Generation,Sinaloa Cartel,formally organized groups,Mexico,Americas,2111,2111,2142
+2017,4979,Jalisco Cartel New Generation,Los Zetas,formally organized groups,Mexico,Americas,1858,1858,1914
+2017,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,1257,1257,1289
+2017,13408,Sinaloa Cartel,Tijuana Cartel,formally organized groups,Mexico,Americas,929,929,929
+2017,13940,Jalisco Cartel New Generation,La Nueva Familia,formally organized groups,Mexico,Americas,825,826,826
+2017,4933,Gulf Cartel,Los Zetas,formally organized groups,Mexico,Americas,825,825,825
+2017,14322,"Gulf Cartel, Los Zetas",Jalisco Cartel New Generation,formally organized groups,Mexico,Americas,731,731,731
+2017,14097,IS,HTS,formally organized groups,Syria,Middle East,572,591,592
+2017,11053,Beltrán Leyva Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,472,472,472
+2017,13738,Sinaloa Cartel,Forces of Damaso,formally organized groups,Mexico,Americas,459,459,466
+2017,14324,"Ahrar al-Sham, HTS, Southern Front",IS,formally organized groups,Syria,Middle East,389,394,401
+2017,14127,Liwa al-Aqsa,HTS,formally organized groups,Syria,Middle East,381,393,393
+2017,13384,anti-Balaka,UPC,formally organized groups,Central African Republic,Africa,342,392,468
+2017,13833,Hawar Kilis Operations Room,SDF,formally organized groups,Syria,Middle East,369,381,403
+2017,13204,Benghazi Revolutionaries Shura Council,Forces of the House of Representatives,formally organized groups,Libya,Africa,377,378,480
+2017,13587,AQAP,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,352,373,432
+2017,14090,"anti-Balaka, FPRC-AK",FPRC,formally organized groups,Central African Republic,Africa,360,367,403
+2017,13225,Luba,Batwa,communal identity groups,DR Congo (Zaire),Africa,355,358,362
+2017,13540,IS,Taleban,formally organized groups,"Afghanistan, Pakistan",Asia,318,343,396
+2017,14096,Jaysh al-Islam,"HTS, Rahman Corps",formally organized groups,Syria,Middle East,328,333,364
+2017,13832,Hawar Kilis Operations Room,IS,formally organized groups,Syria,Middle East,252,277,356
+2017,4683,Oromo,Somali,communal identity groups,Ethiopia,Africa,258,276,300
+2017,14095,Ahrar al-Sham,HTS,formally organized groups,Syria,Middle East,207,215,242
+2017,14137,Hezbollah,HTS,formally organized groups,Lebanon,Middle East,190,190,190
+2017,13924,SDB,Forces of the House of Representatives,formally organized groups,Libya,Africa,87,175,175
+2017,15614,"Bonde dos 13, PCC",Comando Vermelho,formally organized groups,Brazil,Americas,175,175,177
+2017,14167,Pakam Dinka,Rup Dinka,communal identity groups,South Sudan,Africa,172,172,172
+2017,13975,NDC-R,Mayi Mayi Mazembe,formally organized groups,DR Congo (Zaire),Africa,155,155,158
+2017,13984,Wanhihem,Wanikade,communal identity groups,Nigeria,Africa,150,150,150
+2017,14134,Bwatiye,Fulani,communal identity groups,Nigeria,Africa,142,142,142
+2017,4625,Fulani,Mambila,communal identity groups,Nigeria,Africa,141,141,351
+2017,14309,IS,"HTS, Southern Front",formally organized groups,Syria,Middle East,124,130,130
+2017,11055,Los Zetas - Cártel del Noreste faction,Zetas Vieja Escuela,formally organized groups,Mexico,Americas,128,128,128
+2017,13971,FDN,PCC,formally organized groups,Brazil,Americas,103,103,103
+2017,4594,Bor Dinka,Murle,communal identity groups,South Sudan,Africa,95,96,101
+2017,11480,JAS,Yan Gora,formally organized groups,Nigeria,Africa,94,94,97
+2017,14183,RMDC,Groupe de Sécurité (Nyatura Kasongo),formally organized groups,DR Congo (Zaire),Africa,92,92,92
+2017,13597,IS,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,81,90,90
+2017,13394,Los Ardillos,Los Rojos,formally organized groups,Mexico,Americas,89,89,90
+2017,14000,anti-Balaka,MPC,formally organized groups,Central African Republic,Africa,77,79,80
+2017,4973,Fulani,Tiv,communal identity groups,Nigeria,Africa,66,73,95
+2017,13586,Taleban,High Council of Afghanistan Islamic Emirate,formally organized groups,Afghanistan,Asia,67,72,110
+2017,14083,Fulani,Irigwe,communal identity groups,Nigeria,Africa,69,72,72
+2017,4666,Ma'aliyah,Rizeigat Baggara,communal identity groups,Sudan,Africa,68,68,70
+2017,13972,Comando Vermelho,PCC,formally organized groups,Brazil,Americas,64,64,64
+2017,14081,Comités locaux de vigilance,JAS,formally organized groups,Cameroon,Africa,62,62,63
+2017,14258,anti-Balaka,Peuhl militia (Zemio),formally organized groups,Central African Republic,Africa,62,62,70
+2017,14313,"Ahrar al-Sham, FSA, HTS, Jaysh al-Islam",IS,formally organized groups,Syria,Middle East,51,60,62
+2017,13695,Forces of the House of Representatives,IS,formally organized groups,Libya,Africa,59,59,83
+2017,13961,"Chokwe, Pende","Luba, Lulua",communal identity groups,DR Congo (Zaire),Africa,58,58,58
+2017,11704,anti-Balaka,FPRC,formally organized groups,Central African Republic,Africa,54,54,56
+2017,14089,3R,anti-Balaka,formally organized groups,Central African Republic,Africa,51,54,98
+2017,4638,Hema,Lendu,communal identity groups,DR Congo (Zaire),Africa,53,53,53
+2017,13963,Hamar,Kababish,communal identity groups,Sudan,Africa,53,53,54
+2017,14216,Ingessana,Uduk,communal identity groups,"South Sudan, Sudan",Africa,52,52,52
+2017,14124,Nour al-Din Zenki,HTS,formally organized groups,Syria,Middle East,50,51,52
+2017,13683,CMA,GATIA,formally organized groups,Mali,Africa,36,47,96
+2017,4637,Hausa,Yoruba,communal identity groups,Nigeria,Africa,46,46,46
+2017,13698,Deebam,NDV,formally organized groups,Nigeria,Africa,44,44,47
+2017,14229,Ayiel Dinka,Waat Dinka,communal identity groups,South Sudan,Africa,44,44,44
+2017,14234,"Anas al-Dabbashi Brigade, Brigade 48","Operations Room Combating Daesh, Shuhada al-Wadi militia",formally organized groups,Libya,Africa,43,43,43
+2017,14305,Jalwau Dinka,Thiyic Dinka,communal identity groups,South Sudan,Africa,43,43,43
+2017,9708,Habaniya,Salamat Baggara,communal identity groups,Sudan,Africa,41,41,41
+2017,4881,Bor Dinka,Mundari,communal identity groups,South Sudan,Africa,36,40,44
+2017,14073,Al-Shabaab,Aaro Aaro,formally organized groups,Somalia,Africa,39,39,39
+2017,13563,Aguok,Apuk Giir,communal identity groups,South Sudan,Africa,38,38,38
+2017,13879,Ikot-Offiong,Oku Iboku,communal identity groups,Nigeria,Africa,25,37,99
+2017,13985,Fulani,Kadara,communal identity groups,Nigeria,Africa,37,37,37
+2017,14067,SPLM/A-North,SPLM/A-North - MA,formally organized groups,Sudan,Africa,27,37,37
+2017,14224,PCC,Sindicato do Crime,formally organized groups,Brazil,Americas,37,37,37
+2017,14109,"GATIA, MSA",IS,formally organized groups,Mali,Africa,36,36,66
+2017,5039,Dogon,Fulani,communal identity groups,Mali,Africa,35,35,90
+2017,10823,Black Axe,Eyie,formally organized groups,Nigeria,Africa,26,33,33
+2017,13717,Ahrar al-Sham,Jabhat Fateh al-Sham,formally organized groups,Syria,Middle East,30,33,37
+2017,13760,FPRC,UPC,formally organized groups,Central African Republic,Africa,33,33,33
+2017,14101,Ahrar al-Sham,"Hamza Division, Liwa al-Sultan Murad",formally organized groups,Syria,Middle East,33,33,33
+2017,14141,IS,"HTS, Saraya Ahl al-Sham",formally organized groups,Lebanon,Middle East,33,33,33
+2017,14778,"Aknaf Bait al-Maqdis, HTS, Jaysh al-Islam, Sons of Yarmouk Movement, Southern Front",IS,formally organized groups,Syria,Middle East,32,33,33
+2017,4660,Lou Nuer,Murle,communal identity groups,South Sudan,Africa,32,32,42
+2017,11721,Misseriya,Salamat Baggara,communal identity groups,Sudan,Africa,32,32,32
+2017,4853,Rizeigat Abbala,Zaghawa,communal identity groups,Sudan,Africa,31,31,31
+2017,13728,DPF,Forces of the House of Representatives,formally organized groups,Libya,Africa,31,31,31
+2017,13786,"Ahrar al-Sham, Jabhat Fateh al-Sham, Southern Front",IS,formally organized groups,Syria,Middle East,30,31,32
+2017,14068,Aliap Dinka,Atuot Dinka,communal identity groups,South Sudan,Africa,30,30,30
+2017,14241,"Anti-Balaka - Mokom, FPRC, MPC, RPRC",UPC,formally organized groups,Central African Republic,Africa,30,30,30
+2017,13841,IS,Jaysh al-Asha’er,formally organized groups,Syria,Middle East,21,29,32
+2017,4980,Cartel Independiente de Acapulco,La Barredora,formally organized groups,Mexico,Americas,28,28,28
+2017,13678,Toubou,Zaghawa,communal identity groups,Chad,Africa,28,28,34
+2017,14110,IS,MSA,formally organized groups,Mali,Africa,27,27,27
+2017,14237,"Bambuti, Batwa",Batabwa,communal identity groups,DR Congo (Zaire),Africa,27,27,603
+2017,13726,IS,Jaysh al-Islam,formally organized groups,Syria,Middle East,26,26,26
+2018,13616,IS,SDF,formally organized groups,Syria,Middle East,3805,3901,4458
+2018,13737,Jalisco Cartel New Generation,Sinaloa Cartel,formally organized groups,Mexico,Americas,2757,2758,3060
+2018,14285,Comando Vermelho,GDE,formally organized groups,Brazil,Americas,2334,2334,2334
+2018,14532,Jalisco Cartel New Generation,Santa Rosa de Lima Cartel,formally organized groups,Mexico,Americas,2228,2228,2228
+2018,4979,Jalisco Cartel New Generation,Los Zetas,formally organized groups,Mexico,Americas,2008,2011,2374
+2018,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,1363,1363,1428
+2018,14809,"23rd Division, Jaysh al Nasr, Jaysh al-Nukhba, Sham Legion, SNA, Syrian Liberation Front",SDF,formally organized groups,Syria,Middle East,845,1333,1389
+2018,14807,"23rd Division, Ahrar al-Sham, Jaysh al Nasr, Jaysh al-Nukhba, Nour al-Din Zenki, Sham Legion, SNA",SDF,formally organized groups,"Syria, Turkey",Middle East,658,1129,1176
+2018,13940,Jalisco Cartel New Generation,La Nueva Familia,formally organized groups,Mexico,Americas,966,966,977
+2018,9282,Banunu,Batende,communal identity groups,DR Congo (Zaire),Africa,523,875,878
+2018,4638,Hema,Lendu,communal identity groups,DR Congo (Zaire),Africa,702,702,717
+2018,14319,Gulf Cartel,Jalisco Cartel New Generation,formally organized groups,Mexico,Americas,596,596,604
+2018,13540,IS,Taleban,formally organized groups,Afghanistan,Asia,300,577,689
+2018,4973,Fulani,Tiv,communal identity groups,Nigeria,Africa,539,559,681
+2018,14456,Jalisco Cartel New Generation,Nueva Plaza Cartel,formally organized groups,Mexico,Americas,543,543,560
+2018,14370,"Suqour al-Sham, Syrian Liberation Front",HTS,formally organized groups,Syria,Middle East,466,471,480
+2018,11053,Beltrán Leyva Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,169,463,482
+2018,13728,DPF,Forces of the House of Representatives,formally organized groups,Libya,Africa,269,286,382
+2018,4948,Birom,Fulani,communal identity groups,Nigeria,Africa,277,283,335
+2018,13587,AQAP,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,192,211,240
+2018,14542,Amhara,Qimant,communal identity groups,Ethiopia,Africa,207,207,207
+2018,14097,IS,HTS,formally organized groups,Syria,Middle East,206,206,257
+2018,14460,Jie,Murle,communal identity groups,South Sudan,Africa,182,182,182
+2018,13384,anti-Balaka,UPC,formally organized groups,Central African Republic,Africa,178,178,180
+2018,13972,Comando Vermelho,PCC,formally organized groups,Brazil,Americas,175,176,193
+2018,14812,"National Front for Liberation, SNA, Syrian Liberation Front",SDF,formally organized groups,Syria,Middle East,158,161,189
+2018,14083,Fulani,Irigwe,communal identity groups,Nigeria,Africa,138,153,159
+2018,14134,Bwatiye,Fulani,communal identity groups,Nigeria,Africa,111,133,174
+2018,14606,Los Aztecas,La Linea,formally organized groups,Mexico,Americas,132,132,133
+2018,15614,"Bonde dos 13, PCC",Comando Vermelho,formally organized groups,Brazil,Americas,125,125,126
+2018,14808,"National Front for Liberation, SNA",SDF,formally organized groups,Syria,Middle East,109,109,169
+2018,14309,IS,"HTS, Southern Front",formally organized groups,Syria,Middle East,106,106,107
+2018,14372,Forces of Ibrahim Jadhran,Forces of the House of Representatives,formally organized groups,Libya,Africa,100,106,114
+2018,4742,Borana,Garre,communal identity groups,Ethiopia,Africa,39,87,95
+2018,14635,Fulani,Yandang,communal identity groups,Nigeria,Africa,27,83,84
+2018,14662,Hausa,Kadara,communal identity groups,Nigeria,Africa,81,81,81
+2018,14406,"Brigade 301, Ghaniwa Brigade, Nawasi Battalion, TRB",Kaniyat,formally organized groups,Libya,Africa,78,78,78
+2018,13695,Forces of the House of Representatives,IS,formally organized groups,Libya,Africa,74,77,90
+2018,14109,"GATIA, MSA",IS,formally organized groups,"Mali, Niger",Africa,77,77,113
+2018,14072,Bahararsame subclan of Dhulbahante clan (Darod),Qayaad subclan of Dhulbahante clan (Darod),communal identity groups,Somalia,Africa,72,72,140
+2018,14217,MNLC,RJ,formally organized groups,Central African Republic,Africa,69,69,69
+2018,14305,Jalwau Dinka,Thiyic Dinka,communal identity groups,South Sudan,Africa,44,66,66
+2018,14324,"Ahrar al-Sham, HTS, Southern Front",IS,formally organized groups,Syria,Middle East,64,64,64
+2018,14474,National Front for Liberation,HTS,formally organized groups,Syria,Middle East,61,61,63
+2018,14512,AQAP,IS,formally organized groups,Yemen (North Yemen),Middle East,23,60,95
+2018,14424,"Aknaf Bait al-Maqdis, HTS, Jaysh al-Islam",IS,formally organized groups,Syria,Middle East,58,58,59
+2018,4974,Misseriya,Ngok Dinka,communal identity groups,Sudan,Africa,55,57,58
+2018,4683,Oromo,Somali,communal identity groups,"Djibouti, Ethiopia",Africa,49,56,86
+2018,13586,Taleban,High Council of Afghanistan Islamic Emirate,formally organized groups,Afghanistan,Asia,54,54,94
+2018,14520,Bassa Kwomu,Egbura Mozum,communal identity groups,Nigeria,Africa,24,54,119
+2018,14174,NAS,SPLM/A - IO,formally organized groups,South Sudan,Africa,51,51,51
+2018,14402,APCLS,NDC-R,formally organized groups,DR Congo (Zaire),Africa,45,45,52
+2018,4632,Gumuz,Oromo,communal identity groups,Ethiopia,Africa,44,44,44
+2018,11055,Los Zetas - Cártel del Noreste faction,Zetas Vieja Escuela,formally organized groups,Mexico,Americas,44,44,49
+2018,14623,Forces of the Presidential Leadership Council,STC,formally organized groups,Yemen (North Yemen),Middle East,41,44,44
+2018,14478,"Gok Dinka, Jalwau Dinka","Luac Jang Dinka, Thiyic Dinka",communal identity groups,South Sudan,Africa,42,42,42
+2018,14516,Fuerza Anti Unión,La Union de Tepito,formally organized groups,Mexico,Americas,40,41,41
+2018,11711,Misseriya,Nuer,communal identity groups,"South Sudan, Sudan",Africa,39,39,39
+2018,14435,"Jabhat al-Samud, Kaniyat",TPF,formally organized groups,Libya,Africa,35,39,39
+2018,13988,Dozos (Mali),JNIM,formally organized groups,Mali,Africa,38,38,41
+2018,14564,"CMC, NDC-R",RMDC,formally organized groups,DR Congo (Zaire),Africa,38,38,38
+2018,4895,Christians (Nigeria),Muslims (Nigeria),communal identity groups,Nigeria,Africa,36,36,80
+2018,14547,APCLS,"APCLS-R, NDC-R",formally organized groups,DR Congo (Zaire),Africa,35,35,35
+2018,14369,Syrian Liberation Front,HTS,formally organized groups,Syria,Middle East,34,34,34
+2018,14650,Lunguda,Waja,communal identity groups,Nigeria,Africa,29,34,41
+2018,14110,IS,MSA,formally organized groups,"Mali, Niger",Africa,33,33,61
+2018,5039,Dogon,Fulani,communal identity groups,Mali,Africa,32,32,47
+2018,13597,IS,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,25,32,32
+2018,14459,Bul Nuer,"Kongor Dinka, Lou Dinka",communal identity groups,South Sudan,Africa,32,32,32
+2018,14471,Oromo,"Dorze, Gamo, Guraghe, Silt'e, Wolayta",communal identity groups,Ethiopia,Africa,32,32,32
+2018,14499,Biide subclan of Habar Jeclo (Isaaq),Sa'ad subclan of Habar Yonis (Isaaq),communal identity groups,Somalia,Africa,29,32,32
+2018,14648,"National Front for Liberation, SNA",Tajamu Shuhada al-Sharqiya,formally organized groups,Syria,Middle East,32,32,32
+2018,14138,GATIA,IS,formally organized groups,Mali,Africa,23,30,30
+2018,14378,FPRC,MPC,formally organized groups,Central African Republic,Africa,22,30,30
+2018,14674,Jalisco Cartel New Generation,La Familia,formally organized groups,Mexico,Americas,30,30,719
+2018,11704,anti-Balaka,FPRC,formally organized groups,Central African Republic,Africa,28,28,28
+2018,13202,Awlad Suleiman,Toubou,communal identity groups,Libya,Africa,28,28,37
+2018,15003,ELN,EPL–Los Pelusos,formally organized groups,Colombia,Americas,23,27,27
+2018,4703,Toposa,Turkana,communal identity groups,South Sudan,Africa,26,26,26
+2018,14076,Daoussak (Tuareg),Fulani,communal identity groups,Niger,Africa,26,26,26
+2018,14470,Oromo,"Gamo, Guraghe",communal identity groups,Ethiopia,Africa,26,26,26
+2018,4745,Gedeo,Guji,communal identity groups,Ethiopia,Africa,24,25,97
+2018,14289,CMC,Mayi Mayi Mazembe,formally organized groups,DR Congo (Zaire),Africa,25,25,30
+2018,14592,Chiebiliew Yoal (Lou Nuer),Cie Bol,communal identity groups,"Kenya, South Sudan",Africa,25,25,36
+2019,14532,Jalisco Cartel New Generation,Santa Rosa de Lima Cartel,formally organized groups,Mexico,Americas,2881,2881,2906
+2019,13737,Jalisco Cartel New Generation,Sinaloa Cartel,formally organized groups,Mexico,Americas,2719,2719,2729
+2019,13616,IS,SDF,formally organized groups,Syria,Middle East,1724,1775,2182
+2019,14803,SNA,SDF,formally organized groups,"Syria, Turkey",Middle East,1084,1290,1338
+2019,14456,Jalisco Cartel New Generation,Nueva Plaza Cartel,formally organized groups,Mexico,Americas,1275,1275,1275
+2019,14285,Comando Vermelho,GDE,formally organized groups,Brazil,Americas,1178,1178,1178
+2019,4979,Jalisco Cartel New Generation,Los Zetas,formally organized groups,Mexico,Americas,1152,1152,1152
+2019,13940,Jalisco Cartel New Generation,La Nueva Familia,formally organized groups,Mexico,Americas,996,996,1038
+2019,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,948,948,949
+2019,4638,Hema,Lendu,communal identity groups,DR Congo (Zaire),Africa,239,241,241
+2019,13972,Comando Vermelho,PCC,formally organized groups,Brazil,Americas,239,239,239
+2019,14717,FPRC,MLCJ,formally organized groups,Central African Republic,Africa,213,213,213
+2019,14602,"APCLS, CMC",NDC-R,formally organized groups,DR Congo (Zaire),Africa,173,173,173
+2019,4795,Jukun,Tiv,communal identity groups,Nigeria,Africa,137,162,223
+2019,14808,"National Front for Liberation, SNA",SDF,formally organized groups,Syria,Middle East,157,157,194
+2019,11053,Beltrán Leyva Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,125,156,158
+2019,13985,Fulani,Kadara,communal identity groups,Nigeria,Africa,144,151,281
+2019,14474,National Front for Liberation,HTS,formally organized groups,Syria,Middle East,151,151,151
+2019,14210,CMC,NDC-R,formally organized groups,DR Congo (Zaire),Africa,142,144,181
+2019,14097,IS,HTS,formally organized groups,Syria,Middle East,114,133,141
+2019,13587,AQAP,Forces of the Presidential Leadership Council,formally organized groups,"United States of America, Yemen (North Yemen)",Middle East; Americas,113,127,132
+2019,14623,Forces of the Presidential Leadership Council,STC,formally organized groups,Yemen (North Yemen),Middle East,108,127,174
+2019,10823,Black Axe,Eyie,formally organized groups,Nigeria,Africa,112,112,124
+2019,14460,Jie,Murle,communal identity groups,South Sudan,Africa,98,98,98
+2019,14835,Jalisco Cartel New Generation,Los Rojos,formally organized groups,Mexico,Americas,91,91,91
+2019,14704,Beni Amir,Nuba,communal identity groups,Sudan,Africa,85,85,97
+2019,4933,Gulf Cartel,Los Zetas,formally organized groups,Mexico,Americas,83,83,91
+2019,14574,Gak Dinka,Manuer Dinka,communal identity groups,South Sudan,Africa,79,79,79
+2019,14512,AQAP,IS,formally organized groups,Yemen (North Yemen),Middle East,6,78,78
+2019,14542,Amhara,Qimant,communal identity groups,Ethiopia,Africa,78,78,78
+2019,4739,Amhara,Oromo,communal identity groups,Ethiopia,Africa,76,76,76
+2019,4575,Alur,Lendu,communal identity groups,DR Congo (Zaire),Africa,67,67,67
+2019,14695,SLM/A - MA,SLM/A - SB,formally organized groups,Sudan,Africa,67,67,67
+2019,13384,anti-Balaka,UPC,formally organized groups,Central African Republic,Africa,65,65,145
+2019,14747,Dadjo,Mouro,communal identity groups,Chad,Africa,65,65,65
+2019,15260,Cartel Independiente de Acapulco,Los Virus,formally organized groups,Mexico,Americas,65,65,65
+2019,13586,Taleban,High Council of Afghanistan Islamic Emirate,formally organized groups,"Afghanistan, Pakistan",Asia,61,62,67
+2019,14733,Ahali,Toubou,communal identity groups,Libya,Africa,0,62,67
+2019,14928,Comando Classe A,Comando Vermelho,formally organized groups,Brazil,Americas,62,62,62
+2019,5039,Dogon,Fulani,communal identity groups,Mali,Africa,61,61,127
+2019,13971,FDN,PCC,formally organized groups,Brazil,Americas,55,55,55
+2019,15614,"Bonde dos 13, PCC",Comando Vermelho,formally organized groups,Brazil,Americas,55,55,55
+2019,4610,Dir clan,Sa'ad subclan of Habar Gidir clan (Hawiye),communal identity groups,Somalia,Africa,30,53,53
+2019,14727,CNPSC,Ngumino,formally organized groups,DR Congo (Zaire),Africa,53,53,253
+2019,14690,Amhara,Gumuz,communal identity groups,Ethiopia,Africa,52,52,228
+2019,4660,Lou Nuer,Murle,communal identity groups,South Sudan,Africa,50,51,51
+2019,13540,IS,Taleban,formally organized groups,Afghanistan,Asia,51,51,53
+2019,13728,DPF,Forces of the House of Representatives,formally organized groups,Libya,Africa,45,48,49
+2019,4924,Borana,Gabra,communal identity groups,Kenya,Africa,39,44,46
+2019,15595,Bonde do Maluco,Comando da Paz,formally organized groups,Brazil,Americas,44,44,44
+2019,13698,Deebam,NDV,formally organized groups,Nigeria,Africa,26,43,48
+2019,13695,Forces of the House of Representatives,IS,formally organized groups,Libya,Africa,40,42,45
+2019,14686,Latuka,Pari,communal identity groups,South Sudan,Africa,22,42,44
+2019,4850,Dinka,Nuer,communal identity groups,South Sudan,Africa,39,39,39
+2019,14291,CMA,MSA,formally organized groups,Mali,Africa,38,38,41
+2019,14516,Fuerza Anti Unión,La Union de Tepito,formally organized groups,Mexico,Americas,38,38,39
+2019,14700,Ikurav (Tiv),Shitile (Tiv),communal identity groups,Nigeria,Africa,37,37,58
+2019,16723,M18,MS-13,formally organized groups,"Honduras, United States of America",Americas,37,37,37
+2019,4851,Jikany Nuer,Lou Nuer,communal identity groups,South Sudan,Africa,36,36,36
+2019,14402,APCLS,NDC-R,formally organized groups,DR Congo (Zaire),Africa,33,33,33
+2019,13191,Supporters of APC,Supporters of PDP,supporters of parties or other organizations,Nigeria,Africa,32,32,40
+2019,14473,Al-Shabaab,Ma'awisley,formally organized groups,Somalia,Africa,29,32,44
+2019,14499,Biide subclan of Habar Jeclo (Isaaq),Sa'ad subclan of Habar Yonis (Isaaq),communal identity groups,Somalia,Africa,24,32,32
+2019,4767,Marakwet,Pokot,communal identity groups,Kenya,Africa,8,30,30
+2019,14927,Oi Kuru,Libe Koi,communal identity groups,Papua New Guinea,Asia,28,30,32
+2019,14825,Abu al-Abbas Brigades,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,18,29,29
+2019,14199,JNIM,Koglweogo,formally organized groups,Burkina Faso,Africa,4,28,28
+2019,14922,Bul Nuer,Twic Dinka,communal identity groups,South Sudan,Africa,28,28,28
+2019,14941,CRAC-PF,Los Ardillos,formally organized groups,Mexico,Americas,28,28,28
+2019,14906,Fur,"Newiba, Rizeigat Abbala",communal identity groups,Sudan,Africa,27,27,27
+2019,14525,Al-Shabaab,IS,formally organized groups,Somalia,Africa,25,26,30
+2019,4975,Gony Dinka,Thiyic Dinka,communal identity groups,South Sudan,Africa,25,25,25
+2019,14520,Bassa Kwomu,Egbura Mozum,communal identity groups,Nigeria,Africa,6,25,33
+2019,14897,Abugbe (Agatu),Agbaduma (Agatu),communal identity groups,Nigeria,Africa,25,25,25
+2020,13737,Jalisco Cartel New Generation,Sinaloa Cartel,formally organized groups,Mexico,Americas,984,4690,4993
+2020,14532,Jalisco Cartel New Generation,Santa Rosa de Lima Cartel,formally organized groups,Mexico,Americas,717,4190,4209
+2020,14285,Comando Vermelho,GDE,formally organized groups,Brazil,Americas,2049,2049,2049
+2020,14456,Jalisco Cartel New Generation,Nueva Plaza Cartel,formally organized groups,Mexico,Americas,182,1049,1094
+2020,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,554,956,957
+2020,13940,Jalisco Cartel New Generation,La Nueva Familia,formally organized groups,Mexico,Americas,220,728,730
+2020,14803,SNA,SDF,formally organized groups,Syria,Middle East,434,482,520
+2020,15347,Carteles Unidos,Jalisco Cartel New Generation,formally organized groups,Mexico,Americas,176,475,476
+2020,14864,IS,JNIM,formally organized groups,"Burkina Faso, Mali",Africa,381,381,385
+2020,14623,Forces of the Presidential Leadership Council,STC,formally organized groups,Yemen (North Yemen),Middle East,301,348,375
+2020,4660,Lou Nuer,Murle,communal identity groups,"Ethiopia, South Sudan",Africa,310,310,533
+2020,4979,Jalisco Cartel New Generation,Los Zetas,formally organized groups,Mexico,Americas,263,290,516
+2020,15166,"Amhara, Oromo, Shinasha",Gumuz,communal identity groups,Ethiopia,Africa,222,222,222
+2020,15243,"Caborca Cartel, Sinaloa Cartel - Los Mayos",Sinaloa Cartel - Los Chapitos,formally organized groups,Mexico,Americas,211,212,216
+2020,14695,SLM/A - MA,SLM/A - SB,formally organized groups,Sudan,Africa,201,201,201
+2020,13972,Comando Vermelho,PCC,formally organized groups,Brazil,Americas,196,196,196
+2020,16799,"Jalisco Cartel New Generation, Sinaloa Cartel - Los Chapitos",Sinaloa Cartel - Los Mayos,formally organized groups,Mexico,Americas,91,189,189
+2020,15083,Comando Vermelho,FDN,formally organized groups,Brazil,Americas,165,165,165
+2020,14690,Amhara,Gumuz,communal identity groups,Ethiopia,Africa,142,142,142
+2020,13616,IS,SDF,formally organized groups,Syria,Middle East,138,139,194
+2020,4933,Gulf Cartel,Los Zetas,formally organized groups,Mexico,Americas,127,127,128
+2020,15263,Guerreros Unidos,Los Tlacos,formally organized groups,Mexico,Americas,26,120,132
+2020,13985,Fulani,Kadara,communal identity groups,Nigeria,Africa,119,119,121
+2020,14622,Dan na Ambassagou,JNIM,formally organized groups,Mali,Africa,118,118,118
+2020,15102,Atyap,Fulani,communal identity groups,Nigeria,Africa,110,110,115
+2020,15082,Sinaloa Cartel - Los Chapitos,Sinaloa Cartel - Los Mayos,formally organized groups,Mexico,Americas,102,108,108
+2020,15614,"Bonde dos 13, PCC",Comando Vermelho,formally organized groups,Brazil,Americas,105,105,105
+2020,15051,NDC-R,NDC-R-GBS,formally organized groups,DR Congo (Zaire),Africa,98,102,103
+2020,15130,"Amhara, Guraghe",Oromo,communal identity groups,Ethiopia,Africa,94,94,156
+2020,14835,Jalisco Cartel New Generation,Los Rojos,formally organized groups,Mexico,Americas,92,92,92
+2020,15127,"Mahariya, Mima",Masalit,communal identity groups,Sudan,Africa,84,84,84
+2020,14602,"APCLS, CMC",NDC-R,formally organized groups,DR Congo (Zaire),Africa,83,83,83
+2020,14717,FPRC,MLCJ,formally organized groups,Central African Republic,Africa,81,81,90
+2020,13225,Luba,Batwa,communal identity groups,DR Congo (Zaire),Africa,75,77,78
+2020,14210,CMC,NDC-R,formally organized groups,DR Congo (Zaire),Africa,74,74,74
+2020,15143,"AFP-Gutabara, Ngumino, Twiganeho",CNPSC,formally organized groups,DR Congo (Zaire),Africa,66,74,84
+2020,14516,Fuerza Anti Unión,La Union de Tepito,formally organized groups,Mexico,Americas,70,70,70
+2020,15175,"Bor Dinka, Gawaar Nuer, Lou Nuer",Murle,communal identity groups,South Sudan,Africa,67,67,67
+2020,15517,"GDE, PCC",Sindicato do Crime,formally organized groups,Brazil,Americas,64,64,64
+2020,14727,CNPSC,Ngumino,formally organized groups,DR Congo (Zaire),Africa,35,60,60
+2020,15198,Majerteen subclan (Darod),Awramale subclan (Darod),communal identity groups,Somalia,Africa,59,59,79
+2020,4594,Bor Dinka,Murle,communal identity groups,South Sudan,Africa,58,58,58
+2020,14704,Beni Amir,Nuba,communal identity groups,Sudan,Africa,57,57,60
+2020,13988,Dozos (Mali),JNIM,formally organized groups,Mali,Africa,54,54,57
+2020,4583,Agar Dinka,Gok Dinka,communal identity groups,South Sudan,Africa,51,51,51
+2020,4974,Misseriya,Ngok Dinka,communal identity groups,"South Sudan, Sudan",Africa,51,51,69
+2020,4902,Hindus (India),Muslims (India),communal identity groups,India,Asia,50,50,51
+2020,10823,Black Axe,Eyie,formally organized groups,Nigeria,Africa,50,50,51
+2020,13922,Fulani,Masalit,communal identity groups,Sudan,Africa,47,47,47
+2020,4973,Fulani,Tiv,communal identity groups,Nigeria,Africa,36,45,59
+2020,14726,CNPSC,"Ngumino, Twiganeho",formally organized groups,DR Congo (Zaire),Africa,45,45,45
+2020,13587,AQAP,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,30,42,68
+2020,14402,APCLS,NDC-R,formally organized groups,DR Congo (Zaire),Africa,42,42,42
+2020,13876,Farmers (Nigeria),Herders (Nigeria),communal identity groups,Nigeria,Africa,34,41,42
+2020,14995,FPP-AP,"Mayi Mayi Mazembe, NDC-R",formally organized groups,DR Congo (Zaire),Africa,41,41,41
+2020,15014,Fulani,Rizeigat Baggara,communal identity groups,Sudan,Africa,40,40,40
+2020,15033,FPRC,"MLCJ, RPRC",formally organized groups,Central African Republic,Africa,40,40,40
+2020,15031,FPRC,"MLCJ, PRNC, RPRC",formally organized groups,Central African Republic,Africa,39,39,54
+2020,14929,Afar,Somali,communal identity groups,Ethiopia,Africa,35,35,35
+2020,15012,Chabo,Hausa,communal identity groups,Nigeria,Africa,34,34,34
+2020,14097,IS,HTS,formally organized groups,Syria,Middle East,19,33,41
+2020,15098,Apuk Padoc,Atok Buk,communal identity groups,South Sudan,Africa,32,32,32
+2020,15199,Ahrar al-Sharqiya,"al-Moutasem Brigade, Hamza Division",formally organized groups,Syria,Middle East,32,32,32
+2020,15173,"Bor Dinka, Lou Nuer",Murle,communal identity groups,South Sudan,Africa,31,31,31
+2020,14385,HTS,Tanzim Hurras ad-Din,formally organized groups,Syria,Middle East,30,30,30
+2020,15103,Kpelle,"Konianke, Malinké",communal identity groups,Guinea,Africa,30,30,30
+2020,15260,Cartel Independiente de Acapulco,Los Virus,formally organized groups,Mexico,Americas,30,30,30
+2020,14083,Fulani,Irigwe,communal identity groups,Nigeria,Africa,29,29,37
+2020,15023,AFP-Gutabara,CNPSC,formally organized groups,DR Congo (Zaire),Africa,29,29,29
+2020,13361,Hutu,Nande,communal identity groups,DR Congo (Zaire),Africa,28,28,28
+2020,14206,CNPSC,Twiganeho,formally organized groups,DR Congo (Zaire),Africa,28,28,28
+2020,15207,"Agaw, Amhara",Gumuz,communal identity groups,Ethiopia,Africa,28,28,74
+2020,14983,Afar,Oromo,communal identity groups,Ethiopia,Africa,26,26,26
+2020,15225,Hawazma,Nuba,communal identity groups,Sudan,Africa,26,26,26
+2020,14989,Jole,Shomo,communal identity groups,Nigeria,Africa,25,25,25
+2020,15011,Ichen,Tiv,communal identity groups,Nigeria,Africa,25,25,83
+2020,15079,Ale,Konso,communal identity groups,Ethiopia,Africa,25,25,25
+2020,15483,Arab,Bulala,communal identity groups,Chad,Africa,25,25,25
+2021,13737,Jalisco Cartel New Generation,Sinaloa Cartel,formally organized groups,Mexico,Americas,1635,5250,5454
+2021,14532,Jalisco Cartel New Generation,Santa Rosa de Lima Cartel,formally organized groups,Mexico,Americas,1104,2225,2226
+2021,15347,Carteles Unidos,Jalisco Cartel New Generation,formally organized groups,Mexico,Americas,685,1885,1891
+2021,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,738,1691,1691
+2021,14285,Comando Vermelho,GDE,formally organized groups,Brazil,Americas,1666,1666,1666
+2021,15243,"Caborca Cartel, Sinaloa Cartel - Los Mayos",Sinaloa Cartel - Los Chapitos,formally organized groups,Mexico,Americas,159,1521,1521
+2021,15709,Jalisco Cartel New Generation,Zetas Vieja Escuela,formally organized groups,Mexico,Americas,21,869,869
+2021,14456,Jalisco Cartel New Generation,Nueva Plaza Cartel,formally organized groups,Mexico,Americas,159,565,904
+2021,9668,Arab,Masalit,communal identity groups,Sudan,Africa,412,412,463
+2021,13884,IS,JAS,formally organized groups,"Niger, Nigeria",Africa,303,308,608
+2021,4973,Fulani,Tiv,communal identity groups,Nigeria,Africa,212,282,292
+2021,13988,Dozos (Mali),JNIM,formally organized groups,Mali,Africa,228,231,311
+2021,13972,Comando Vermelho,PCC,formally organized groups,"Bolivia, Brazil",Americas,214,214,214
+2021,14939,Cartel Independiente de Acapulco,Jalisco Cartel New Generation,formally organized groups,Mexico,Americas,197,197,198
+2021,4979,Jalisco Cartel New Generation,Los Zetas,formally organized groups,Mexico,Americas,193,193,825
+2021,14803,SNA,SDF,formally organized groups,"Syria, Turkey",Middle East,179,189,210
+2021,15374,Balanda,Azande,communal identity groups,South Sudan,Africa,0,189,207
+2021,15386,Los Choneros,Los Lobos,formally organized groups,Ecuador,Americas,186,186,186
+2021,4933,Gulf Cartel,Los Zetas,formally organized groups,Mexico,Americas,164,165,172
+2021,15479,Arab,"Kagal, Kibete",communal identity groups,Chad,Africa,159,159,159
+2021,15326,Gawaar Nuer,Murle,communal identity groups,South Sudan,Africa,156,156,156
+2021,15263,Guerreros Unidos,Los Tlacos,formally organized groups,Mexico,Americas,96,150,151
+2021,15541,"Agaw, Amhara, Shinasha",Gumuz,communal identity groups,Ethiopia,Africa,130,130,173
+2021,14864,IS,JNIM,formally organized groups,"Burkina Faso, Mali",Africa,121,122,128
+2021,13616,IS,SDF,formally organized groups,Syria,Middle East,119,120,162
+2021,15523,Amigos Para Sempre,Família Terror Amapá,formally organized groups,Brazil,Americas,110,110,110
+2021,15266,Los Choneros,"Los Chone Killers , Los Lobos , Los Pipos, Los Tiguerones",formally organized groups,Ecuador,Americas,105,105,105
+2021,15425,Anti-Bala,Bala na Cara,formally organized groups,Brazil,Americas,103,103,103
+2021,16799,"Jalisco Cartel New Generation, Sinaloa Cartel - Los Chapitos",Sinaloa Cartel - Los Mayos,formally organized groups,Mexico,Americas,99,99,100
+2021,14083,Fulani,Irigwe,communal identity groups,Nigeria,Africa,83,98,126
+2021,15373,Luac Jang Dinka,"Lou Paher, Thiyic Dinka",communal identity groups,South Sudan,Africa,94,94,94
+2021,4839,CATA,Codeta,formally organized groups,South Africa,Africa,87,87,87
+2021,15513,Misseriya,Arab,communal identity groups,Sudan,Africa,59,85,85
+2021,15082,Sinaloa Cartel - Los Chapitos,Sinaloa Cartel - Los Mayos,formally organized groups,Mexico,Americas,83,83,83
+2021,15517,"GDE, PCC",Sindicato do Crime,formally organized groups,Brazil,Americas,83,83,83
+2021,15522,Cartel do Norte,Comando Vermelho,formally organized groups,Brazil,Americas,79,79,79
+2021,15014,Fulani,Rizeigat Baggara,communal identity groups,Sudan,Africa,70,70,70
+2021,15489,IS,Banibangou Vigilance Committee,formally organized groups,Niger,Africa,69,69,69
+2021,15501,Iyeke (Batwa),Nkundo,communal identity groups,DR Congo (Zaire),Africa,65,68,68
+2021,14501,FPP-AP,NDC-R,formally organized groups,DR Congo (Zaire),Africa,61,61,61
+2021,15384,Ezza,Korri,communal identity groups,Nigeria,Africa,34,61,94
+2021,13876,Farmers (Nigeria),Herders (Nigeria),communal identity groups,Nigeria,Africa,60,60,60
+2021,15786,"Mayi Mayi Kirikicho, Raia Mutomboki Butachibera, Raia Mutomboki Hamakombo",Nyatura Nduhuye,formally organized groups,DR Congo (Zaire),Africa,3,59,59
+2021,15357,Luac Jang Dinka,Lou Paher,communal identity groups,South Sudan,Africa,56,56,56
+2021,15842,Bonde dos 40,Comando Vermelho,formally organized groups,Brazil,Americas,56,56,57
+2021,13587,AQAP,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,48,55,62
+2021,14224,PCC,Sindicato do Crime,formally organized groups,Brazil,Americas,54,54,54
+2021,15353,G9,G-Pep,formally organized groups,Haiti,Americas,52,52,67
+2021,14622,Dan na Ambassagou,JNIM,formally organized groups,Mali,Africa,49,49,51
+2021,15349,Fulani,Taisha,communal identity groups,Sudan,Africa,48,48,48
+2021,15556,Los Colombianos,Los Mayas,formally organized groups,Mexico,Americas,47,47,233
+2021,13642,IS,Yan Gora,formally organized groups,Nigeria,Africa,17,45,61
+2021,15508,Bonde do Maluco,Comando Vermelho,formally organized groups,Brazil,Americas,44,44,44
+2021,15268,"FPP-AP, NDC-R-GBS",NDC-R,formally organized groups,DR Congo (Zaire),Africa,42,42,42
+2021,15614,"Bonde dos 13, PCC",Comando Vermelho,formally organized groups,Brazil,Americas,42,42,42
+2021,9488,Fulani,Yoruba,communal identity groups,Nigeria,Africa,41,41,81
+2021,15051,NDC-R,NDC-R-GBS,formally organized groups,DR Congo (Zaire),Africa,41,41,41
+2021,15487,Cie Kho,Cie Guandong,communal identity groups,South Sudan,Africa,41,41,41
+2021,15378,"Kawahla, Kenana, Nuba Logan",Dar Ali (Hawazma),communal identity groups,Sudan,Africa,39,39,39
+2021,15846,Bonde dos 40,PCM,formally organized groups,Brazil,Americas,39,39,42
+2021,10823,Black Axe,Eyie,formally organized groups,Nigeria,Africa,30,38,38
+2021,15276,Agarabi,Tapo,communal identity groups,Papua New Guinea,Asia,26,38,38
+2021,14371,FABB,Twiganeho,formally organized groups,DR Congo (Zaire),Africa,37,37,39
+2021,15102,Atyap,Fulani,communal identity groups,Nigeria,Africa,32,37,40
+2021,4975,Gony Dinka,Thiyic Dinka,communal identity groups,South Sudan,Africa,14,36,36
+2021,15477,Black,Indian,communal identity groups,South Africa,Africa,36,36,74
+2021,4583,Agar Dinka,Gok Dinka,communal identity groups,South Sudan,Africa,31,31,31
+2021,14645,Fulani,Izzi (Igbo),communal identity groups,Nigeria,Africa,30,30,30
+2021,15554,Grupo Escorpion,Gulf Cartel - Los Ciclones faction,formally organized groups,Mexico,Americas,30,30,30
+2021,4739,Amhara,Oromo,communal identity groups,Ethiopia,Africa,26,26,26
+2021,15091,Ayiel Dinka,Pagok Dinka,communal identity groups,South Sudan,Africa,26,26,26
+2021,15371,Choa Arab,Musgum,communal identity groups,Cameroon,Africa,12,26,32
+2021,15470,Dar Ali (Hawazma),Kenana,communal identity groups,Sudan,Africa,25,26,26
+2021,15551,Cartel del Sur,Los Rojos,formally organized groups,Mexico,Americas,26,26,26
+2021,4924,Borana,Gabra,communal identity groups,Kenya,Africa,25,25,25
+2021,14110,IS,MSA,formally organized groups,Mali,Africa,25,25,68
+2021,15350,Toposa,Buya,communal identity groups,South Sudan,Africa,25,25,25
+2021,15507,Bonde do Maluco,Katiara,formally organized groups,Brazil,Americas,25,25,25
+2021,15521,Associação Família Capixaba,PCC,formally organized groups,Brazil,Americas,25,25,27
+2022,13737,Jalisco Cartel New Generation,Sinaloa Cartel,formally organized groups,"Mexico, United States of America",Americas,939,4360,4362
+2022,14532,Jalisco Cartel New Generation,Santa Rosa de Lima Cartel,formally organized groups,Mexico,Americas,467,2348,2349
+2022,15347,Carteles Unidos,Jalisco Cartel New Generation,formally organized groups,Mexico,Americas,429,1410,2106
+2022,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,307,1363,1363
+2022,15243,"Caborca Cartel, Sinaloa Cartel - Los Mayos",Sinaloa Cartel - Los Chapitos,formally organized groups,Mexico,Americas,148,1154,1201
+2022,15709,Jalisco Cartel New Generation,Zetas Vieja Escuela,formally organized groups,Mexico,Americas,20,591,591
+2022,13616,IS,SDF,formally organized groups,Syria,Middle East,453,453,640
+2022,13972,Comando Vermelho,PCC,formally organized groups,Brazil,Americas,441,448,450
+2022,14864,IS,JNIM,formally organized groups,"Burkina Faso, Mali",Africa,405,405,652
+2022,15324,Hausa,Funj,communal identity groups,Sudan,Africa,399,399,399
+2022,13884,IS,JAS,formally organized groups,"Niger, Nigeria",Africa,386,386,401
+2022,15613,Cartel Independiente de Colima,Jalisco Cartel New Generation,formally organized groups,Mexico,Americas,84,339,339
+2022,15653,Teke,Yaka,communal identity groups,DR Congo (Zaire),Africa,300,300,319
+2022,15732,"Buya, Murle, Tenet",Toposa,communal identity groups,South Sudan,Africa,235,235,235
+2022,9668,Arab,Masalit,communal identity groups,Sudan,Africa,231,231,231
+2022,15517,"GDE, PCC",Sindicato do Crime,formally organized groups,Brazil,Americas,224,224,224
+2022,4973,Fulani,Tiv,communal identity groups,Nigeria,Africa,156,210,228
+2022,15849,Cartel Independiente de Acapulco,"Los Rusos, UPOEG",formally organized groups,Mexico,Americas,168,207,207
+2022,13587,AQAP,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,168,205,229
+2022,15708,"Jalisco Cartel New Generation, Sangre Nueva Zeta",Los Rojos,formally organized groups,Mexico,Americas,202,202,569
+2022,15748,SPLM/A - IO - Kitgwang,SPLM/A - IO - Olony,formally organized groups,South Sudan,Africa,179,179,430
+2022,15792,Gimir,Awlad Zeid,communal identity groups,Sudan,Africa,165,165,165
+2022,14803,SNA,SDF,formally organized groups,"Syria, Turkey",Middle East,163,163,173
+2022,15843,Bonde dos 40,PCC,formally organized groups,Brazil,Americas,155,155,155
+2022,15465,FDBC,Zaire self-defense group,formally organized groups,DR Congo (Zaire),Africa,133,134,166
+2022,15082,Sinaloa Cartel - Los Chapitos,Sinaloa Cartel - Los Mayos,formally organized groups,Mexico,Americas,129,129,129
+2022,14109,"GATIA, MSA",IS,formally organized groups,Mali,Africa,119,124,132
+2022,15859,Gulf Cartel,Los Zetas - Cártel del Noreste faction,formally organized groups,Mexico,Americas,111,111,111
+2022,15522,Cartel do Norte,Comando Vermelho,formally organized groups,Brazil,Americas,109,109,110
+2022,15353,G9,G-Pep,formally organized groups,Haiti,Americas,104,104,104
+2022,4974,Misseriya,Ngok Dinka,communal identity groups,Sudan,Africa,101,101,101
+2022,15564,Fulani,Rizeigat,communal identity groups,Sudan,Africa,97,97,98
+2022,15614,"Bonde dos 13, PCC",Comando Vermelho,formally organized groups,Brazil,Americas,97,97,97
+2022,15508,Bonde do Maluco,Comando Vermelho,formally organized groups,Brazil,Americas,93,93,93
+2022,13988,Dozos (Mali),JNIM,formally organized groups,Mali,Africa,91,91,91
+2022,15594,Los Lobos,R7,formally organized groups,Ecuador,Americas,89,89,89
+2022,15741,AFP-Gutabara,FABB,formally organized groups,DR Congo (Zaire),Africa,89,89,89
+2022,14110,IS,MSA,formally organized groups,Mali,Africa,85,85,165
+2022,15606,Twic Dinka,Ngok Dinka,communal identity groups,"South Sudan, Sudan",Africa,83,84,85
+2022,11993,Nova Okaida,Estados Unidos,formally organized groups,Brazil,Americas,77,77,77
+2022,14501,FPP-AP,NDC-R,formally organized groups,DR Congo (Zaire),Africa,77,77,77
+2022,14285,Comando Vermelho,GDE,formally organized groups,Brazil,Americas,75,75,75
+2022,15589,Aiyala,Nomali,communal identity groups,Papua New Guinea,Asia,40,71,71
+2022,16053,M23,VDP,formally organized groups,DR Congo (Zaire),Africa,67,67,67
+2022,14319,Gulf Cartel,Jalisco Cartel New Generation,formally organized groups,Mexico,Americas,63,63,66
+2022,10823,Black Axe,Eyie,formally organized groups,Nigeria,Africa,54,61,75
+2022,15523,Amigos Para Sempre,Família Terror Amapá,formally organized groups,Brazil,Americas,61,61,61
+2022,14913,Farmers (Chad),Herders (Chad),communal identity groups,Chad,Africa,57,57,57
+2022,14622,Dan na Ambassagou,JNIM,formally organized groups,Mali,Africa,56,56,56
+2022,15173,"Bor Dinka, Lou Nuer",Murle,communal identity groups,South Sudan,Africa,56,56,56
+2022,15384,Ezza,Korri,communal identity groups,Nigeria,Africa,56,56,56
+2022,15768,"Giants Brigades, STC",Islah,formally organized groups,Yemen (North Yemen),Middle East,54,54,56
+2022,14083,Fulani,Irigwe,communal identity groups,Nigeria,Africa,48,53,63
+2022,13876,Farmers (Nigeria),Herders (Nigeria),communal identity groups,Nigeria,Africa,40,50,50
+2022,15512,Misseriya Jebel,Rizeigat,communal identity groups,Sudan,Africa,50,50,50
+2022,15609,Jalisco Cartel New Generation,Pájaros Sierra,formally organized groups,Mexico,Americas,50,50,50
+2022,15700,FARC-EMC,ELN,formally organized groups,"Colombia, Venezuela",Americas,49,50,55
+2022,14650,Lunguda,Waja,communal identity groups,Nigeria,Africa,48,48,48
+2022,15761,Misseriya,Awlad Rashid,communal identity groups,Sudan,Africa,48,48,48
+2022,4594,Bor Dinka,Murle,communal identity groups,South Sudan,Africa,32,46,46
+2022,15842,Bonde dos 40,Comando Vermelho,formally organized groups,Brazil,Americas,46,46,53
+2022,15778,Luac Jang Dinka,Baac,communal identity groups,South Sudan,Africa,42,42,42
+2022,15626,FPIC Chambre noire sanduku,FRPI,formally organized groups,DR Congo (Zaire),Africa,41,41,41
+2022,15252,Agworok (Atyap),Fulani,communal identity groups,Nigeria,Africa,0,38,38
+2022,16799,"Jalisco Cartel New Generation, Sinaloa Cartel - Los Chapitos",Sinaloa Cartel - Los Mayos,formally organized groups,Mexico,Americas,38,38,39
+2022,13880,Igbo,Fulani,communal identity groups,Nigeria,Africa,36,36,59
+2022,15029,URDPC,Zaire self-defense group,formally organized groups,DR Congo (Zaire),Africa,36,36,36
+2022,15578,Anti-Bala,Os Manos,formally organized groups,Brazil,Americas,36,36,36
+2022,15690,Misseriya,Hamar,communal identity groups,Sudan,Africa,36,36,36
+2022,15756,IS,Naparama,formally organized groups,Mozambique,Africa,16,36,36
+2022,14485,EGC,ELN,formally organized groups,Colombia,Americas,34,34,35
+2022,15727,Kuboma,Kulumata,communal identity groups,Papua New Guinea,Asia,33,33,34
+2022,15846,Bonde dos 40,PCM,formally organized groups,Brazil,Americas,32,32,33
+2022,15453,Los Ardillos,Los Tlacos,formally organized groups,Mexico,Americas,31,31,31
+2022,15548,Ajeita,Bonde do Maluco,formally organized groups,Brazil,Americas,31,31,31
+2022,15263,Guerreros Unidos,Los Tlacos,formally organized groups,Mexico,Americas,28,30,30
+2022,14138,GATIA,IS,formally organized groups,Mali,Africa,29,29,34
+2022,14224,PCC,Sindicato do Crime,formally organized groups,Brazil,Americas,29,29,29
+2022,9349,Djerma (Zherma),Fulani,communal identity groups,Niger,Africa,28,28,28
+2022,9654,Arab,Zaghawa,communal identity groups,Sudan,Africa,28,28,28
+2022,14520,Bassa Kwomu,Egbura Mozum,communal identity groups,Nigeria,Africa,28,28,28
+2022,15736,400 Mawozo,Kraze Baryè,formally organized groups,Haiti,Americas,27,27,27
+2022,15507,Bonde do Maluco,Katiara,formally organized groups,Brazil,Americas,26,26,26
+2022,15791,Apuk Padoc,Nuer,communal identity groups,South Sudan,Africa,26,26,26
+2022,15386,Los Choneros,Los Lobos,formally organized groups,Ecuador,Americas,25,25,33
+2022,15665,Chawai,Fulani,communal identity groups,Nigeria,Africa,25,25,25
+2023,13737,Jalisco Cartel New Generation,Sinaloa Cartel,formally organized groups,Mexico,Americas,970,3807,4133
+2023,14532,Jalisco Cartel New Generation,Santa Rosa de Lima Cartel,formally organized groups,Mexico,Americas,756,2001,2034
+2023,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,486,1806,1806
+2023,15347,Carteles Unidos,Jalisco Cartel New Generation,formally organized groups,Mexico,Americas,348,1355,1356
+2023,15243,"Caborca Cartel, Sinaloa Cartel - Los Mayos",Sinaloa Cartel - Los Chapitos,formally organized groups,Mexico,Americas,85,778,778
+2023,13972,Comando Vermelho,PCC,formally organized groups,Brazil,Americas,711,714,718
+2023,15906,Lengola,Mbole,communal identity groups,DR Congo (Zaire),Africa,500,500,500
+2023,14864,IS,JNIM,formally organized groups,"Burkina Faso, Mali",Africa,430,436,553
+2023,13884,IS,JAS,formally organized groups,Nigeria,Africa,364,373,895
+2023,15849,Cartel Independiente de Acapulco,"Los Rusos, UPOEG",formally organized groups,Mexico,Americas,341,342,342
+2023,10938,SSC-Khatumo Administration,Republic of Somaliland,formally organized groups,Somalia,Africa,290,290,451
+2023,14803,SNA,SDF,formally organized groups,Syria,Middle East,257,258,259
+2023,15508,Bonde do Maluco,Comando Vermelho,formally organized groups,Brazil,Americas,258,258,258
+2023,13656,Beni Halba Baggara,Salamat Baggara,communal identity groups,Sudan,Africa,164,252,286
+2023,15522,Cartel do Norte,Comando Vermelho,formally organized groups,Brazil,Americas,236,236,236
+2023,16053,M23,VDP,formally organized groups,DR Congo (Zaire),Africa,207,216,229
+2023,15082,Sinaloa Cartel - Los Chapitos,Sinaloa Cartel - Los Mayos,formally organized groups,Mexico,Americas,215,215,216
+2023,15258,Fulani,Mwaghavul,communal identity groups,Nigeria,Africa,209,215,215
+2023,16156,Fulani,"Mwaghavul , Ron",communal identity groups,Nigeria,Africa,198,198,361
+2023,16165,"Carteles Unidos, Guerreros Unidos",Los Tlacos,formally organized groups,Mexico,Americas,196,197,199
+2023,4973,Fulani,Tiv,communal identity groups,Nigeria,Africa,190,190,203
+2023,9708,Habaniya,Salamat Baggara,communal identity groups,Sudan,Africa,175,175,175
+2023,15386,Los Choneros,Los Lobos,formally organized groups,Ecuador,Americas,66,173,310
+2023,15843,Bonde dos 40,PCC,formally organized groups,Brazil,Americas,166,166,167
+2023,13876,Farmers (Nigeria),Herders (Nigeria),communal identity groups,Nigeria,Africa,162,162,162
+2023,14572,Luac Jang Dinka,Pakam Dinka,communal identity groups,South Sudan,Africa,150,150,150
+2023,15453,Los Ardillos,Los Tlacos,formally organized groups,Mexico,Americas,143,143,143
+2023,4582,Anuak,Nuer,communal identity groups,Ethiopia,Africa,127,127,131
+2023,14285,Comando Vermelho,GDE,formally organized groups,Brazil,Americas,126,126,126
+2023,16091,Arab,Gimir,communal identity groups,Sudan,Africa,126,126,126
+2023,11993,Nova Okaida,Estados Unidos,formally organized groups,Brazil,Americas,125,125,125
+2023,15517,"GDE, PCC",Sindicato do Crime,formally organized groups,Brazil,Americas,123,123,128
+2023,13616,IS,SDF,formally organized groups,Syria,Middle East,119,119,150
+2023,16723,M18,MS-13,formally organized groups,"Guatemala, Honduras",Americas,55,116,119
+2023,14224,PCC,Sindicato do Crime,formally organized groups,Brazil,Americas,109,109,114
+2023,15523,Amigos Para Sempre,Família Terror Amapá,formally organized groups,Brazil,Americas,108,108,108
+2023,13587,AQAP,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,88,107,125
+2023,15709,Jalisco Cartel New Generation,Zetas Vieja Escuela,formally organized groups,Mexico,Americas,90,104,560
+2023,11576,Kuki,Meitei,communal identity groups,India,Asia,96,102,126
+2023,15895,AAKG,CPC,formally organized groups,Central African Republic,Africa,101,101,101
+2023,15961,Deir ez Zor Military Council,SDF,formally organized groups,Syria,Middle East,93,93,93
+2023,4948,Birom,Fulani,communal identity groups,Nigeria,Africa,86,86,86
+2023,14622,Dan na Ambassagou,JNIM,formally organized groups,Mali,Africa,85,85,86
+2023,15353,G9,G-Pep,formally organized groups,Haiti,Americas,74,76,80
+2023,15102,Atyap,Fulani,communal identity groups,Nigeria,Africa,47,74,74
+2023,15606,Twic Dinka,Ngok Dinka,communal identity groups,"South Sudan, Sudan",Africa,72,72,72
+2023,16271,"Fatales, Los Aguilas","Los Lobos , Los Tiguerones",formally organized groups,Ecuador,Americas,41,72,90
+2023,15928,Karimjo,Wurukum,communal identity groups,Nigeria,Africa,56,70,70
+2023,15029,URDPC,Zaire self-defense group,formally organized groups,DR Congo (Zaire),Africa,69,69,69
+2023,10823,Black Axe,Eyie,formally organized groups,Nigeria,Africa,54,66,66
+2023,15614,"Bonde dos 13, PCC",Comando Vermelho,formally organized groups,"Bolivia, Brazil",Americas,66,66,66
+2023,16199,"Ambulin, Lungupin, Nenei, Sau, Sau Walep, Yandamau, Yopo","Kaekin, Lanzerakin, Lyona, Mupapalu, Murap, Palinau, Sakaikin, Sikin, Wapukin",communal identity groups,Papua New Guinea,Asia,61,66,77
+2023,15842,Bonde dos 40,Comando Vermelho,formally organized groups,Brazil,Americas,65,65,69
+2023,16248,Los Chone Killers,Latin Kings,formally organized groups,Ecuador,Americas,39,60,78
+2023,11676,Fulani,Idoma,communal identity groups,Nigeria,Africa,54,54,54
+2023,16273,Los Aguilas,Los Lobos,formally organized groups,Ecuador,Americas,33,53,65
+2023,15700,FARC-EMC,ELN,formally organized groups,Colombia,Americas,51,51,51
+2023,15902,Fulani,Kuteb,communal identity groups,Nigeria,Africa,51,51,61
+2023,16009,DZ Mafia,Yoda,formally organized groups,"France, Spain",Europe,49,49,49
+2023,15231,Los Choneros,Los Lagartos,formally organized groups,Ecuador,Americas,11,48,58
+2023,15941,Los Lobos,Los Tiguerones,formally organized groups,Ecuador,Americas,42,47,52
+2023,16376,Los Lagartos,Mafia 18,formally organized groups,Ecuador,Americas,19,47,54
+2023,15903,Comando Vermelho,Holanda,formally organized groups,Brazil,Americas,46,46,46
+2023,14913,Farmers (Chad),Herders (Chad),communal identity groups,Chad,Africa,45,45,45
+2023,15045,FPIC Chambre noire sanduku,URDPC,formally organized groups,DR Congo (Zaire),Africa,45,45,45
+2023,9668,Arab,Masalit,communal identity groups,Sudan,Africa,39,39,39
+2023,16272,Los Aguilas,"Los Lobos , Los Tiguerones",formally organized groups,Ecuador,Americas,11,36,51
+2023,15904,Comando Vermelho,Massa,formally organized groups,Brazil,Americas,35,35,35
+2023,4739,Amhara,Oromo,communal identity groups,Ethiopia,Africa,34,34,38
+2023,15910,Nova Okaida,PCC,formally organized groups,Brazil,Americas,34,34,34
+2023,15507,Bonde do Maluco,Katiara,formally organized groups,Brazil,Americas,32,32,32
+2023,15740,AFP-Gutabara,"CNPSC, FABB",formally organized groups,DR Congo (Zaire),Africa,28,30,32
+2023,15756,IS,Naparama,formally organized groups,Mozambique,Africa,25,30,30
+2023,15851,"Los Rusos, UPOEG",Los Tlacos,formally organized groups,Mexico,Americas,30,30,30
+2023,16124,Chain Guys,Full Force,formally organized groups,Nigeria,Africa,20,30,35
+2023,10685,Shia (Pakistan),Sunni (Pakistan),communal identity groups,Pakistan,Asia,6,29,31
+2023,16082,Los Costenos,Los Pepes,formally organized groups,Colombia,Americas,26,27,39
+2023,16068,EGC,"ELN, FARC-EMC",formally organized groups,Colombia,Americas,22,26,26
+2023,14485,EGC,ELN,formally organized groups,Colombia,Americas,24,25,45
+2023,15609,Jalisco Cartel New Generation,Pájaros Sierra,formally organized groups,Mexico,Americas,25,25,25
+2023,15911,Hausa,Nuba,communal identity groups,Sudan,Africa,25,25,25
+2024,13737,Jalisco Cartel New Generation,Sinaloa Cartel,formally organized groups,Mexico,Americas,631,3103,3106
+2024,14532,Jalisco Cartel New Generation,Santa Rosa de Lima Cartel,formally organized groups,Mexico,Americas,1016,2389,2395
+2024,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,410,1690,1690
+2024,15082,Sinaloa Cartel - Los Chapitos,Sinaloa Cartel - Los Mayos,formally organized groups,Mexico,Americas,338,1009,1037
+2024,16447,Jalisco Cartel New Generation,La Barredora,formally organized groups,Mexico,Americas,46,848,848
+2024,15347,Carteles Unidos,Jalisco Cartel New Generation,formally organized groups,Mexico,Americas,230,664,679
+2024,13884,IS,JAS,formally organized groups,"Cameroon, Niger, Nigeria",Africa,272,633,633
+2024,14803,SNA,SDF,formally organized groups,Syria,Middle East,579,579,584
+2024,13972,Comando Vermelho,PCC,formally organized groups,Brazil,Americas,518,575,580
+2024,16498,Carteles Unidos,"Jalisco Cartel New Generation, Los Blancos de Troya, Los de la Virgen, Los Viagras",formally organized groups,Mexico,Americas,26,431,434
+2024,14572,Luac Jang Dinka,Pakam Dinka,communal identity groups,South Sudan,Africa,383,383,383
+2024,16289,Opponents of Hasina,Supporters of Awami League,supporters of parties or other organizations,Bangladesh,Asia,137,361,393
+2024,15243,"Caborca Cartel, Sinaloa Cartel - Los Mayos",Sinaloa Cartel - Los Chapitos,formally organized groups,Mexico,Americas,40,300,304
+2024,15522,Cartel do Norte,Comando Vermelho,formally organized groups,Brazil,Americas,285,287,287
+2024,16392,Cartel Independiente de Acapulco,Los Rusos,formally organized groups,Mexico,Americas,201,257,326
+2024,10685,Shia (Pakistan),Sunni (Pakistan),communal identity groups,Pakistan,Asia,224,231,245
+2024,15386,Los Choneros,Los Lobos,formally organized groups,Ecuador,Americas,89,200,289
+2024,15353,G9,G-Pep,formally organized groups,Haiti,Americas,159,159,159
+2024,16179,AFC,VDP,formally organized groups,DR Congo (Zaire),Africa,144,150,177
+2024,15843,Bonde dos 40,PCC,formally organized groups,Brazil,Americas,138,138,138
+2024,13616,IS,SDF,formally organized groups,Syria,Middle East,133,133,146
+2024,4582,Anuak,Nuer,communal identity groups,"Ethiopia, Kenya",Africa,124,124,124
+2024,14622,Dan na Ambassagou,JNIM,formally organized groups,Mali,Africa,123,123,132
+2024,15517,"GDE, PCC",Sindicato do Crime,formally organized groups,Brazil,Americas,123,123,128
+2024,13649,Luac Jang Dinka,Thiyic Dinka,communal identity groups,South Sudan,Africa,114,114,114
+2024,16082,Los Costenos,Los Pepes,formally organized groups,Colombia,Americas,108,113,150
+2024,4973,Fulani,Tiv,communal identity groups,Nigeria,Africa,87,103,120
+2024,15029,URDPC,Zaire self-defense group,formally organized groups,DR Congo (Zaire),Africa,75,96,96
+2024,15606,Twic Dinka,Ngok Dinka,communal identity groups,Sudan,Africa,91,91,91
+2024,14285,Comando Vermelho,GDE,formally organized groups,Brazil,Americas,87,87,88
+2024,15523,Amigos Para Sempre,Família Terror Amapá,formally organized groups,Brazil,Americas,78,78,78
+2024,11675,Agatu,Fulani,communal identity groups,Nigeria,Africa,77,77,77
+2024,16527,La Nueva Familia,Los Tlacos,formally organized groups,Mexico,Americas,50,76,77
+2024,16199,"Ambulin, Lungupin, Nenei, Sau, Sau Walep, Yandamau, Yopo","Kaekin, Lanzerakin, Lyona, Mupapalu, Murap, Palinau, Sakaikin, Sikin, Wapukin",communal identity groups,Papua New Guinea,Asia,63,72,72
+2024,15258,Fulani,Mwaghavul,communal identity groups,Nigeria,Africa,68,68,68
+2024,14913,Farmers (Chad),Herders (Chad),communal identity groups,Chad,Africa,55,67,67
+2024,15842,Bonde dos 40,Comando Vermelho,formally organized groups,Brazil,Americas,67,67,69
+2024,13587,AQAP,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,55,65,70
+2024,13988,Dozos (Mali),JNIM,formally organized groups,Mali,Africa,64,64,64
+2024,14224,PCC,Sindicato do Crime,formally organized groups,Brazil,Americas,61,62,63
+2024,16014,Sa'ad subclan of Habar Gidir clan (Hawiye),Leelkase subclan (Darod),communal identity groups,Somalia,Africa,62,62,62
+2024,16494,Los Lobos,Los Saobox,formally organized groups,Ecuador,Americas,48,61,66
+2024,16190,Forces of Tony Peña,Los Hondureños,formally organized groups,Costa Rica,Americas,4,57,58
+2024,15614,"Bonde dos 13, PCC",Comando Vermelho,formally organized groups,Brazil,Americas,56,56,56
+2024,16235,Fano,OLA,formally organized groups,Ethiopia,Africa,52,52,52
+2024,16599,King Valley Gang,Ants Posse Gang,formally organized groups,Jamaica,Americas,5,51,51
+2024,4609,Dir clan,Marehan subclan (Darod),communal identity groups,Somalia,Africa,50,50,50
+2024,15453,Los Ardillos,Los Tlacos,formally organized groups,Mexico,Americas,23,50,67
+2024,15906,Lengola,Mbole,communal identity groups,DR Congo (Zaire),Africa,30,46,46
+2024,10825,Black Axe,SVC,formally organized groups,Nigeria,Africa,40,45,54
+2024,15756,IS,Naparama,formally organized groups,Mozambique,Africa,33,45,49
+2024,16124,Chain Guys,Full Force,formally organized groups,Nigeria,Africa,45,45,45
+2024,14472,Guraghe,Mareqo,communal identity groups,Ethiopia,Africa,44,44,44
+2024,16193,FLA,JNIM,formally organized groups,Mali,Africa,42,42,50
+2024,16194,Birgid,Kibete,communal identity groups,Chad,Africa,42,42,42
+2024,14864,IS,JNIM,formally organized groups,"Burkina Faso, Mali",Africa,29,40,41
+2024,16302,Forces of Mai Yankuzu,Forces of Dogo Bali,formally organized groups,Nigeria,Africa,40,40,40
+2024,16306,Forces of Dan Chaki,Forces of Gwaska Dankarami,formally organized groups,Nigeria,Africa,40,40,40
+2024,16307,Forces of Gwaska Dankarami,"Forces of Lamo Saude, Forces of Sani Dangote",formally organized groups,Nigeria,Africa,40,40,40
+2024,16044,EGC,Autodefensas Conquistadoras de la Sierra Nevada,formally organized groups,Colombia,Americas,17,37,61
+2024,16064,Basonge,"Bena Nkoma (Bakwa Luntu, Luba)",communal identity groups,DR Congo (Zaire),Africa,37,37,37
+2024,4594,Bor Dinka,Murle,communal identity groups,South Sudan,Africa,0,35,35
+2024,10823,Black Axe,Eyie,formally organized groups,Nigeria,Africa,35,35,36
+2024,14083,Fulani,Irigwe,communal identity groups,Nigeria,Africa,32,35,35
+2024,15895,AAKG,CPC,formally organized groups,Central African Republic,Africa,27,34,34
+2024,11934,Comando Vermelho,Terceiro Comando Puro,formally organized groups,Brazil,Americas,31,32,32
+2024,15709,Jalisco Cartel New Generation,Zetas Vieja Escuela,formally organized groups,Mexico,Americas,28,32,32
+2024,15896,"Bonde do Maluco, PCC",Comando Vermelho,formally organized groups,Brazil,Americas,32,32,32
+2024,16316,Piande,Sakar,communal identity groups,Papua New Guinea,Asia,32,32,50
+2024,14329,Fulani,Igala,communal identity groups,Nigeria,Africa,31,31,31
+2024,14485,EGC,ELN,formally organized groups,Colombia,Americas,19,31,43
+2024,4658,Kusasi,Mamprusi,communal identity groups,Ghana,Africa,30,30,36
+2024,13904,Fulani,Ron-Kulere,communal identity groups,Nigeria,Africa,29,30,30
+2024,16216,Murle,Toposa,communal identity groups,South Sudan,Africa,30,30,30
+2024,11576,Kuki,Meitei,communal identity groups,India,Asia,27,28,32
+2024,9494,"Fulani, Jukun",Tiv,communal identity groups,Nigeria,Africa,27,27,27
+2024,16734,Puntland State of Somalia,IS,formally organized groups,Somalia,Africa,27,27,31
+2024,16471,EGC,"ELN, EMBF",formally organized groups,Colombia,Americas,22,26,37
+2024,16472,Apuk Giir,Marial Wau,communal identity groups,South Sudan,Africa,26,26,26
+2025,14532,Jalisco Cartel New Generation,Santa Rosa de Lima Cartel,formally organized groups,Mexico,Americas,429,1489,1489
+2025,15082,Sinaloa Cartel - Los Chapitos,Sinaloa Cartel - Los Mayos,formally organized groups,Mexico,Americas,797,1095,1216
+2025,4652,Juarez Cartel,Sinaloa Cartel,formally organized groups,Mexico,Americas,352,1075,1076
+2025,13737,Jalisco Cartel New Generation,Sinaloa Cartel,formally organized groups,"Guatemala, Mexico",Americas,127,996,1051
+2025,16498,Carteles Unidos,"Jalisco Cartel New Generation, Los Blancos de Troya, Los de la Virgen, Los Viagras",formally organized groups,Mexico,Americas,203,780,780
+2025,16734,Puntland State of Somalia,IS,formally organized groups,Somalia,Africa,771,774,844
+2025,16179,AFC,VDP,formally organized groups,DR Congo (Zaire),Africa,733,769,3645
+2025,16799,"Jalisco Cartel New Generation, Sinaloa Cartel - Los Chapitos",Sinaloa Cartel - Los Mayos,formally organized groups,Mexico,Americas,325,692,692
+2025,16447,Jalisco Cartel New Generation,La Barredora,formally organized groups,Mexico,Americas,104,661,661
+2025,15243,"Caborca Cartel, Sinaloa Cartel - Los Mayos",Sinaloa Cartel - Los Chapitos,formally organized groups,Mexico,Americas,19,468,468
+2025,4973,Fulani,Tiv,communal identity groups,Nigeria,Africa,276,388,449
+2025,16392,Cartel Independiente de Acapulco,Los Rusos,formally organized groups,Mexico,Americas,185,372,373
+2025,14803,SNA,SDF,formally organized groups,Syria,Middle East,345,345,355
+2025,13884,IS,JAS,formally organized groups,Nigeria,Africa,331,333,363
+2025,15386,Los Choneros,Los Lobos,formally organized groups,Ecuador,Americas,201,288,412
+2025,16670,"Luac Jang Dinka, Pan-Juaj Dinka",Jalwau Dinka,communal identity groups,South Sudan,Africa,226,226,226
+2025,16895,"Southern Tribes Gathering, Syrian Council of Tribes and Clans",Suwayda Military Council,formally organized groups,Syria,Middle East,194,194,194
+2025,13972,Comando Vermelho,PCC,formally organized groups,Brazil,Americas,118,188,195
+2025,4582,Anuak,Nuer,communal identity groups,Ethiopia,Africa,159,159,159
+2025,14864,IS,JNIM,formally organized groups,"Burkina Faso, Mali",Africa,149,154,238
+2025,16792,"SLFA, SLM/A",RSF,formally organized groups,Sudan,Africa,120,120,120
+2025,4948,Birom,Fulani,communal identity groups,Nigeria,Africa,113,118,121
+2025,13616,IS,SDF,formally organized groups,Syria,Middle East,114,115,115
+2025,14623,Forces of the Presidential Leadership Council,STC,formally organized groups,Yemen (North Yemen),Middle East,67,109,109
+2025,16626,AFNF,AFPO,formally organized groups,Ethiopia,Africa,105,105,106
+2025,14622,Dan na Ambassagou,JNIM,formally organized groups,Mali,Africa,89,89,89
+2025,13587,AQAP,Forces of the Presidential Leadership Council,formally organized groups,Yemen (North Yemen),Middle East,59,87,89
+2025,16190,Forces of Tony Peña,Los Hondureños,formally organized groups,Costa Rica,Americas,2,84,91
+2025,13904,Fulani,Ron-Kulere,communal identity groups,Nigeria,Africa,82,82,85
+2025,14083,Fulani,Irigwe,communal identity groups,Nigeria,Africa,78,78,80
+2025,15453,Los Ardillos,Los Tlacos,formally organized groups,Mexico,Americas,66,76,78
+2025,16893,Southern Tribes Gathering,Suwayda Military Council,formally organized groups,Syria,Middle East,75,75,75
+2025,15843,Bonde dos 40,PCC,formally organized groups,Brazil,Americas,70,70,70
+2025,16660,EGC,La Terraza,formally organized groups,Colombia,Americas,52,70,76
+2025,13689,Farmers (CAR),Herders (CAR),communal identity groups,Central African Republic,Africa,69,69,78
+2025,16607,Fulani,Ngambay,communal identity groups,Chad,Africa,68,69,70
+2025,4658,Kusasi,Mamprusi,communal identity groups,Ghana,Africa,34,67,73
+2025,10823,Black Axe,Eyie,formally organized groups,Nigeria,Africa,63,67,74
+2025,13876,Farmers (Nigeria),Herders (Nigeria),communal identity groups,Nigeria,Africa,64,64,71
+2025,13988,Dozos (Mali),JNIM,formally organized groups,Mali,Africa,62,62,74
+2025,16821,Forces of Churro,Los Gemelos,formally organized groups,Costa Rica,Americas,32,58,67
+2025,16350,ELN,EMBF,formally organized groups,Colombia,Americas,51,57,119
+2025,16082,Los Costenos,Los Pepes,formally organized groups,Colombia,Americas,43,55,75
+2025,14224,PCC,Sindicato do Crime,formally organized groups,Brazil,Americas,47,54,55
+2025,15700,FARC-EMC,ELN,formally organized groups,Colombia,Americas,53,53,55
+2025,11676,Fulani,Idoma,communal identity groups,Nigeria,Africa,35,51,55
+2025,16898,Comando Vermelho,Família Terror Amapá,formally organized groups,Brazil,Americas,49,51,51
+2025,15517,"GDE, PCC",Sindicato do Crime,formally organized groups,Brazil,Americas,50,50,52
+2025,16845,Fulani,Munga,communal identity groups,Nigeria,Africa,49,49,52
+2025,4672,Dassanetch,Turkana,communal identity groups,"Ethiopia, Kenya",Africa,43,45,48
+2025,16124,Chain Guys,Full Force,formally organized groups,Nigeria,Africa,33,45,45
+2025,15842,Bonde dos 40,Comando Vermelho,formally organized groups,Brazil,Americas,36,44,44
+2025,16520,Jalisco Cartel New Generation,Gulf Cartel - Grupo Sombra faction,formally organized groups,Mexico,Americas,6,43,43
+2025,16796,Fulani,Mushere,communal identity groups,Nigeria,Africa,40,42,44
+2025,16529,Bor Dinka,"Acholi, Murle",communal identity groups,South Sudan,Africa,41,41,41
+2025,16749,HTA,STC,formally organized groups,Yemen (North Yemen),Middle East,39,41,41
+2025,10825,Black Axe,SVC,formally organized groups,"Nigeria, South Africa",Africa,29,36,39
+2025,14485,EGC,ELN,formally organized groups,Colombia,Americas,31,35,70
+2025,15614,"Bonde dos 13, PCC",Comando Vermelho,formally organized groups,"Bolivia, Brazil",Americas,30,35,37
+2025,16505,Los Tiguerones Fenix faction,Los Tiguerones Igualitos faction,formally organized groups,Ecuador,Americas,34,34,34
+2025,15828,Gawaar Nuer,Lou Nuer,communal identity groups,South Sudan,Africa,21,33,33
+2025,16757,Bulala,Kreda,communal identity groups,Chad,Africa,33,33,33
+2025,11934,Comando Vermelho,Terceiro Comando Puro,formally organized groups,Brazil,Americas,32,32,32
+2025,15029,URDPC,Zaire self-defense group,formally organized groups,DR Congo (Zaire),Africa,31,32,33
+2025,16255,Los Lobos,Los Lobos Box,formally organized groups,Ecuador,Americas,31,31,32
+2025,16339,FARC-EMC,EMBF,formally organized groups,Colombia,Americas,31,31,32
+2025,16666,Birifor,Gonja,communal identity groups,Ghana,Africa,31,31,31
+2025,16756,Yakuman tribe,Yangukim tribe,communal identity groups,Papua New Guinea,Asia,31,31,31
+2025,16044,EGC,Autodefensas Conquistadoras de la Sierra Nevada,formally organized groups,Colombia,Americas,28,29,33
+2025,11675,Agatu,Fulani,communal identity groups,Nigeria,Africa,13,28,28
+2025,15708,"Jalisco Cartel New Generation, Sangre Nueva Zeta",Los Rojos,formally organized groups,Mexico,Americas,28,28,28
+2025,16216,Murle,Toposa,communal identity groups,South Sudan,Africa,13,27,27
+2025,9341,Hausa,Fulani,communal identity groups,Nigeria,Africa,20,26,29
+2025,14740,AQAP,STC,formally organized groups,Yemen (North Yemen),Middle East,17,25,25
+2025,15756,IS,Naparama,formally organized groups,Mozambique,Africa,19,25,28

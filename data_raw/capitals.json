@@ -1,0 +1,1668 @@
+[
+{
+"iso": "ALD",
+"name": "Mariehamn",
+"lat": 60.097,
+"lon": 19.949,
+"main": false
+},
+{
+"iso": "PSE",
+"name": "Ramallah",
+"lat": 31.903,
+"lon": 35.206,
+"main": false
+},
+{
+"iso": "VAT",
+"name": "Vatican City",
+"lat": 41.903,
+"lon": 12.453,
+"main": true
+},
+{
+"iso": "SRB",
+"name": "Novi Sad",
+"lat": 45.25,
+"lon": 19.85,
+"main": false
+},
+{
+"iso": "BIH",
+"name": "Banja Luka",
+"lat": 44.78,
+"lon": 17.18,
+"main": false
+},
+{
+"iso": "CYM",
+"name": "George Town",
+"lat": 19.28,
+"lon": -81.33,
+"main": false
+},
+{
+"iso": "TCA",
+"name": "Grand Turk",
+"lat": 21.466,
+"lon": -71.136,
+"main": false
+},
+{
+"iso": "IMN",
+"name": "Douglas",
+"lat": 54.15,
+"lon": -4.48,
+"main": false
+},
+{
+"iso": "SMR",
+"name": "San Marino",
+"lat": 43.936,
+"lon": 12.442,
+"main": true
+},
+{
+"iso": "CUW",
+"name": "Willemstad",
+"lat": 12.2,
+"lon": -69.02,
+"main": false
+},
+{
+"iso": "ABW",
+"name": "Oranjestad",
+"lat": 12.53,
+"lon": -70.029,
+"main": false
+},
+{
+"iso": "LIE",
+"name": "Vaduz",
+"lat": 47.134,
+"lon": 9.517,
+"main": true
+},
+{
+"iso": "GIB",
+"name": "Gibraltar",
+"lat": 36.132,
+"lon": -5.378,
+"main": false
+},
+{
+"iso": "SWZ",
+"name": "Lobamba",
+"lat": -26.467,
+"lon": 31.2,
+"main": false
+},
+{
+"iso": "GBR",
+"name": "Edinburgh",
+"lat": 55.948,
+"lon": -3.219,
+"main": false
+},
+{
+"iso": "GBR",
+"name": "Cardiff",
+"lat": 51.5,
+"lon": -3.225,
+"main": false
+},
+{
+"iso": "SJM",
+"name": "Longyearbyen",
+"lat": 78.217,
+"lon": 15.55,
+"main": false
+},
+{
+"iso": "LUX",
+"name": "Luxembourg",
+"lat": 49.612,
+"lon": 6.13,
+"main": true
+},
+{
+"iso": "NCL",
+"name": "Nouméa",
+"lat": -22.263,
+"lon": 166.444,
+"main": false
+},
+{
+"iso": "GEO",
+"name": "Batumi",
+"lat": 41.6,
+"lon": 41.63,
+"main": false
+},
+{
+"iso": "PRT",
+"name": "Funchal",
+"lat": 32.65,
+"lon": -16.88,
+"main": false
+},
+{
+"iso": "GEO",
+"name": "Sukhumi",
+"lat": 43.02,
+"lon": 41.02,
+"main": false
+},
+{
+"iso": "FSM",
+"name": "Palikir",
+"lat": 6.917,
+"lon": 158.15,
+"main": true
+},
+{
+"iso": "MHL",
+"name": "Majuro",
+"lat": 7.103,
+"lon": 171.38,
+"main": true
+},
+{
+"iso": "GUM",
+"name": "Agana",
+"lat": 13.47,
+"lon": 144.75,
+"main": false
+},
+{
+"iso": "TUV",
+"name": "Funafuti",
+"lat": -8.517,
+"lon": 179.217,
+"main": true
+},
+{
+"iso": "PLW",
+"name": "Melekeok",
+"lat": 7.487,
+"lon": 134.627,
+"main": true
+},
+{
+"iso": "SAH",
+"name": "Bir Lehlou",
+"lat": 26.119,
+"lon": -9.653,
+"main": false
+},
+{
+"iso": "MCO",
+"name": "Monaco",
+"lat": 43.74,
+"lon": 7.407,
+"main": true
+},
+{
+"iso": "KIR",
+"name": "Tarawa",
+"lat": 1.338,
+"lon": 173.018,
+"main": true
+},
+{
+"iso": "COM",
+"name": "Moroni",
+"lat": -11.704,
+"lon": 43.24,
+"main": true
+},
+{
+"iso": "MAC",
+"name": "Macau",
+"lat": 22.203,
+"lon": 113.545,
+"main": false
+},
+{
+"iso": "AND",
+"name": "Andorra",
+"lat": 42.5,
+"lon": 1.516,
+"main": true
+},
+{
+"iso": "TTO",
+"name": "Port-of-Spain",
+"lat": 10.652,
+"lon": -61.517,
+"main": true
+},
+{
+"iso": "GBR",
+"name": "Belfast",
+"lat": 54.6,
+"lon": -5.96,
+"main": false
+},
+{
+"iso": "RWA",
+"name": "Kigali",
+"lat": -1.952,
+"lon": 30.059,
+"main": true
+},
+{
+"iso": "SWZ",
+"name": "Mbabane",
+"lat": -26.317,
+"lon": 31.133,
+"main": true
+},
+{
+"iso": "PRT",
+"name": "Ponta Delgada",
+"lat": 37.748,
+"lon": -25.667,
+"main": false
+},
+{
+"iso": "SSD",
+"name": "Juba",
+"lat": 4.83,
+"lon": 31.58,
+"main": true
+},
+{
+"iso": "NLD",
+"name": "The Hague",
+"lat": 52.08,
+"lon": 4.27,
+"main": false
+},
+{
+"iso": "SVN",
+"name": "Ljubljana",
+"lat": 46.055,
+"lon": 14.515,
+"main": true
+},
+{
+"iso": "SVK",
+"name": "Bratislava",
+"lat": 48.15,
+"lon": 17.117,
+"main": true
+},
+{
+"iso": "QAT",
+"name": "Doha",
+"lat": 25.287,
+"lon": 51.533,
+"main": true
+},
+{
+"iso": "MNE",
+"name": "Podgorica",
+"lat": 42.466,
+"lon": 19.266,
+"main": true
+},
+{
+"iso": "LKA",
+"name": "Sri Jayawardenepura Kotte",
+"lat": 6.9,
+"lon": 79.95,
+"main": false
+},
+{
+"iso": "PHL",
+"name": "Baguio",
+"lat": 16.43,
+"lon": 120.57,
+"main": false
+},
+{
+"iso": "TZA",
+"name": "Dodoma",
+"lat": -6.183,
+"lon": 35.75,
+"main": false
+},
+{
+"iso": "CHE",
+"name": "Bern",
+"lat": 46.917,
+"lon": 7.467,
+"main": true
+},
+{
+"iso": "MAR",
+"name": "Laayoune",
+"lat": 27.15,
+"lon": -13.2,
+"main": false
+},
+{
+"iso": "XKX",
+"name": "Pristina",
+"lat": 42.667,
+"lon": 21.166,
+"main": true
+},
+{
+"iso": "DMA",
+"name": "Roseau",
+"lat": 15.301,
+"lon": -61.387,
+"main": true
+},
+{
+"iso": "DJI",
+"name": "Djibouti",
+"lat": 11.595,
+"lon": 43.148,
+"main": true
+},
+{
+"iso": "MYS",
+"name": "Putrajaya",
+"lat": 2.914,
+"lon": 101.702,
+"main": false
+},
+{
+"iso": "JPN",
+"name": "Kyoto",
+"lat": 35.032,
+"lon": 135.748,
+"main": false
+},
+{
+"iso": "GMB",
+"name": "Banjul",
+"lat": 13.454,
+"lon": -16.592,
+"main": true
+},
+{
+"iso": "MKD",
+"name": "Skopje",
+"lat": 42.0,
+"lon": 21.433,
+"main": true
+},
+{
+"iso": "BRB",
+"name": "Bridgetown",
+"lat": 13.102,
+"lon": -59.617,
+"main": true
+},
+{
+"iso": "BEN",
+"name": "Porto-Novo",
+"lat": 6.483,
+"lon": 2.617,
+"main": false
+},
+{
+"iso": "BDI",
+"name": "Bujumbura",
+"lat": -3.376,
+"lon": 29.36,
+"main": true
+},
+{
+"iso": "ASM",
+"name": "Pago Pago",
+"lat": -14.277,
+"lon": -170.707,
+"main": false
+},
+{
+"iso": "VCT",
+"name": "Kingstown",
+"lat": 13.148,
+"lon": -61.212,
+"main": true
+},
+{
+"iso": "LCA",
+"name": "Castries",
+"lat": 14.002,
+"lon": -61.0,
+"main": true
+},
+{
+"iso": "KNA",
+"name": "Basseterre",
+"lat": 17.302,
+"lon": -62.717,
+"main": true
+},
+{
+"iso": "MUS",
+"name": "Port Louis",
+"lat": -20.167,
+"lon": 57.5,
+"main": true
+},
+{
+"iso": "PSE",
+"name": "Gaza City",
+"lat": 31.53,
+"lon": 34.445,
+"main": false
+},
+{
+"iso": "GRD",
+"name": "Saint George's",
+"lat": 12.053,
+"lon": -61.742,
+"main": true
+},
+{
+"iso": "PYF",
+"name": "Papeete",
+"lat": -17.533,
+"lon": -149.567,
+"main": false
+},
+{
+"iso": "BHR",
+"name": "Manama",
+"lat": 26.236,
+"lon": 50.583,
+"main": true
+},
+{
+"iso": "ATG",
+"name": "Saint John's",
+"lat": 17.118,
+"lon": -61.85,
+"main": true
+},
+{
+"iso": "URY",
+"name": "Montevideo",
+"lat": -34.856,
+"lon": -56.173,
+"main": true
+},
+{
+"iso": "TGO",
+"name": "Lomé",
+"lat": 6.134,
+"lon": 1.221,
+"main": true
+},
+{
+"iso": "TUN",
+"name": "Tunis",
+"lat": 36.803,
+"lon": 10.18,
+"main": true
+},
+{
+"iso": "ARE",
+"name": "Abu Dhabi",
+"lat": 24.467,
+"lon": 54.367,
+"main": true
+},
+{
+"iso": "TKM",
+"name": "Ashgabat",
+"lat": 37.95,
+"lon": 58.383,
+"main": true
+},
+{
+"iso": "ZMB",
+"name": "Lusaka",
+"lat": -15.415,
+"lon": 28.281,
+"main": true
+},
+{
+"iso": "ZWE",
+"name": "Harare",
+"lat": -17.816,
+"lon": 31.043,
+"main": true
+},
+{
+"iso": "TLS",
+"name": "Dili",
+"lat": -8.559,
+"lon": 125.579,
+"main": true
+},
+{
+"iso": "VUT",
+"name": "Port Vila",
+"lat": -17.733,
+"lon": 168.317,
+"main": true
+},
+{
+"iso": "HND",
+"name": "Tegucigalpa",
+"lat": 14.104,
+"lon": -87.219,
+"main": true
+},
+{
+"iso": "GUY",
+"name": "Georgetown",
+"lat": 6.802,
+"lon": -58.167,
+"main": true
+},
+{
+"iso": "ISL",
+"name": "Reykjavík",
+"lat": 64.15,
+"lon": -21.95,
+"main": true
+},
+{
+"iso": "HTI",
+"name": "Port-au-Prince",
+"lat": 18.543,
+"lon": -72.338,
+"main": true
+},
+{
+"iso": "UGA",
+"name": "Kampala",
+"lat": 0.319,
+"lon": 32.581,
+"main": true
+},
+{
+"iso": "SUR",
+"name": "Paramaribo",
+"lat": 5.835,
+"lon": -55.167,
+"main": true
+},
+{
+"iso": "NER",
+"name": "Niamey",
+"lat": 13.519,
+"lon": 2.115,
+"main": true
+},
+{
+"iso": "TJK",
+"name": "Dushanbe",
+"lat": 38.56,
+"lon": 68.774,
+"main": true
+},
+{
+"iso": "PRY",
+"name": "Asunción",
+"lat": -25.294,
+"lon": -57.643,
+"main": true
+},
+{
+"iso": "NIC",
+"name": "Managua",
+"lat": 12.155,
+"lon": -86.27,
+"main": true
+},
+{
+"iso": "SLE",
+"name": "Freetown",
+"lat": 8.472,
+"lon": -13.236,
+"main": true
+},
+{
+"iso": "PAK",
+"name": "Islamabad",
+"lat": 33.702,
+"lon": 73.165,
+"main": true
+},
+{
+"iso": "NPL",
+"name": "Kathmandu",
+"lat": 27.719,
+"lon": 85.315,
+"main": true
+},
+{
+"iso": "ZAF",
+"name": "Pretoria",
+"lat": -25.705,
+"lon": 28.227,
+"main": true
+},
+{
+"iso": "PNG",
+"name": "Port Moresby",
+"lat": -9.465,
+"lon": 147.193,
+"main": true
+},
+{
+"iso": "SLB",
+"name": "Honiara",
+"lat": -9.438,
+"lon": 159.95,
+"main": true
+},
+{
+"iso": "PAN",
+"name": "Panama City",
+"lat": 8.97,
+"lon": -79.535,
+"main": true
+},
+{
+"iso": "MAR",
+"name": "Rabat",
+"lat": 34.025,
+"lon": -6.836,
+"main": true
+},
+{
+"iso": "MDA",
+"name": "Chișinău",
+"lat": 47.005,
+"lon": 28.858,
+"main": true
+},
+{
+"iso": "MOZ",
+"name": "Maputo",
+"lat": -25.953,
+"lon": 32.587,
+"main": true
+},
+{
+"iso": "SOM",
+"name": "Mogadishu",
+"lat": 2.069,
+"lon": 45.365,
+"main": true
+},
+{
+"iso": "OMN",
+"name": "Muscat",
+"lat": 23.613,
+"lon": 58.593,
+"main": true
+},
+{
+"iso": "LKA",
+"name": "Colombo",
+"lat": 6.932,
+"lon": 79.858,
+"main": true
+},
+{
+"iso": "MNG",
+"name": "Ulaanbaatar",
+"lat": 47.919,
+"lon": 106.915,
+"main": true
+},
+{
+"iso": "NAM",
+"name": "Windhoek",
+"lat": -22.57,
+"lon": 17.084,
+"main": true
+},
+{
+"iso": "NGA",
+"name": "Abuja",
+"lat": 9.085,
+"lon": 7.531,
+"main": true
+},
+{
+"iso": "GNB",
+"name": "Bissau",
+"lat": 11.865,
+"lon": -15.598,
+"main": true
+},
+{
+"iso": "JOR",
+"name": "Amman",
+"lat": 31.952,
+"lon": 35.931,
+"main": true
+},
+{
+"iso": "LTU",
+"name": "Vilnius",
+"lat": 54.683,
+"lon": 25.317,
+"main": true
+},
+{
+"iso": "LVA",
+"name": "Riga",
+"lat": 56.95,
+"lon": 24.1,
+"main": true
+},
+{
+"iso": "KGZ",
+"name": "Bishkek",
+"lat": 42.875,
+"lon": 74.583,
+"main": true
+},
+{
+"iso": "LSO",
+"name": "Maseru",
+"lat": -29.317,
+"lon": 27.483,
+"main": true
+},
+{
+"iso": "MDG",
+"name": "Antananarivo",
+"lat": -18.915,
+"lon": 47.515,
+"main": true
+},
+{
+"iso": "ECU",
+"name": "Quito",
+"lat": -0.213,
+"lon": -78.502,
+"main": true
+},
+{
+"iso": "CRI",
+"name": "San José",
+"lat": 9.937,
+"lon": -84.086,
+"main": true
+},
+{
+"iso": "SLV",
+"name": "San Salvador",
+"lat": 13.712,
+"lon": -89.205,
+"main": true
+},
+{
+"iso": "JAM",
+"name": "Kingston",
+"lat": 17.977,
+"lon": -76.767,
+"main": true
+},
+{
+"iso": "TCD",
+"name": "N'Djamena",
+"lat": 12.115,
+"lon": 15.047,
+"main": true
+},
+{
+"iso": "GNQ",
+"name": "Malabo",
+"lat": 3.75,
+"lon": 8.783,
+"main": true
+},
+{
+"iso": "ERI",
+"name": "Asmara",
+"lat": 15.333,
+"lon": 38.933,
+"main": true
+},
+{
+"iso": "HRV",
+"name": "Zagreb",
+"lat": 45.8,
+"lon": 16.0,
+"main": true
+},
+{
+"iso": "EST",
+"name": "Tallinn",
+"lat": 59.434,
+"lon": 24.728,
+"main": true
+},
+{
+"iso": "MWI",
+"name": "Lilongwe",
+"lat": -13.983,
+"lon": 33.783,
+"main": true
+},
+{
+"iso": "GTM",
+"name": "Guatemala City",
+"lat": 14.623,
+"lon": -90.529,
+"main": true
+},
+{
+"iso": "GAB",
+"name": "Libreville",
+"lat": 0.385,
+"lon": 9.458,
+"main": true
+},
+{
+"iso": "FJI",
+"name": "Suva",
+"lat": -18.133,
+"lon": 178.442,
+"main": true
+},
+{
+"iso": "CHL",
+"name": "Valparaíso",
+"lat": -33.046,
+"lon": -71.623,
+"main": false
+},
+{
+"iso": "GRL",
+"name": "Nuuk",
+"lat": 64.198,
+"lon": -51.733,
+"main": false
+},
+{
+"iso": "MRT",
+"name": "Nouakchott",
+"lat": 18.086,
+"lon": -15.975,
+"main": true
+},
+{
+"iso": "MLI",
+"name": "Bamako",
+"lat": 12.652,
+"lon": -8.002,
+"main": true
+},
+{
+"iso": "LBN",
+"name": "Beirut",
+"lat": 33.874,
+"lon": 35.508,
+"main": true
+},
+{
+"iso": "GEO",
+"name": "Tbilisi",
+"lat": 41.727,
+"lon": 44.789,
+"main": true
+},
+{
+"iso": "KAZ",
+"name": "Nur-Sultan",
+"lat": 51.181,
+"lon": 71.428,
+"main": true
+},
+{
+"iso": "LAO",
+"name": "Vientiane",
+"lat": 17.967,
+"lon": 102.6,
+"main": true
+},
+{
+"iso": "COG",
+"name": "Brazzaville",
+"lat": -4.257,
+"lon": 15.283,
+"main": true
+},
+{
+"iso": "GIN",
+"name": "Conakry",
+"lat": 9.533,
+"lon": -13.682,
+"main": true
+},
+{
+"iso": "CIV",
+"name": "Yamoussoukro",
+"lat": 6.818,
+"lon": -5.276,
+"main": true
+},
+{
+"iso": "CAN",
+"name": "Ottawa",
+"lat": 45.419,
+"lon": -75.702,
+"main": true
+},
+{
+"iso": "SRB",
+"name": "Belgrade",
+"lat": 44.821,
+"lon": 20.466,
+"main": true
+},
+{
+"iso": "BRN",
+"name": "Bandar Seri Begawan",
+"lat": 4.883,
+"lon": 114.933,
+"main": true
+},
+{
+"iso": "BOL",
+"name": "Sucre",
+"lat": -19.041,
+"lon": -65.26,
+"main": true
+},
+{
+"iso": "BLZ",
+"name": "Belmopan",
+"lat": 17.252,
+"lon": -88.767,
+"main": true
+},
+{
+"iso": "CAF",
+"name": "Bangui",
+"lat": 4.367,
+"lon": 18.558,
+"main": true
+},
+{
+"iso": "CMR",
+"name": "Yaoundé",
+"lat": 3.869,
+"lon": 11.515,
+"main": true
+},
+{
+"iso": "ALB",
+"name": "Tirana",
+"lat": 41.328,
+"lon": 19.819,
+"main": true
+},
+{
+"iso": "ARM",
+"name": "Yerevan",
+"lat": 40.183,
+"lon": 44.512,
+"main": true
+},
+{
+"iso": "AZE",
+"name": "Baku",
+"lat": 40.397,
+"lon": 49.86,
+"main": true
+},
+{
+"iso": "KHM",
+"name": "Phnom Penh",
+"lat": 11.552,
+"lon": 104.915,
+"main": true
+},
+{
+"iso": "BOL",
+"name": "La Paz",
+"lat": -16.496,
+"lon": -68.152,
+"main": true
+},
+{
+"iso": "BEN",
+"name": "Cotonou",
+"lat": 6.402,
+"lon": 2.518,
+"main": true
+},
+{
+"iso": "BGR",
+"name": "Sofia",
+"lat": 42.685,
+"lon": 23.315,
+"main": true
+},
+{
+"iso": "BLR",
+"name": "Minsk",
+"lat": 53.902,
+"lon": 27.565,
+"main": true
+},
+{
+"iso": "BTN",
+"name": "Thimphu",
+"lat": 27.473,
+"lon": 89.639,
+"main": true
+},
+{
+"iso": "BWA",
+"name": "Gaborone",
+"lat": -24.646,
+"lon": 25.912,
+"main": true
+},
+{
+"iso": "AUS",
+"name": "Canberra",
+"lat": -35.283,
+"lon": 149.129,
+"main": true
+},
+{
+"iso": "BFA",
+"name": "Ouagadougou",
+"lat": 12.372,
+"lon": -1.527,
+"main": true
+},
+{
+"iso": "BIH",
+"name": "Sarajevo",
+"lat": 43.85,
+"lon": 18.383,
+"main": true
+},
+{
+"iso": "MMR",
+"name": "Naypyidaw",
+"lat": 19.769,
+"lon": 96.117,
+"main": true
+},
+{
+"iso": "FLK",
+"name": "Stanley",
+"lat": -51.7,
+"lon": -57.85,
+"main": false
+},
+{
+"iso": "BMU",
+"name": "Hamilton",
+"lat": 32.294,
+"lon": -64.784,
+"main": false
+},
+{
+"iso": "TON",
+"name": "Nuku'alofa",
+"lat": -21.139,
+"lon": -175.221,
+"main": true
+},
+{
+"iso": "SYC",
+"name": "Victoria",
+"lat": -4.617,
+"lon": 55.45,
+"main": true
+},
+{
+"iso": "STP",
+"name": "São Tomé",
+"lat": 0.333,
+"lon": 6.733,
+"main": true
+},
+{
+"iso": "WSM",
+"name": "Apia",
+"lat": -13.842,
+"lon": -171.739,
+"main": true
+},
+{
+"iso": "MLT",
+"name": "Valletta",
+"lat": 35.9,
+"lon": 14.515,
+"main": true
+},
+{
+"iso": "MDV",
+"name": "Malé",
+"lat": 4.167,
+"lon": 73.5,
+"main": true
+},
+{
+"iso": "ISR",
+"name": "Jerusalem",
+"lat": 31.778,
+"lon": 35.207,
+"main": true
+},
+{
+"iso": "CPV",
+"name": "Praia",
+"lat": 14.917,
+"lon": -23.517,
+"main": true
+},
+{
+"iso": "BHS",
+"name": "Nassau",
+"lat": 25.083,
+"lon": -77.35,
+"main": true
+},
+{
+"iso": "CYP",
+"name": "Nicosia",
+"lat": 35.167,
+"lon": 33.367,
+"main": true
+},
+{
+"iso": "NZL",
+"name": "Wellington",
+"lat": -41.3,
+"lon": 174.783,
+"main": true
+},
+{
+"iso": "VNM",
+"name": "Hanoi",
+"lat": 21.035,
+"lon": 105.848,
+"main": true
+},
+{
+"iso": "TUR",
+"name": "Ankara",
+"lat": 39.929,
+"lon": 32.862,
+"main": true
+},
+{
+"iso": "HUN",
+"name": "Budapest",
+"lat": 47.502,
+"lon": 19.081,
+"main": true
+},
+{
+"iso": "YEM",
+"name": "Sanaa",
+"lat": 15.357,
+"lon": 44.205,
+"main": true
+},
+{
+"iso": "ROU",
+"name": "Bucharest",
+"lat": 44.435,
+"lon": 26.098,
+"main": true
+},
+{
+"iso": "SYR",
+"name": "Damascus",
+"lat": 33.502,
+"lon": 36.298,
+"main": true
+},
+{
+"iso": "PRT",
+"name": "Lisbon",
+"lat": 38.725,
+"lon": -9.147,
+"main": true
+},
+{
+"iso": "SDN",
+"name": "Khartoum",
+"lat": 15.59,
+"lon": 32.532,
+"main": true
+},
+{
+"iso": "NOR",
+"name": "Oslo",
+"lat": 59.919,
+"lon": 10.748,
+"main": true
+},
+{
+"iso": "POL",
+"name": "Warsaw",
+"lat": 52.252,
+"lon": 20.998,
+"main": true
+},
+{
+"iso": "PRK",
+"name": "Pyongyang",
+"lat": 39.021,
+"lon": 125.753,
+"main": true
+},
+{
+"iso": "TZA",
+"name": "Dar es Salaam",
+"lat": -6.798,
+"lon": 39.266,
+"main": true
+},
+{
+"iso": "IRL",
+"name": "Dublin",
+"lat": 53.335,
+"lon": -6.251,
+"main": true
+},
+{
+"iso": "LBR",
+"name": "Monrovia",
+"lat": 6.315,
+"lon": -10.8,
+"main": true
+},
+{
+"iso": "MYS",
+"name": "Kuala Lumpur",
+"lat": 3.169,
+"lon": 101.698,
+"main": true
+},
+{
+"iso": "CUB",
+"name": "Havana",
+"lat": 23.134,
+"lon": -82.366,
+"main": true
+},
+{
+"iso": "CZE",
+"name": "Prague",
+"lat": 50.085,
+"lon": 14.464,
+"main": true
+},
+{
+"iso": "KWT",
+"name": "Kuwait City",
+"lat": 29.372,
+"lon": 47.976,
+"main": true
+},
+{
+"iso": "DOM",
+"name": "Santo Domingo",
+"lat": 18.472,
+"lon": -69.902,
+"main": true
+},
+{
+"iso": "GHA",
+"name": "Accra",
+"lat": 5.552,
+"lon": -0.219,
+"main": true
+},
+{
+"iso": "LBY",
+"name": "Tripoli",
+"lat": 32.892,
+"lon": 13.18,
+"main": true
+},
+{
+"iso": "ISR",
+"name": "Tel Aviv",
+"lat": 32.082,
+"lon": 34.768,
+"main": false
+},
+{
+"iso": "FIN",
+"name": "Helsinki",
+"lat": 60.178,
+"lon": 24.932,
+"main": true
+},
+{
+"iso": "DNK",
+"name": "København",
+"lat": 55.681,
+"lon": 12.562,
+"main": true
+},
+{
+"iso": "CIV",
+"name": "Abidjan",
+"lat": 5.322,
+"lon": -4.042,
+"main": true
+},
+{
+"iso": "BRA",
+"name": "Brasília",
+"lat": -15.781,
+"lon": -47.918,
+"main": true
+},
+{
+"iso": "BEL",
+"name": "Brussels",
+"lat": 50.835,
+"lon": 4.331,
+"main": true
+},
+{
+"iso": "BGD",
+"name": "Dhaka",
+"lat": 23.725,
+"lon": 90.407,
+"main": true
+},
+{
+"iso": "AGO",
+"name": "Luanda",
+"lat": -8.836,
+"lon": 13.232,
+"main": true
+},
+{
+"iso": "DZA",
+"name": "Algiers",
+"lat": 36.765,
+"lon": 3.049,
+"main": true
+},
+{
+"iso": "VEN",
+"name": "Caracas",
+"lat": 10.503,
+"lon": -66.919,
+"main": true
+},
+{
+"iso": "UKR",
+"name": "Kyiv",
+"lat": 50.435,
+"lon": 30.515,
+"main": true
+},
+{
+"iso": "UZB",
+"name": "Tashkent",
+"lat": 41.314,
+"lon": 69.293,
+"main": true
+},
+{
+"iso": "ESP",
+"name": "Madrid",
+"lat": 40.402,
+"lon": -3.685,
+"main": true
+},
+{
+"iso": "SWE",
+"name": "Stockholm",
+"lat": 59.353,
+"lon": 18.095,
+"main": true
+},
+{
+"iso": "THA",
+"name": "Bangkok",
+"lat": 13.752,
+"lon": 100.515,
+"main": true
+},
+{
+"iso": "PER",
+"name": "Lima",
+"lat": -12.046,
+"lon": -77.052,
+"main": true
+},
+{
+"iso": "SEN",
+"name": "Dakar",
+"lat": 14.718,
+"lon": -17.475,
+"main": true
+},
+{
+"iso": "NLD",
+"name": "Amsterdam",
+"lat": 52.352,
+"lon": 4.915,
+"main": true
+},
+{
+"iso": "KOR",
+"name": "Seoul",
+"lat": 37.568,
+"lon": 126.998,
+"main": true
+},
+{
+"iso": "PHL",
+"name": "Manila",
+"lat": 14.606,
+"lon": 120.98,
+"main": true
+},
+{
+"iso": "DEU",
+"name": "Berlin",
+"lat": 52.524,
+"lon": 13.4,
+"main": true
+},
+{
+"iso": "COD",
+"name": "Kinshasa",
+"lat": -4.328,
+"lon": 15.313,
+"main": true
+},
+{
+"iso": "IND",
+"name": "New Delhi",
+"lat": 28.6,
+"lon": 77.2,
+"main": true
+},
+{
+"iso": "GRC",
+"name": "Athens",
+"lat": 37.985,
+"lon": 23.731,
+"main": true
+},
+{
+"iso": "IRQ",
+"name": "Baghdad",
+"lat": 33.341,
+"lon": 44.392,
+"main": true
+},
+{
+"iso": "ETH",
+"name": "Addis Ababa",
+"lat": 9.035,
+"lon": 38.698,
+"main": true
+},
+{
+"iso": "IRN",
+"name": "Tehran",
+"lat": 35.674,
+"lon": 51.422,
+"main": true
+},
+{
+"iso": "ARG",
+"name": "Buenos Aires",
+"lat": -34.601,
+"lon": -58.399,
+"main": true
+},
+{
+"iso": "AFG",
+"name": "Kabul",
+"lat": 34.519,
+"lon": 69.181,
+"main": true
+},
+{
+"iso": "AUT",
+"name": "Vienna",
+"lat": 48.202,
+"lon": 16.365,
+"main": true
+},
+{
+"iso": "TWN",
+"name": "Taipei",
+"lat": 25.036,
+"lon": 121.568,
+"main": true
+},
+{
+"iso": "USA",
+"name": "Washington,  D.C.",
+"lat": 38.901,
+"lon": -77.011,
+"main": true
+},
+{
+"iso": "GBR",
+"name": "London",
+"lat": 51.502,
+"lon": -0.119,
+"main": true
+},
+{
+"iso": "SAU",
+"name": "Riyadh",
+"lat": 24.643,
+"lon": 46.771,
+"main": true
+},
+{
+"iso": "RUS",
+"name": "Moscow",
+"lat": 55.754,
+"lon": 37.614,
+"main": true
+},
+{
+"iso": "MEX",
+"name": "Mexico City",
+"lat": 19.444,
+"lon": -99.133,
+"main": true
+},
+{
+"iso": "NGA",
+"name": "Lagos",
+"lat": 6.445,
+"lon": 3.39,
+"main": false
+},
+{
+"iso": "ITA",
+"name": "Rome",
+"lat": 41.898,
+"lon": 12.481,
+"main": true
+},
+{
+"iso": "CHN",
+"name": "Beijing",
+"lat": 39.931,
+"lon": 116.386,
+"main": true
+},
+{
+"iso": "KEN",
+"name": "Nairobi",
+"lat": -1.281,
+"lon": 36.815,
+"main": true
+},
+{
+"iso": "IDN",
+"name": "Jakarta",
+"lat": -6.172,
+"lon": 106.827,
+"main": true
+},
+{
+"iso": "COL",
+"name": "Bogota",
+"lat": 4.598,
+"lon": -74.085,
+"main": true
+},
+{
+"iso": "EGY",
+"name": "Cairo",
+"lat": 30.052,
+"lon": 31.248,
+"main": true
+},
+{
+"iso": "JPN",
+"name": "Tokyo",
+"lat": 35.687,
+"lon": 139.749,
+"main": true
+},
+{
+"iso": "FRA",
+"name": "Paris",
+"lat": 48.869,
+"lon": 2.331,
+"main": true
+},
+{
+"iso": "CHL",
+"name": "Santiago",
+"lat": -33.448,
+"lon": -70.669,
+"main": true
+},
+{
+"iso": "SGP",
+"name": "Singapore",
+"lat": 1.295,
+"lon": 103.854,
+"main": true
+},
+{
+"iso": "HKG",
+"name": "Hong Kong",
+"lat": 22.307,
+"lon": 114.183,
+"main": false
+}
+]

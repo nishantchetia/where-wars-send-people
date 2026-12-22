@@ -1,0 +1,10 @@
+estimate,window,crises_with_lag,max_lag
+low,5,8,5
+low,10,8,9
+low,15,8,9
+best,5,8,5
+best,10,8,9
+best,15,8,9
+high,5,8,5
+high,10,8,10
+high,15,8,10

@@ -1,0 +1,1409 @@
+year,conflict_id,actor_id,actor_name,actor_name_full,is_government,location,region,deaths_low,deaths_best,deaths_high
+1989,486,135,Government of China,Government of China,true,China,Asia,931,2600,3138
+1989,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,1000,1000,1150
+1989,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,891,891,1291
+1989,473,95,Government of Somalia,Government of Somalia,true,Somalia,Africa,688,688,5234
+1989,562,498,Renamo,Mozambican National Resistance,false,"Mozambique, Zambia, Zimbabwe (Rhodesia)",Africa,625,643,652
+1989,445,11,Government of Guatemala,Government of Guatemala,true,Guatemala,Americas,46,409,409
+1989,511,281,JVP,People's Liberation Front,false,Sri Lanka,Asia,250,250,567
+1989,452,56,Government of Romania,Government of Romania,true,Romania,Europe,199,199,779
+1989,479,111,Government of Libya,Government of Libya,true,Niger,Africa,170,170,170
+1989,520,320,LTTE,Liberation Tigers of Tamil Eelam,false,Sri Lanka,Asia,145,145,204
+1989,519,319,Sikh insurgents,Sikh insurgents,false,India,Asia,140,140,1351
+1989,554,466,SPLM/A,Sudanese People’s Liberation Movement/Army,false,Ethiopia,Africa,120,120,120
+1989,611,774,Medellín Cartel,Medellín Cartel,false,Colombia,Americas,114,114,121
+1989,521,323,PKK,Kurdistan Worker’s Party,false,Turkey,Middle East,96,96,96
+1989,503,223,NSCN-IM,National Socialist Council of Nagaland – Isaac-Muivah faction,false,India,Asia,90,90,90
+1989,607,750,Sendero Luminoso,Shining Path,false,Peru,Americas,90,90,116
+1989,578,567,UNITA,National Union for the Total Independence of Angola,false,Angola,Africa,63,63,307
+1989,483,121,Government of Israel,Government of Israel,true,Israel,Middle East,62,62,66
+1989,489,145,Government of Sri Lanka,Government of Sri Lanka,true,Sri Lanka,Asia,42,59,379
+1989,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,58,58,439
+1989,477,102,Government of South Africa,Government of South Africa,true,"Kingdom of eSwatini (Swaziland), South Africa",Africa,57,57,88
+1989,512,285,PCJSS,Chittagong Hill Tracts Peoples Solidarity Association,false,Bangladesh,Asia,54,54,54
+1989,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,28,28,28
+1989,610,771,AUC,United Self-Defence forces of Colombia,false,Colombia,Americas,28,28,28
+1989,694,74,Government of Mauritania,Government of Mauritania,true,"Mauritania, Senegal",Africa,26,28,33
+1989,559,488,LRA,Lord's Resistance Army,false,Uganda,Africa,26,26,36
+1990,564,507,NPFL,National Patriotic Front of Liberia,false,Liberia,Africa,2011,2011,2243
+1990,472,94,Government of Rwanda,Government of Rwanda,true,Rwanda,Africa,1469,1469,1973
+1990,459,79,Government of Liberia,Government of Liberia,true,Liberia,Africa,1250,1250,1427
+1990,520,320,LTTE,Liberation Tigers of Tamil Eelam,false,Sri Lanka,Asia,683,683,713
+1990,445,11,Government of Guatemala,Government of Guatemala,true,Guatemala,Americas,75,598,598
+1990,489,145,Government of Sri Lanka,Government of Sri Lanka,true,Sri Lanka,Asia,439,464,688
+1990,519,319,Sikh insurgents,Sikh insurgents,false,India,Asia,296,296,376
+1990,481,116,Government of Iraq,Government of Iraq,true,"Iraq, Kuwait",Middle East,294,294,2677
+1990,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,263,263,400
+1990,562,498,Renamo,Mozambican National Resistance,false,"Mozambique, Zambia, Zimbabwe (Rhodesia)",Africa,236,236,302
+1990,456,75,Government of Niger,Government of Niger,true,Niger,Africa,63,200,603
+1990,477,102,Government of South Africa,Government of South Africa,true,"Botswana, South Africa",Africa,195,195,218
+1990,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,158,158,158
+1990,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,20,147,147
+1990,454,72,Government of Mali,Government of Mali,true,Mali,Africa,125,125,262
+1990,607,750,Sendero Luminoso,Shining Path,false,Peru,Americas,123,123,177
+1990,508,270,KR,Red Khmers,false,Cambodia (Kampuchea),Asia,103,103,127
+1990,446,17,Government of Colombia,Government of Colombia,true,Colombia,Americas,81,93,101
+1990,493,155,Government of Indonesia,Government of Indonesia,true,Indonesia,Asia,50,89,89
+1990,521,323,PKK,Kurdistan Worker’s Party,false,Turkey,Middle East,86,86,86
+1990,565,508,INPFL,Independent National Patriotic Front of Liberia,false,Liberia,Africa,84,84,84
+1990,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,80,80,80
+1990,468,90,Government of Uganda,Government of Uganda,true,Uganda,Africa,80,80,80
+1990,902,362,ABSU,All Bodo Student’s Union,false,India,Asia,60,69,73
+1990,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,64,64,79
+1990,559,488,LRA,Lord's Resistance Army,false,Uganda,Africa,63,63,63
+1990,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,59,59,80
+1990,610,771,AUC,United Self-Defence forces of Colombia,false,Colombia,Americas,58,58,58
+1990,568,527,FPR,Rwandan Patriotic Front,false,Rwanda,Africa,52,52,52
+1990,578,567,UNITA,National Union for the Total Independence of Angola,false,Angola,Africa,51,51,157
+1990,497,193,PWG,People’s War Group,false,India,Asia,47,47,47
+1990,512,285,PCJSS,Chittagong Hill Tracts Peoples Solidarity Association,false,Bangladesh,Asia,47,47,47
+1990,487,141,Government of India,Government of India,true,"Bangladesh, India, Pakistan",Asia,43,43,182
+1990,465,87,Government of Chad,Government of Chad,true,"Chad, Sudan",Africa,41,41,441
+1990,558,486,UPA,Uganda People's Army,false,Uganda,Africa,40,40,40
+1990,737,154,Government of Philippines,Government of Philippines,true,Philippines,Asia,35,35,69
+1990,524,327,GAM,Free Aceh Movement,false,Indonesia,Asia,31,32,32
+1990,694,74,Government of Mauritania,Government of Mauritania,true,Mauritania,Africa,29,29,229
+1991,597,686,SSDF,Southern Sudan Defence Force,false,Sudan,Africa,2001,2001,2001
+1991,481,116,Government of Iraq,Government of Iraq,true,"Iraq, Kuwait, Turkey",Middle East,1759,1759,2472
+1991,472,94,Government of Rwanda,Government of Rwanda,true,Rwanda,Africa,932,932,1432
+1991,571,532,RUF,Revolutionary United Front,false,Sierra Leone,Africa,604,604,615
+1991,562,498,Renamo,Mozambican National Resistance,false,Mozambique,Africa,547,547,579
+1991,473,95,Government of Somalia,Government of Somalia,true,Somalia,Africa,400,450,455
+1991,519,319,Sikh insurgents,Sikh insurgents,false,"India, Nepal",Asia,433,433,619
+1991,493,155,Government of Indonesia,Government of Indonesia,true,Indonesia,Asia,187,371,589
+1991,445,11,Government of Guatemala,Government of Guatemala,true,Guatemala,Americas,46,354,354
+1991,564,507,NPFL,National Patriotic Front of Liberia,false,"Liberia, Sierra Leone",Africa,271,271,289
+1991,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,250,250,350
+1991,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,"Bangladesh, Myanmar (Burma)",Asia,231,231,235
+1991,454,72,Government of Mali,Government of Mali,true,Mali,Africa,176,176,204
+1991,520,320,LTTE,Liberation Tigers of Tamil Eelam,false,Sri Lanka,Asia,147,147,164
+1991,607,750,Sendero Luminoso,Shining Path,false,Peru,Americas,146,146,802
+1991,559,488,LRA,Lord's Resistance Army,false,Uganda,Africa,102,102,102
+1991,508,270,KR,Red Khmers,false,Cambodia (Kampuchea),Asia,92,92,92
+1991,446,17,Government of Colombia,Government of Colombia,true,Colombia,Americas,71,74,77
+1991,444,6,Government of Haiti,Government of Haiti,true,Haiti,Americas,70,70,296
+1991,489,145,Government of Sri Lanka,Government of Sri Lanka,true,Sri Lanka,Asia,67,67,150
+1991,512,285,PCJSS,Chittagong Hill Tracts Peoples Solidarity Association,false,Bangladesh,Asia,67,67,68
+1991,468,90,Government of Uganda,Government of Uganda,true,Uganda,Africa,59,59,59
+1991,698,96,Government of Djibouti,Government of Djibouti,true,"Djibouti, Somalia",Africa,59,59,246
+1991,460,80,Government of Sierra Leone,Government of Sierra Leone,true,Sierra Leone,Africa,56,56,56
+1991,477,102,Government of South Africa,Government of South Africa,true,South Africa,Africa,49,49,62
+1991,521,323,PKK,Kurdistan Worker’s Party,false,Turkey,Middle East,49,49,49
+1991,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,44,44,1000
+1991,13812,6579,MAS,Death to Kidnappers,false,Colombia,Americas,39,39,39
+1991,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,37,37,37
+1991,453,57,Government of Russia (Soviet Union),Government of Russia (Soviet Union),true,Russia (Soviet Union),Europe,33,33,54
+1991,461,82,Government of Togo,Government of Togo,true,Togo,Africa,30,32,32
+1991,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,32,32,162
+1991,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,30,30,41
+1991,737,154,Government of Philippines,Government of Philippines,true,Philippines,Asia,30,30,33
+1991,465,87,Government of Chad,Government of Chad,true,Chad,Africa,27,27,32
+1991,950,430,Palipehutu,Party for the Liberation of the Hutu People,false,Burundi,Africa,26,26,300
+1992,4523,3864,"Serbian irregulars, Serbian Republic of Bosnia-Herzegovina","Serbian irregulars, Serbian Republic of Bosnia-Herzegovina",false,"Bosnia-Herzegovina, Serbia (Yugoslavia)",Europe,3581,3581,3721
+1992,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,1358,1558,2898
+1992,632,339,Serbian Republic of Bosnia-Herzegovina,Serbian Republic of Bosnia-Herzegovina,false,"Bosnia-Herzegovina, Serbia (Yugoslavia)",Europe,792,794,803
+1992,525,338,Republic of Artsakh,Republic of Artsakh,false,Azerbaijan,Europe,774,774,1376
+1992,472,94,Government of Rwanda,Government of Rwanda,true,Rwanda,Africa,511,511,511
+1992,519,319,Sikh insurgents,Sikh insurgents,false,India,Asia,442,445,498
+1992,564,507,NPFL,National Patriotic Front of Liberia,false,"Liberia, Sierra Leone",Africa,403,403,559
+1992,445,11,Government of Guatemala,Government of Guatemala,true,Guatemala,Americas,53,326,326
+1992,520,320,LTTE,Liberation Tigers of Tamil Eelam,false,Sri Lanka,Asia,315,318,321
+1992,465,87,Government of Chad,Government of Chad,true,Chad,Africa,191,291,335
+1992,571,532,RUF,Revolutionary United Front,false,Sierra Leone,Africa,289,289,319
+1992,597,686,SSDF,Southern Sudan Defence Force,false,Sudan,Africa,271,271,271
+1992,521,323,PKK,Kurdistan Worker’s Party,false,Turkey,Middle East,205,216,216
+1992,562,498,Renamo,Mozambican National Resistance,false,Mozambique,Africa,212,212,328
+1992,554,466,SPLM/A,Sudanese People’s Liberation Movement/Army,false,Sudan,Africa,161,161,161
+1992,481,116,Government of Iraq,Government of Iraq,true,"Iraq, Jordan",Middle East,159,159,253
+1992,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,"Bangladesh, Myanmar (Burma)",Asia,118,142,223
+1992,607,750,Sendero Luminoso,Shining Path,false,Peru,Americas,139,139,895
+1992,731,143,Government of Bangladesh,Government of Bangladesh,true,Bangladesh,Asia,138,138,300
+1992,451,50,Government of Bosnia-Herzegovina,Government of Bosnia-Herzegovina,true,Bosnia-Herzegovina,Europe,80,102,181
+1992,620,974,SPM/SNA,Somali Patriotic Movement/Somali National Alliance,false,Somalia,Africa,90,90,90
+1992,531,363,NDFB,National Democratic Front for Bodoland,false,India,Asia,83,83,114
+1992,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,79,79,95
+1992,454,72,Government of Mali,Government of Mali,true,Mali,Africa,77,77,119
+1992,508,270,KR,Red Khmers,false,Cambodia (Kampuchea),Asia,73,73,91
+1992,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,50,67,94
+1992,477,102,Government of South Africa,Government of South Africa,true,South Africa,Africa,57,57,70
+1992,512,285,PCJSS,Chittagong Hill Tracts Peoples Solidarity Association,false,Bangladesh,Asia,52,52,52
+1992,570,529,MFDC,Movement of the Democratic Forces of the Casamance,false,Senegal,Africa,51,51,67
+1992,1978,1186,PFT,Popular Front of Tajikistan,false,Tajikistan,Asia,50,50,50
+1992,568,527,FPR,Rwandan Patriotic Front,false,Rwanda,Africa,49,49,76
+1992,485,131,Government of Tajikistan,Government of Tajikistan,true,Tajikistan,Asia,46,46,46
+1992,498,194,MCC,Maoist Communist Centre,false,India,Asia,35,37,37
+1992,489,145,Government of Sri Lanka,Government of Sri Lanka,true,Sri Lanka,Asia,35,35,35
+1992,494,157,Government of Papua New Guinea,Government of Papua New Guinea,true,Papua New Guinea,Asia,27,27,28
+1993,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,4104,4170,12633
+1993,15406,8175,FRODEBU,Front pour la démocratie au Burundi,false,Burundi,Africa,1652,1960,2912
+1993,600,697,ULIMO,United Liberation Movement for Democracy in Liberia,false,"Liberia, Sierra Leone",Africa,1272,1272,1272
+1993,564,507,NPFL,National Patriotic Front of Liberia,false,"Ivory Coast, Liberia, Sierra Leone",Africa,994,994,1218
+1993,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,598,598,678
+1993,554,466,SPLM/A,Sudanese People’s Liberation Movement/Army,false,"DR Congo (Zaire), Sudan",Africa,460,460,460
+1993,521,323,PKK,Kurdistan Worker’s Party,false,Turkey,Middle East,419,419,421
+1993,472,94,Government of Rwanda,Government of Rwanda,true,Rwanda,Africa,377,377,377
+1993,578,567,UNITA,National Union for the Total Independence of Angola,false,Angola,Africa,343,343,1941
+1993,1908,1116,LDF,Lofa Defence Force,false,Liberia,Africa,269,269,269
+1993,568,527,FPR,Rwandan Patriotic Front,false,Rwanda,Africa,247,247,3754
+1993,4523,3864,"Serbian irregulars, Serbian Republic of Bosnia-Herzegovina","Serbian irregulars, Serbian Republic of Bosnia-Herzegovina",false,Bosnia-Herzegovina,Europe,220,220,298
+1993,571,532,RUF,Revolutionary United Front,false,Sierra Leone,Africa,202,202,209
+1993,503,223,NSCN-IM,National Socialist Council of Nagaland – Isaac-Muivah faction,false,India,Asia,194,194,207
+1993,465,87,Government of Chad,Government of Chad,true,Chad,Africa,193,193,247
+1993,508,270,KR,Red Khmers,false,Cambodia (Kampuchea),Asia,181,184,310
+1993,451,50,Government of Bosnia-Herzegovina,Government of Bosnia-Herzegovina,true,Bosnia-Herzegovina,Europe,167,169,517
+1993,528,350,Croatian Republic of Bosnia-Herzegovina,Croatian Republic of Bosnia-Herzegovina,false,Bosnia-Herzegovina,Europe,145,164,179
+1993,445,11,Government of Guatemala,Government of Guatemala,true,Guatemala,Americas,28,160,293
+1993,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,"DR Congo (Zaire), Zambia",Africa,83,151,392
+1993,481,116,Government of Iraq,Government of Iraq,true,Iraq,Middle East,103,133,173
+1993,607,750,Sendero Luminoso,Shining Path,false,Peru,Americas,107,107,364
+1993,466,88,Government of Congo,Government of Congo,true,Congo,Africa,82,82,82
+1993,527,342,Republic of Abkhazia,Republic of Abkhazia,false,Georgia,Europe,74,74,120
+1993,15788,8541,Katuku,Katuku,false,DR Congo (Zaire),Africa,74,74,524
+1993,477,102,Government of South Africa,Government of South Africa,true,South Africa,Africa,67,67,94
+1993,1909,1117,IFP,Inkatha Freedom Party,false,South Africa,Africa,67,67,68
+1993,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,63,63,92
+1993,487,141,Government of India,Government of India,true,India,Asia,56,56,306
+1993,587,639,LPC,Liberia Peace Council,false,Liberia,Africa,53,53,53
+1993,570,529,MFDC,Movement of the Democratic Forces of the Casamance,false,Senegal,Africa,49,49,59
+1993,461,82,Government of Togo,Government of Togo,true,Togo,Africa,19,48,58
+1993,592,665,PAC,Pan-Africanist Congress,false,South Africa,Africa,47,47,47
+1993,611,774,Medellín Cartel,Medellín Cartel,false,Colombia,Americas,40,40,40
+1993,1015,513,ANC,African National Congress,false,South Africa,Africa,40,40,41
+1993,444,6,Government of Haiti,Government of Haiti,true,Haiti,Americas,37,37,137
+1993,597,686,SSDF,Southern Sudan Defence Force,false,Sudan,Africa,36,36,90
+1993,519,319,Sikh insurgents,Sikh insurgents,false,India,Asia,34,34,34
+1993,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,34,34,654
+1993,448,22,Government of Brazil,Government of Brazil,true,Brazil,Americas,33,33,33
+1993,11820,4340,UDA,Ulster Defence Association,false,United Kingdom,Europe,32,32,32
+1993,449,48,Government of Croatia,Government of Croatia,true,Croatia,Europe,28,28,94
+1993,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,26,26,26
+1993,484,130,Government of Afghanistan,Government of Afghanistan,true,Afghanistan,Asia,26,26,240
+1993,572,538,GIA,Armed Islamic Group,false,Algeria,Africa,26,26,26
+1993,732,148,Government of Cambodia (Kampuchea),Government of Cambodia,true,Cambodia (Kampuchea),Asia,26,26,94
+1993,516,306,ATTF,All Tripura Tiger Force,false,India,Asia,25,25,25
+1994,472,94,Government of Rwanda,Government of Rwanda,true,"Burundi, DR Congo (Zaire), Rwanda",Africa,344851,759800,1589946
+1994,568,527,FPR,Rwandan Patriotic Front,false,"Burundi, Rwanda",Africa,1175,11074,21349
+1994,571,532,RUF,Revolutionary United Front,false,Sierra Leone,Africa,1390,1390,1967
+1994,564,507,NPFL,National Patriotic Front of Liberia,false,"Ivory Coast, Liberia",Africa,1357,1357,1818
+1994,587,639,LPC,Liberia Peace Council,false,Liberia,Africa,1165,1165,1512
+1994,599,696,ULIMO - K,United Liberation Movement for Democracy in Liberia - Alhaji Kromah faction,false,Liberia,Africa,1148,1148,1148
+1994,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,471,471,551
+1994,4523,3864,"Serbian irregulars, Serbian Republic of Bosnia-Herzegovina","Serbian irregulars, Serbian Republic of Bosnia-Herzegovina",false,Bosnia-Herzegovina,Europe,282,282,383
+1994,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,112,252,1252
+1994,454,72,Government of Mali,Government of Mali,true,Mali,Africa,251,251,989
+1994,445,11,Government of Guatemala,Government of Guatemala,true,Guatemala,Americas,24,250,250
+1994,603,715,MPGK,Patriotic Movement of the Ghanda Koye,false,Mali,Africa,246,246,271
+1994,465,87,Government of Chad,Government of Chad,true,Chad,Africa,230,230,230
+1994,521,323,PKK,Kurdistan Worker’s Party,false,Turkey,Middle East,207,207,211
+1994,551,432,Palipehutu-FNL,Party for the Liberation of the Hutu People-Forces for National Liberation,false,Burundi,Africa,200,200,300
+1994,966,448,CSNPD,Committee of National Revival for Peace and Democracy,false,Chad,Africa,0,124,200
+1994,531,363,NDFB,National Democratic Front for Bodoland,false,India,Asia,108,108,108
+1994,508,270,KR,Red Khmers,false,Cambodia (Kampuchea),Asia,102,102,167
+1994,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,"Bangladesh, Myanmar (Burma)",Asia,97,98,98
+1994,567,522,FIAA,Islamic Arab Front of Azawad,false,Mali,Africa,96,96,194
+1994,904,366,Hezbollah,Party of God,false,Argentina,Americas,86,86,86
+1994,585,623,"Interahamwe, ex-FAR","Interahamwe, ex-Armed Forces of Rwanda",false,"DR Congo (Zaire), Rwanda",Africa,80,80,116
+1994,649,21,Government of Peru,Government of Peru,true,Peru,Americas,72,72,72
+1994,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,56,56,106
+1994,503,223,NSCN-IM,National Socialist Council of Nagaland – Isaac-Muivah faction,false,India,Asia,56,56,81
+1994,462,83,Government of Cameroon,Government of Cameroon,true,"Cameroon, Nigeria",Africa,55,55,61
+1994,501,209,Hamas,Islamic Resistance Movement,false,Israel,Middle East,54,54,56
+1994,580,586,AWB,Afrikaner Resistance Movement,false,South Africa,Africa,52,52,54
+1994,16002,8785,Sans Défaite,Sans Défaite,false,Burundi,Africa,50,50,70
+1994,460,80,Government of Sierra Leone,Government of Sierra Leone,true,Sierra Leone,Africa,46,46,46
+1994,481,116,Government of Iraq,Government of Iraq,true,"Iraq, Lebanon",Middle East,45,45,62
+1994,444,6,Government of Haiti,Government of Haiti,true,Haiti,Americas,44,44,463
+1994,605,743,FARC,Revolutionary Armed Forces of Colombia,false,Colombia,Americas,41,41,41
+1994,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,37,37,53
+1994,578,567,UNITA,National Union for the Total Independence of Angola,false,"Angola, Namibia",Africa,35,35,365
+1994,520,320,LTTE,Liberation Tigers of Tamil Eelam,false,Sri Lanka,Asia,25,25,80
+1995,4523,3864,"Serbian irregulars, Serbian Republic of Bosnia-Herzegovina","Serbian irregulars, Serbian Republic of Bosnia-Herzegovina",false,"Bosnia-Herzegovina, Serbia (Yugoslavia)",Europe,8360,8360,8470
+1995,472,94,Government of Rwanda,Government of Rwanda,true,"DR Congo (Zaire), Rwanda",Africa,2155,4205,8989
+1995,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,1942,2139,2684
+1995,571,532,RUF,Revolutionary United Front,false,Sierra Leone,Africa,1645,1645,2560
+1995,564,507,NPFL,National Patriotic Front of Liberia,false,"Ivory Coast, Liberia",Africa,1006,1006,1006
+1995,587,639,LPC,Liberia Peace Council,false,Liberia,Africa,1003,1003,1003
+1995,559,488,LRA,Lord's Resistance Army,false,"Sudan, Uganda",Africa,275,275,285
+1995,599,696,ULIMO - K,United Liberation Movement for Democracy in Liberia - Alhaji Kromah faction,false,Liberia,Africa,211,211,250
+1995,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,208,208,282
+1995,520,320,LTTE,Liberation Tigers of Tamil Eelam,false,Sri Lanka,Asia,197,197,217
+1995,951,431,CNDD,National Council for the Defense of Democracy,false,Burundi,Africa,144,186,305
+1995,554,466,SPLM/A,Sudanese People’s Liberation Movement/Army,false,Sudan,Africa,147,147,210
+1995,453,57,Government of Russia (Soviet Union),Government of Russia (Soviet Union),true,"Afghanistan, Russia (Soviet Union)",Asia; Europe,141,141,2471
+1995,449,48,Government of Croatia,Government of Croatia,true,"Bosnia-Herzegovina, Croatia",Europe,87,137,277
+1995,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,"Myanmar (Burma), Thailand",Asia,125,128,135
+1995,481,116,Government of Iraq,Government of Iraq,true,Iraq,Middle East,100,100,220
+1995,445,11,Government of Guatemala,Government of Guatemala,true,Guatemala,Americas,21,95,95
+1995,521,323,PKK,Kurdistan Worker’s Party,false,"Iraq, Turkey",Middle East,67,67,75
+1995,610,771,AUC,United Self-Defence forces of Colombia,false,Colombia,Americas,63,63,63
+1995,551,432,Palipehutu-FNL,Party for the Liberation of the Hutu People-Forces for National Liberation,false,Burundi,Africa,35,59,131
+1995,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,49,58,81
+1995,527,342,Republic of Abkhazia,Republic of Abkhazia,false,Georgia,Europe,52,52,58
+1995,598,695,ULIMO - J,United Liberation Movement for Democracy in Liberia - Roosevelt Johnson faction,false,Liberia,Africa,52,52,52
+1995,465,87,Government of Chad,Government of Chad,true,Chad,Africa,47,47,48
+1995,578,567,UNITA,National Union for the Total Independence of Angola,false,Angola,Africa,47,47,488
+1995,526,341,al-Gama'a al-Islamiyya,Islamic Group,false,Egypt,Middle East,40,40,60
+1995,531,363,NDFB,National Democratic Front for Bodoland,false,India,Asia,39,39,39
+1995,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,37,37,96
+1995,528,350,Croatian Republic of Bosnia-Herzegovina,Croatian Republic of Bosnia-Herzegovina,false,Bosnia-Herzegovina,Europe,37,37,40
+1995,605,743,FARC,Revolutionary Armed Forces of Colombia,false,Colombia,Americas,37,37,38
+1995,1031,534,Kamajors,Kamajors,false,Sierra Leone,Africa,37,37,37
+1995,503,223,NSCN-IM,National Socialist Council of Nagaland – Isaac-Muivah faction,false,India,Asia,35,35,35
+1995,493,155,Government of Indonesia,Government of Indonesia,true,Indonesia,Asia,32,32,38
+1995,456,75,Government of Niger,Government of Niger,true,Niger,Africa,31,31,31
+1995,508,270,KR,Red Khmers,false,Cambodia (Kampuchea),Asia,29,29,29
+1995,15988,8775,Sans Echec,Sans Echec,false,Burundi,Africa,27,27,50
+1995,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,26,26,78
+1995,510,277,ASG,Abu Sayyaf Group,false,Philippines,Asia,25,25,51
+1995,585,623,"Interahamwe, ex-FAR","Interahamwe, ex-Armed Forces of Rwanda",false,Rwanda,Africa,19,25,25
+1996,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,8732,16301,18692
+1996,472,94,Government of Rwanda,Government of Rwanda,true,"Burundi, DR Congo (Zaire), Rwanda",Africa,13497,14303,15653
+1996,547,422,AFDL,Alliance of Democratic Forces for the Liberation of Congo- Kinshasa,false,DR Congo (Zaire),Africa,7039,7489,10152
+1996,15795,8550,"Government of Burundi, Government of Rwanda",n/a,true,DR Congo (Zaire),Africa,6042,6042,6492
+1996,15796,8551,"AFDL, Mayi Mayi",n/a,false,DR Congo (Zaire),Africa,1300,2500,6000
+1996,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,1167,1420,1584
+1996,1920,1128,ALiR,Army for the Liberation of Rwanda,false,"DR Congo (Zaire), Rwanda",Africa,865,1386,5429
+1996,598,695,ULIMO - J,United Liberation Movement for Democracy in Liberia - Roosevelt Johnson faction,false,Liberia,Africa,1025,1025,1025
+1996,951,431,CNDD,National Council for the Defense of Democracy,false,"Burundi, DR Congo (Zaire)",Africa,736,823,1184
+1996,559,488,LRA,Lord's Resistance Army,false,"Sudan, Uganda",Africa,586,586,666
+1996,571,532,RUF,Revolutionary United Front,false,Sierra Leone,Africa,350,350,588
+1996,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,"Bangladesh, Myanmar (Burma)",Asia,296,296,301
+1996,11258,3861,"GACI, Interahamwe, ex-FAR","Combattants, Interahamwe, ex-Armed Forces of Rwanda",false,DR Congo (Zaire),Africa,168,274,943
+1996,520,320,LTTE,Liberation Tigers of Tamil Eelam,false,Sri Lanka,Asia,197,197,197
+1996,610,771,AUC,United Self-Defence forces of Colombia,false,Colombia,Americas,160,160,164
+1996,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,121,121,142
+1996,481,116,Government of Iraq,Government of Iraq,true,"Iraq, Kuwait",Middle East,106,106,319
+1996,483,121,Government of Israel,Government of Israel,true,Lebanon,Middle East,102,102,105
+1996,599,696,ULIMO - K,United Liberation Movement for Democracy in Liberia - Alhaji Kromah faction,false,"Guinea, Liberia",Africa,71,71,71
+1996,526,341,al-Gama'a al-Islamiyya,Islamic Group,false,Egypt,Middle East,64,64,68
+1996,508,270,KR,Red Khmers,false,Cambodia (Kampuchea),Asia,53,53,53
+1996,591,659,Mayi Mayi - Ngilima,Mayi Mayi - Ngilima,false,DR Congo (Zaire),Africa,50,50,60
+1996,551,432,Palipehutu-FNL,Party for the Liberation of the Hutu People-Forces for National Liberation,false,Burundi,Africa,49,49,84
+1996,501,209,Hamas,Islamic Resistance Movement,false,Israel,Middle East,44,44,59
+1996,605,743,FARC,Revolutionary Armed Forces of Colombia,false,Colombia,Americas,32,43,51
+1996,453,57,Government of Russia (Soviet Union),Government of Russia (Soviet Union),true,Russia (Soviet Union),Europe,42,42,54
+1996,514,303,Taleban,Taleban,false,Afghanistan,Asia,12,42,42
+1996,535,373,BLTF,Bodo Liberation Tiger Force,false,India,Asia,37,37,43
+1996,517,307,NLFT,National Liberation Front of Tripura,false,India,Asia,36,36,39
+1996,521,323,PKK,Kurdistan Worker’s Party,false,Turkey,Middle East,25,35,35
+1996,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,34,34,59
+1996,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,33,33,58
+1996,503,223,NSCN-IM,National Socialist Council of Nagaland – Isaac-Muivah faction,false,India,Asia,33,33,33
+1996,489,145,Government of Sri Lanka,Government of Sri Lanka,true,Sri Lanka,Asia,32,32,32
+1996,512,285,PCJSS,Chittagong Hill Tracts Peoples Solidarity Association,false,Bangladesh,Asia,30,30,31
+1996,494,157,Government of Papua New Guinea,Government of Papua New Guinea,true,Papua New Guinea,Asia,20,28,31
+1996,490,146,Government of Nepal,Government of Nepal,true,Nepal,Asia,27,27,29
+1996,999,490,WNBF,West Nile Bank Front,false,Uganda,Africa,27,27,27
+1997,472,94,Government of Rwanda,Government of Rwanda,true,"DR Congo (Zaire), Rwanda",Africa,9606,9619,34918
+1997,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,4120,4120,5043
+1997,471,93,Government of Burundi,Government of Burundi,true,"Burundi, Tanzania",Africa,1074,1438,1690
+1997,547,422,AFDL,Alliance of Democratic Forces for the Liberation of Congo- Kinshasa,false,DR Congo (Zaire),Africa,784,784,2894
+1997,1920,1128,ALiR,Army for the Liberation of Rwanda,false,"DR Congo (Zaire), Rwanda",Africa,727,757,2269
+1997,951,431,CNDD,National Council for the Defense of Democracy,false,Burundi,Africa,500,619,720
+1997,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,"Myanmar (Burma), Thailand",Asia,461,461,525
+1997,559,488,LRA,Lord's Resistance Army,false,"Sudan, Uganda",Africa,452,452,452
+1997,466,88,Government of Congo,Government of Congo,true,Congo,Africa,371,371,1171
+1997,572,538,GIA,Armed Islamic Group,false,Algeria,Africa,160,355,1117
+1997,460,80,Government of Sierra Leone,Government of Sierra Leone,true,Sierra Leone,Africa,345,345,557
+1997,484,130,Government of Afghanistan,Government of Afghanistan,true,Afghanistan,Asia,323,323,323
+1997,610,771,AUC,United Self-Defence forces of Colombia,false,Colombia,Americas,212,214,246
+1997,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,200,200,1157
+1997,554,466,SPLM/A,Sudanese People’s Liberation Movement/Army,false,Sudan,Africa,4,146,746
+1997,560,489,ADF,Alliance of Democratic Forces,false,Uganda,Africa,144,144,144
+1997,571,532,RUF,Revolutionary United Front,false,Sierra Leone,Africa,125,125,245
+1997,551,432,Palipehutu-FNL,Party for the Liberation of the Hutu People-Forces for National Liberation,false,Burundi,Africa,82,105,138
+1997,526,341,al-Gama'a al-Islamiyya,Islamic Group,false,Egypt,Middle East,77,77,93
+1997,541,392,Ranvir Sena,Army of Ranvir,false,India,Asia,74,74,74
+1997,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,63,63,151
+1997,516,306,ATTF,All Tripura Tiger Force,false,India,Asia,54,54,73
+1997,16035,8818,CNDD-Benjamin,National Council for the Defense of Democracy-Benjamin Group,false,Burundi,Africa,53,53,54
+1997,531,363,NDFB,National Democratic Front for Bodoland,false,India,Asia,45,45,73
+1997,613,779,Paz y Justicia,Peace and Justice,false,Mexico,Americas,45,45,45
+1997,475,99,Government of Angola,Government of Angola,true,"Angola, Congo",Africa,39,39,116
+1997,570,529,MFDC,Movement of the Democratic Forces of the Casamance,false,Senegal,Africa,39,39,43
+1997,574,545,Cobras,Cobras,false,Congo,Africa,39,39,39
+1997,605,743,FARC,Revolutionary Armed Forces of Colombia,false,Colombia,Americas,35,35,41
+1997,553,451,FARF,Armed Forces of the Federal Republic,false,Chad,Africa,33,33,33
+1997,493,155,Government of Indonesia,Government of Indonesia,true,Indonesia,Asia,29,30,34
+1998,484,130,Government of Afghanistan,Government of Afghanistan,true,Afghanistan,Asia,3731,5801,7381
+1998,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,1291,1591,1666
+1998,548,424,RCD,Congolese Rally for Democracy,false,DR Congo (Zaire),Africa,1074,1172,7372
+1998,472,94,Government of Rwanda,Government of Rwanda,true,"DR Congo (Zaire), Rwanda",Africa,1005,1149,1149
+1998,1030,533,AFRC,Armed Forces Revolutionary Council,false,"Guinea, Sierra Leone",Africa,1132,1132,1164
+1998,1920,1128,ALiR,Army for the Liberation of Rwanda,false,"DR Congo (Zaire), Rwanda",Africa,679,681,737
+1998,571,532,RUF,Revolutionary United Front,false,"Guinea, Sierra Leone",Africa,650,650,673
+1998,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,397,597,1356
+1998,471,93,Government of Burundi,Government of Burundi,true,"Burundi, DR Congo (Zaire)",Africa,429,483,578
+1998,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,"Bangladesh, Myanmar (Burma)",Asia,433,435,441
+1998,466,88,Government of Congo,Government of Congo,true,Congo,Africa,431,431,1560
+1998,610,771,AUC,United Self-Defence forces of Colombia,false,Colombia,Americas,379,379,426
+1998,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,248,251,289
+1998,551,432,Palipehutu-FNL,Party for the Liberation of the Hutu People-Forces for National Liberation,false,Burundi,Africa,215,233,254
+1998,450,49,Government of Serbia (Yugoslavia),Government of Yugoslavia,true,Serbia (Yugoslavia),Europe,211,211,484
+1998,560,489,ADF,Alliance of Democratic Forces,false,Uganda,Africa,202,202,266
+1998,456,75,Government of Niger,Government of Niger,true,Niger,Africa,147,147,148
+1998,465,87,Government of Chad,Government of Chad,true,Chad,Africa,145,145,145
+1998,951,431,CNDD,National Council for the Defense of Democracy,false,Burundi,Africa,123,132,390
+1998,552,434,CNDD-FDD,National Council for the Defense of Democracy-Forces for the Defense of Democracy,false,Burundi,Africa,119,128,141
+1998,572,538,GIA,Armed Islamic Group,false,Algeria,Africa,109,109,629
+1998,490,146,Government of Nepal,Government of Nepal,true,Nepal,Asia,106,106,106
+1998,559,488,LRA,Lord's Resistance Army,false,"Sudan, Uganda",Africa,103,103,103
+1998,606,744,ELN,National Liberation Army,false,Colombia,Americas,88,88,88
+1998,460,80,Government of Sierra Leone,Government of Sierra Leone,true,Sierra Leone,Africa,84,84,84
+1998,493,155,Government of Indonesia,Government of Indonesia,true,Indonesia,Asia,28,75,125
+1998,521,323,PKK,Kurdistan Worker’s Party,false,"Iraq, Turkey",Middle East,68,68,68
+1998,578,567,UNITA,National Union for the Total Independence of Angola,false,Angola,Africa,63,63,606
+1998,517,307,NLFT,National Liberation Front of Tripura,false,India,Asia,61,61,70
+1998,520,320,LTTE,Liberation Tigers of Tamil Eelam,false,Sri Lanka,Asia,60,60,61
+1998,531,363,NDFB,National Democratic Front for Bodoland,false,India,Asia,60,60,88
+1998,554,466,SPLM/A,Sudanese People’s Liberation Movement/Army,false,Sudan,Africa,60,60,94
+1998,575,548,Ntsiloulous,Ntsiloulous,false,Congo,Africa,58,58,94
+1998,13005,5546,Al-Umma,The Nation,false,India,Asia,58,58,58
+1998,570,529,MFDC,Movement of the Democratic Forces of the Casamance,false,Senegal,Africa,56,56,56
+1998,475,99,Government of Angola,Government of Angola,true,"Angola, Congo",Africa,43,43,43
+1998,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,42,42,66
+1998,605,743,FARC,Revolutionary Armed Forces of Colombia,false,Colombia,Americas,41,41,41
+1998,455,73,Government of Senegal,Government of Senegal,true,Senegal,Africa,38,38,38
+1998,535,373,BLTF,Bodo Liberation Tiger Force,false,India,Asia,31,31,33
+1998,516,306,ATTF,All Tripura Tiger Force,false,India,Asia,29,29,29
+1998,508,270,KR,Red Khmers,false,Cambodia (Kampuchea),Asia,23,25,45
+1998,540,388,LeJ,Army of Jhangvi,false,Pakistan,Asia,25,25,25
+1999,463,84,Government of Nigeria,Government of Nigeria,true,"Nigeria, Sierra Leone",Africa,2605,2605,2747
+1999,610,771,AUC,United Self-Defence forces of Colombia,false,Colombia,Americas,1604,1631,1687
+1999,472,94,Government of Rwanda,Government of Rwanda,true,DR Congo (Zaire),Africa,1144,1144,1196
+1999,1030,533,AFRC,Armed Forces Revolutionary Council,false,Sierra Leone,Africa,933,933,3829
+1999,548,424,RCD,Congolese Rally for Democracy,false,DR Congo (Zaire),Africa,913,913,913
+1999,493,155,Government of Indonesia,Government of Indonesia,true,Indonesia,Asia,857,857,1410
+1999,450,49,Government of Serbia (Yugoslavia),Government of Yugoslavia,true,"North Macedonia, Serbia (Yugoslavia)",Europe,781,781,2837
+1999,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,620,620,633
+1999,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,405,508,815
+1999,484,130,Government of Afghanistan,Government of Afghanistan,true,Afghanistan,Asia,436,436,912
+1999,578,567,UNITA,National Union for the Total Independence of Angola,false,Angola,Africa,393,393,508
+1999,466,88,Government of Congo,Government of Congo,true,Congo,Africa,322,322,322
+1999,453,57,Government of Russia (Soviet Union),Government of Russia (Soviet Union),true,Russia (Soviet Union),Europe,311,311,475
+1999,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,"Bangladesh, Myanmar (Burma), Thailand",Asia,299,299,299
+1999,551,432,Palipehutu-FNL,Party for the Liberation of the Hutu People-Forces for National Liberation,false,Burundi,Africa,275,281,298
+1999,552,434,CNDD-FDD,National Council for the Defense of Democracy-Forces for the Defense of Democracy,false,Burundi,Africa,175,262,328
+1999,605,743,FARC,Revolutionary Armed Forces of Colombia,false,"Colombia, Venezuela",Americas,259,260,261
+1999,560,489,ADF,Alliance of Democratic Forces,false,"DR Congo (Zaire), Uganda",Africa,256,256,288
+1999,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,247,251,451
+1999,571,532,RUF,Revolutionary United Front,false,"Guinea, Sierra Leone",Africa,232,232,232
+1999,589,648,Mayi Mayi,Mayi Mayi,false,DR Congo (Zaire),Africa,167,167,167
+1999,572,538,GIA,Armed Islamic Group,false,Algeria,Africa,125,125,179
+1999,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,100,100,1070
+1999,490,146,Government of Nepal,Government of Nepal,true,Nepal,Asia,89,89,89
+1999,460,80,Government of Sierra Leone,Government of Sierra Leone,true,Sierra Leone,Africa,88,88,88
+1999,459,79,Government of Liberia,Government of Liberia,true,Liberia,Africa,70,70,70
+1999,520,320,LTTE,Liberation Tigers of Tamil Eelam,false,Sri Lanka,Asia,62,62,82
+1999,606,744,ELN,National Liberation Army,false,Colombia,Americas,54,54,55
+1999,1920,1128,ALiR,Army for the Liberation of Rwanda,false,"DR Congo (Zaire), Rwanda, Uganda",Africa,43,51,222
+1999,446,17,Government of Colombia,Government of Colombia,true,Colombia,Americas,50,50,53
+1999,507,258,CPN-M,Communist Party of Nepal-Maoist,false,Nepal,Asia,50,50,67
+1999,498,194,MCC,Maoist Communist Centre,false,India,Asia,35,49,49
+1999,517,307,NLFT,National Liberation Front of Tripura,false,India,Asia,45,48,51
+1999,541,392,Ranvir Sena,Army of Ranvir,false,India,Asia,46,46,52
+1999,521,323,PKK,Kurdistan Worker’s Party,false,"Iraq, Turkey",Middle East,43,43,48
+1999,595,678,RRA,Rahanweyn Resistance Army,false,Somalia,Africa,37,37,37
+1999,481,116,Government of Iraq,Government of Iraq,true,Iraq,Middle East,33,33,650
+1999,559,488,LRA,Lord's Resistance Army,false,"Sudan, Uganda",Africa,33,33,56
+1999,529,352,Chechen Republic of Ichkeria,Chechen Republic of Ichkeria,false,Russia (Soviet Union),Europe,32,32,32
+1999,448,22,Government of Brazil,Government of Brazil,true,Brazil,Americas,28,28,28
+1999,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,26,26,47
+1999,540,388,LeJ,Army of Jhangvi,false,Pakistan,Asia,25,25,26
+2000,610,771,AUC,United Self-Defence forces of Colombia,false,"Colombia, Venezuela",Americas,1608,1625,1894
+2000,453,57,Government of Russia (Soviet Union),Government of Russia (Soviet Union),true,Russia (Soviet Union),Europe,1384,1411,1666
+2000,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,646,656,671
+2000,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,418,478,641
+2000,571,532,RUF,Revolutionary United Front,false,"Guinea, Sierra Leone",Africa,476,476,476
+2000,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,"Bangladesh, Myanmar (Burma)",Asia,457,457,467
+2000,605,743,FARC,Revolutionary Armed Forces of Colombia,false,"Colombia, Venezuela",Americas,321,322,331
+2000,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,281,281,505
+2000,578,567,UNITA,National Union for the Total Independence of Angola,false,"Angola, Namibia, Zambia",Africa,264,264,638
+2000,572,538,GIA,Armed Islamic Group,false,Algeria,Africa,244,244,247
+2000,552,434,CNDD-FDD,National Council for the Defense of Democracy-Forces for the Defense of Democracy,false,Burundi,Africa,216,216,248
+2000,472,94,Government of Rwanda,Government of Rwanda,true,DR Congo (Zaire),Africa,182,185,260
+2000,509,276,MILF,Moro Islamic Liberation Front,false,Philippines,Asia,165,172,188
+2000,484,130,Government of Afghanistan,Government of Afghanistan,true,Afghanistan,Asia,152,152,152
+2000,551,432,Palipehutu-FNL,Party for the Liberation of the Hutu People-Forces for National Liberation,false,Burundi,Africa,102,118,121
+2000,548,424,RCD,Congolese Rally for Democracy,false,DR Congo (Zaire),Africa,70,103,411
+2000,457,76,Government of Ivory Coast,Government of Ivory Coast,true,Ivory Coast,Africa,101,101,121
+2000,630,1104,Laskar Jihad,Warriors of Jihad,false,Indonesia,Asia,98,98,98
+2000,606,744,ELN,National Liberation Army,false,Colombia,Americas,97,97,100
+2000,560,489,ADF,Alliance of Democratic Forces,false,Uganda,Africa,96,96,102
+2000,559,488,LRA,Lord's Resistance Army,false,"Sudan, Uganda",Africa,91,91,101
+2000,523,326,ULFA,United Liberation Front of Assam,false,India,Asia,74,85,85
+2000,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,82,82,82
+2000,1920,1128,ALiR,Army for the Liberation of Rwanda,false,DR Congo (Zaire),Africa,72,73,173
+2000,517,307,NLFT,National Liberation Front of Tripura,false,India,Asia,64,64,64
+2000,531,363,NDFB,National Democratic Front for Bodoland,false,India,Asia,45,58,59
+2000,490,146,Government of Nepal,Government of Nepal,true,Nepal,Asia,51,51,51
+2000,507,258,CPN-M,Communist Party of Nepal-Maoist,false,Nepal,Asia,41,46,58
+2000,459,79,Government of Liberia,Government of Liberia,true,Liberia,Africa,44,44,44
+2000,4514,3854,"CNDD-FDD , Mayi Mayi","Mayi Mayi, National Council for the Defense of Democracy-Forces for the Defense of Democracy",false,DR Congo (Zaire),Africa,37,37,37
+2000,493,155,Government of Indonesia,Government of Indonesia,true,Indonesia,Asia,36,36,49
+2000,520,320,LTTE,Liberation Tigers of Tamil Eelam,false,Sri Lanka,Asia,35,35,43
+2000,541,392,Ranvir Sena,Army of Ranvir,false,India,Asia,35,35,35
+2000,446,17,Government of Colombia,Government of Colombia,true,Colombia,Americas,34,34,37
+2000,581,588,Bakassi boys,Bakassi boys,false,Nigeria,Africa,31,31,31
+2000,710,115,Government of Turkey,Government of Turkey,true,Iraq,Middle East,30,30,38
+2000,545,396,UPDS,United People's Democratic Solidarity,false,India,Asia,27,27,27
+2000,468,90,Government of Uganda,Government of Uganda,true,DR Congo (Zaire),Africa,26,26,26
+2000,498,194,MCC,Maoist Communist Centre,false,India,Asia,26,26,26
+2000,589,648,Mayi Mayi,Mayi Mayi,false,DR Congo (Zaire),Africa,26,26,26
+2000,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,25,25,46
+2001,608,769,al-Qaida,The Base,false,United States of America,Americas,2753,2753,2753
+2001,610,771,AUC,United Self-Defence forces of Colombia,false,Colombia,Americas,1541,1561,1824
+2001,578,567,UNITA,National Union for the Total Independence of Angola,false,Angola,Africa,1033,1033,1234
+2001,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,367,367,594
+2001,605,743,FARC,Revolutionary Armed Forces of Colombia,false,Colombia,Americas,342,342,470
+2001,484,130,Government of Afghanistan,Government of Afghanistan,true,Afghanistan,Asia,298,298,1077
+2001,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,286,289,758
+2001,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,252,277,360
+2001,515,304,UIFSA,United Islamic Front for the Salvation of Afghanistan,false,Afghanistan,Asia,200,200,1000
+2001,453,57,Government of Russia (Soviet Union),Government of Russia (Soviet Union),true,Russia (Soviet Union),Europe,188,188,389
+2001,472,94,Government of Rwanda,Government of Rwanda,true,DR Congo (Zaire),Africa,180,180,180
+2001,586,630,Janjaweed,Janjaweed,false,Sudan,Africa,140,140,140
+2001,459,79,Government of Liberia,Government of Liberia,true,Liberia,Africa,120,120,120
+2001,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,106,106,118
+2001,552,434,CNDD-FDD,National Council for the Defense of Democracy-Forces for the Defense of Democracy,false,Burundi,Africa,100,105,110
+2001,606,744,ELN,National Liberation Army,false,Colombia,Americas,91,91,91
+2001,548,424,RCD,Congolese Rally for Democracy,false,DR Congo (Zaire),Africa,84,84,84
+2001,490,146,Government of Nepal,Government of Nepal,true,Nepal,Asia,74,74,76
+2001,507,258,CPN-M,Communist Party of Nepal-Maoist,false,Nepal,Asia,66,66,78
+2001,559,488,LRA,Lord's Resistance Army,false,"Sudan, Uganda",Africa,60,60,69
+2001,501,209,Hamas,Islamic Resistance Movement,false,Israel,Middle East,54,55,57
+2001,493,155,Government of Indonesia,Government of Indonesia,true,Indonesia,Asia,51,52,91
+2001,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,50,50,135
+2001,517,307,NLFT,National Liberation Front of Tripura,false,"Bangladesh, India",Asia,48,48,48
+2001,531,363,NDFB,National Democratic Front for Bodoland,false,India,Asia,44,46,46
+2001,549,425,RCD-ML,Congolese Rally for Democracy-Liberation Movement,false,DR Congo (Zaire),Africa,5,45,45
+2001,446,17,Government of Colombia,Government of Colombia,true,Colombia,Americas,42,42,42
+2001,500,208,PIJ,Palestinian Islamic Jihad,false,Israel,Middle East,37,38,39
+2001,470,92,Government of Tanzania,Government of Tanzania,true,Tanzania,Africa,37,37,71
+2001,523,326,ULFA,United Liberation Front of Assam,false,India,Asia,32,36,48
+2001,510,277,ASG,Abu Sayyaf Group,false,Philippines,Asia,33,33,38
+2001,572,538,GIA,Armed Islamic Group,false,Algeria,Africa,32,32,32
+2001,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,27,27,60
+2001,589,648,Mayi Mayi,Mayi Mayi,false,DR Congo (Zaire),Africa,27,27,48
+2001,464,86,Government of Central African Republic,Government of Central African Republic,true,"Central African Republic, Chad",Africa,25,25,60
+2002,459,79,Government of Liberia,Government of Liberia,true,Liberia,Africa,1648,1648,1648
+2002,4508,3848,"FRPI, RCD-K-ML","Congolese Rally for Democracy-Kisangani-Liberation Movement, Patriotic Force of Resistance in Ituri",false,DR Congo (Zaire),Africa,1200,1200,3000
+2002,610,771,AUC,United Self-Defence forces of Colombia,false,"Colombia, Venezuela",Americas,1111,1149,1344
+2002,559,488,LRA,Lord's Resistance Army,false,"Sudan, Uganda",Africa,1051,1051,1079
+2002,627,1076,UPC,Union of Congolese Patriots,false,DR Congo (Zaire),Africa,890,1028,1675
+2002,468,90,Government of Uganda,Government of Uganda,true,"DR Congo (Zaire), Uganda",Africa,886,886,886
+2002,548,424,RCD,Congolese Rally for Democracy,false,DR Congo (Zaire),Africa,646,646,690
+2002,572,538,GIA,Armed Islamic Group,false,Algeria,Africa,508,510,527
+2002,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,444,444,607
+2002,605,743,FARC,Revolutionary Armed Forces of Colombia,false,Colombia,Americas,397,406,511
+2002,546,397,VHP,World Hindu Council,false,India,Asia,382,405,638
+2002,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,381,381,381
+2002,583,606,FNI,Nationalist and Integrationist Front,false,DR Congo (Zaire),Africa,348,348,348
+2002,490,146,Government of Nepal,Government of Nepal,true,Nepal,Asia,274,274,278
+2002,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,238,249,281
+2002,457,76,Government of Ivory Coast,Government of Ivory Coast,true,Ivory Coast,Africa,227,227,278
+2002,507,258,CPN-M,Communist Party of Nepal-Maoist,false,Nepal,Asia,212,212,220
+2002,453,57,Government of Russia (Soviet Union),Government of Russia (Soviet Union),true,Russia (Soviet Union),Europe,177,204,379
+2002,539,385,Jemaah Islamiya,Islamic Community,false,Indonesia,Asia,202,202,202
+2002,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,78,189,199
+2002,586,630,Janjaweed,Janjaweed,false,"Chad, Sudan",Africa,188,188,188
+2002,4505,3845,"MLC, RCD-N","Congolese Rally for Democracy-National, Movement for the Liberation of Congo",false,DR Congo (Zaire),Africa,173,185,185
+2002,628,1077,FRPI,Patriotic Force of Resistance in Ituri,false,DR Congo (Zaire),Africa,164,164,164
+2002,501,209,Hamas,Islamic Resistance Movement,false,Israel,Middle East,145,145,145
+2002,552,434,CNDD-FDD,National Council for the Defense of Democracy-Forces for the Defense of Democracy,false,Burundi,Africa,125,130,138
+2002,551,432,Palipehutu-FNL,Party for the Liberation of the Hutu People-Forces for National Liberation,false,"Burundi, DR Congo (Zaire)",Africa,122,123,156
+2002,566,509,LURD,Liberians United for Reconciliation and Democracy,false,"Liberia, Sierra Leone",Africa,120,120,120
+2002,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,112,112,112
+2002,576,556,MPCI,Patriotic Movement of Ivory Coast,false,Ivory Coast,Africa,99,106,106
+2002,502,211,AMB,al-Aqsa Martyrs' Brigades,false,Israel,Middle East,83,83,84
+2002,446,17,Government of Colombia,Government of Colombia,true,Colombia,Americas,73,73,73
+2002,531,363,NDFB,National Democratic Front for Bodoland,false,India,Asia,73,73,73
+2002,589,648,Mayi Mayi,Mayi Mayi,false,DR Congo (Zaire),Africa,65,65,65
+2002,606,744,ELN,National Liberation Army,false,Colombia,Americas,58,60,67
+2002,487,141,Government of India,Government of India,true,India,Asia,59,59,64
+2002,575,548,Ntsiloulous,Ntsiloulous,false,Congo,Africa,58,58,80
+2002,4511,3851,"MLC, RCD-N, UPC","Congolese Rally for Democracy-National, Movement for the Liberation of Congo, Union of Congolese Patriots",false,DR Congo (Zaire),Africa,50,50,50
+2002,578,567,UNITA,National Union for the Total Independence of Angola,false,"Angola, Namibia",Africa,46,46,111
+2002,517,307,NLFT,National Liberation Front of Tripura,false,India,Asia,24,40,51
+2002,510,277,ASG,Abu Sayyaf Group,false,Philippines,Asia,38,38,38
+2002,493,155,Government of Indonesia,Government of Indonesia,true,Indonesia,Asia,19,37,51
+2002,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,35,35,85
+2002,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,35,35,35
+2002,608,769,al-Qaida,The Base,false,"Kenya, Tunisia",Africa,34,34,34
+2002,569,528,FDLR-FOCA,Democratic Liberation Forces of Rwanda-Abacunzi Fighting Forces,false,DR Congo (Zaire),Africa,29,29,29
+2002,500,208,PIJ,Palestinian Islamic Jihad,false,Israel,Middle East,26,26,28
+2002,554,466,SPLM/A,Sudanese People’s Liberation Movement/Army,false,Sudan,Africa,25,25,80
+2002,590,649,MFDC - FN,Movement of the Democratic Forces of the Casamance - Northern Front,false,Senegal,Africa,25,25,26
+2002,13382,5997,Mayi Mayi - Makabe,Mayi Mayi - Makabe Kalenga Ngwele,false,DR Congo (Zaire),Africa,25,25,25
+2003,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,1694,1694,12388
+2003,610,771,AUC,United Self-Defence forces of Colombia,false,Colombia,Americas,1530,1540,1584
+2003,583,606,FNI,Nationalist and Integrationist Front,false,DR Congo (Zaire),Africa,1095,1418,1678
+2003,4507,3847,"FNI, FRPI","Nationalist and Integrationist Front, Patriotic Force of Resistance in Ituri",false,DR Congo (Zaire),Africa,1018,1078,1168
+2003,459,79,Government of Liberia,Government of Liberia,true,Liberia,Africa,1076,1076,1076
+2003,586,630,Janjaweed,Janjaweed,false,Sudan,Africa,1049,1049,12678
+2003,559,488,LRA,Lord's Resistance Army,false,"Sudan, Uganda",Africa,637,637,924
+2003,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,509,509,509
+2003,627,1076,UPC,Union of Congolese Patriots,false,DR Congo (Zaire),Africa,481,481,531
+2003,605,743,FARC,Revolutionary Armed Forces of Colombia,false,Colombia,Americas,477,479,492
+2003,566,509,LURD,Liberians United for Reconciliation and Democracy,false,Liberia,Africa,418,418,418
+2003,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,207,243,352
+2003,490,146,Government of Nepal,Government of Nepal,true,Nepal,Asia,197,197,269
+2003,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,195,195,202
+2003,507,258,CPN-M,Communist Party of Nepal-Maoist,false,Nepal,Asia,194,194,204
+2003,4506,3846,"FNI, FRPI, RCD-K-ML","Congolese Rally for Democracy-Kisangani-Liberation Movement, Nationalist and Integrationist Front, Patriotic Force of Resistance in Ituri",false,DR Congo (Zaire),Africa,80,160,160
+2003,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,156,156,228
+2003,524,327,GAM,Free Aceh Movement,false,Indonesia,Asia,132,134,152
+2003,548,424,RCD,Congolese Rally for Democracy,false,DR Congo (Zaire),Africa,87,126,130
+2003,552,434,CNDD-FDD,National Council for the Defense of Democracy-Forces for the Defense of Democracy,false,"Burundi, DR Congo (Zaire)",Africa,115,119,144
+2003,446,17,Government of Colombia,Government of Colombia,true,Colombia,Americas,97,97,97
+2003,517,307,NLFT,National Liberation Front of Tripura,false,India,Asia,81,91,92
+2003,606,744,ELN,National Liberation Army,false,Colombia,Americas,79,81,81
+2003,501,209,Hamas,Islamic Resistance Movement,false,Israel,Middle East,79,79,84
+2003,509,276,MILF,Moro Islamic Liberation Front,false,Philippines,Asia,59,75,146
+2003,13757,6506,Bloque Central Bolívar,Bloque Central Bolívar,false,Colombia,Americas,74,74,97
+2003,457,76,Government of Ivory Coast,Government of Ivory Coast,true,Ivory Coast,Africa,73,73,73
+2003,551,432,Palipehutu-FNL,Party for the Liberation of the Hutu People-Forces for National Liberation,false,"Burundi, DR Congo (Zaire)",Africa,70,70,92
+2003,608,769,al-Qaida,The Base,false,"Saudi Arabia, Turkey",Middle East,70,70,87
+2003,555,468,JEM,Justice and Equality Movement,false,Sudan,Africa,69,69,69
+2003,529,352,Chechen Republic of Ichkeria,Chechen Republic of Ichkeria,false,Russia (Soviet Union),Europe,32,68,70
+2003,540,388,LeJ,Army of Jhangvi,false,Pakistan,Asia,66,66,66
+2003,577,557,MPIGO,Ivorian Movement for the Greater West,false,Ivory Coast,Africa,65,65,67
+2003,516,306,ATTF,All Tripura Tiger Force,false,India,Asia,62,62,71
+2003,475,99,Government of Angola,Government of Angola,true,Angola,Africa,59,59,75
+2003,626,1070,Lashkar-e-Taiba,Army of the Pure,false,India,Asia,54,54,54
+2003,1985,1193,FNDIC,Federated Niger Delta Ijaw Communities,false,Nigeria,Africa,53,53,79
+2003,493,155,Government of Indonesia,Government of Indonesia,true,Indonesia,Asia,51,52,297
+2003,576,556,MPCI,Patriotic Movement of Ivory Coast,false,Ivory Coast,Africa,50,50,100
+2003,16725,9661,MS-13,Mara Salvatrucha,false,"Guatemala, Honduras, Mexico",Americas,46,46,47
+2003,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,42,42,42
+2003,502,211,AMB,al-Aqsa Martyrs' Brigades,false,Israel,Middle East,39,39,41
+2003,16443,9336,Frente William Rivas,Frente William Rivas,false,Colombia,Americas,35,35,35
+2003,542,393,Salafia Jihadia,Salafist Jihadists,false,Morocco,Africa,34,34,34
+2003,572,538,GIA,Armed Islamic Group,false,Algeria,Africa,34,34,34
+2003,4519,3859,"FAPC, FNI","Nationalist and Integrationist Front, People's Armed Forces of Congo",false,DR Congo (Zaire),Africa,33,33,33
+2003,617,885,HPC,Hmar People's Convention,false,India,Asia,28,28,28
+2003,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,25,25,53
+2003,13382,5997,Mayi Mayi - Makabe,Mayi Mayi - Makabe Kalenga Ngwele,false,DR Congo (Zaire),Africa,25,25,25
+2004,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,4799,4963,15410
+2004,610,771,AUC,United Self-Defence forces of Colombia,false,Colombia,Americas,1177,1178,1300
+2004,559,488,LRA,Lord's Resistance Army,false,"Sudan, Uganda",Africa,911,952,1045
+2004,586,630,Janjaweed,Janjaweed,false,"Chad, Sudan",Africa,644,644,15221
+2004,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,257,596,626
+2004,507,258,CPN-M,Communist Party of Nepal-Maoist,false,Nepal,Asia,400,400,427
+2004,605,743,FARC,Revolutionary Armed Forces of Colombia,false,Colombia,Americas,337,338,344
+2004,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,244,244,1252
+2004,583,606,FNI,Nationalist and Integrationist Front,false,DR Congo (Zaire),Africa,100,200,200
+2004,551,432,Palipehutu-FNL,Party for the Liberation of the Hutu People-Forces for National Liberation,false,"Burundi, DR Congo (Zaire)",Africa,192,192,332
+2004,537,383,GICM,Moroccan Islamic Combatant Group,false,Spain,Europe,191,191,191
+2004,490,146,Government of Nepal,Government of Nepal,true,Nepal,Asia,176,176,250
+2004,446,17,Government of Colombia,Government of Colombia,true,Colombia,Americas,159,159,159
+2004,532,365,Patani insurgents,Patani insurgents,false,Thailand,Asia,146,146,147
+2004,594,674,RCD - LN,Congolese Rally for Democracy - Laurent Nkunda faction,false,DR Congo (Zaire),Africa,139,139,270
+2004,588,645,Mayi Mayi - Chinja Chinja,Mayi Mayi - Chinja Chinja,false,DR Congo (Zaire),Africa,75,130,130
+2004,510,277,ASG,Abu Sayyaf Group,false,Philippines,Asia,122,122,122
+2004,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,114,114,116
+2004,529,352,Chechen Republic of Ichkeria,Chechen Republic of Ichkeria,false,Russia (Soviet Union),Europe,108,108,111
+2004,506,234,IS,Islamic State,false,Iraq,Middle East,92,92,97
+2004,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,37,87,120
+2004,573,539,AQIM,al-Qaida Organization in the Islamic Maghreb,false,Algeria,Africa,87,87,95
+2004,524,327,GAM,Free Aceh Movement,false,Indonesia,Asia,76,77,84
+2004,531,363,NDFB,National Democratic Front for Bodoland,false,"Bhutan, India",Asia,77,77,89
+2004,540,388,LeJ,Army of Jhangvi,false,Pakistan,Asia,70,70,73
+2004,523,326,ULFA,United Liberation Front of Assam,false,India,Asia,51,64,78
+2004,457,76,Government of Ivory Coast,Government of Ivory Coast,true,Ivory Coast,Africa,56,59,114
+2004,569,528,FDLR-FOCA,Democratic Liberation Forces of Rwanda-Abacunzi Fighting Forces,false,DR Congo (Zaire),Africa,54,54,54
+2004,514,303,Taleban,Taleban,false,Afghanistan,Asia,51,53,69
+2004,554,466,SPLM/A,Sudanese People’s Liberation Movement/Army,false,"Central African Republic, Sudan",Africa,33,53,56
+2004,505,233,Ansar al-Islam,Supporters of Islam,false,Iraq,Middle East,41,41,51
+2004,536,382,Gazotan Murdash,Followers of the Holy War,false,Russia (Soviet Union),Europe,38,41,50
+2004,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,38,38,90
+2004,501,209,Hamas,Islamic Resistance Movement,false,Israel,Middle East,35,35,46
+2004,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,34,34,34
+2004,544,395,Tawhid wal Jihad,Unity and Holy War,false,Egypt,Middle East,34,34,34
+2004,616,884,KRA,Kuki Revolutionary Army,false,India,Asia,34,34,43
+2004,608,769,al-Qaida,The Base,false,Saudi Arabia,Middle East,33,33,35
+2004,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,22,31,67
+2004,483,121,Government of Israel,Government of Israel,true,Israel,Middle East,31,31,75
+2004,621,1043,RCD - CP,Congolese Rally for Democracy - Christian Pay Pay faction,false,DR Congo (Zaire),Africa,30,30,30
+2004,628,1077,FRPI,Patriotic Force of Resistance in Ituri,false,DR Congo (Zaire),Africa,29,29,152
+2004,13757,6506,Bloque Central Bolívar,Bloque Central Bolívar,false,Colombia,Americas,29,29,29
+2004,582,603,FAPC,People's Armed Forces of Congo,false,DR Congo (Zaire),Africa,28,28,28
+2004,16725,9661,MS-13,Mara Salvatrucha,false,Honduras,Americas,28,28,31
+2004,2009,1218,JMB,Jamaat-ul-Mujahideen Bangladesh,false,Bangladesh,Asia,23,25,53
+2005,506,234,IS,Islamic State,false,"Iraq, Jordan",Middle East,721,727,785
+2005,610,771,AUC,United Self-Defence forces of Colombia,false,"Colombia, Ecuador",Americas,714,715,715
+2005,461,82,Government of Togo,Government of Togo,true,Togo,Africa,436,436,461
+2005,480,112,Government of Sudan,Government of Sudan,true,"Chad, Sudan",Africa,324,424,731
+2005,586,630,Janjaweed,Janjaweed,false,"Chad, Sudan",Africa,350,350,505
+2005,559,488,LRA,Lord's Resistance Army,false,"Sudan, Uganda",Africa,304,304,308
+2005,532,365,Patani insurgents,Patani insurgents,false,Thailand,Asia,285,286,299
+2005,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,242,247,284
+2005,605,743,FARC,Revolutionary Armed Forces of Colombia,false,Colombia,Americas,213,213,218
+2005,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,191,198,205
+2005,507,258,CPN-M,Communist Party of Nepal-Maoist,false,Nepal,Asia,187,187,218
+2005,446,17,Government of Colombia,Government of Colombia,true,Colombia,Americas,145,154,154
+2005,551,432,Palipehutu-FNL,Party for the Liberation of the Hutu People-Forces for National Liberation,false,Burundi,Africa,133,133,133
+2005,514,303,Taleban,Taleban,false,"Afghanistan, Pakistan",Asia,114,114,149
+2005,490,146,Government of Nepal,Government of Nepal,true,Nepal,Asia,108,108,136
+2005,593,672,Rastas,Rastas,false,DR Congo (Zaire),Africa,91,91,101
+2005,544,395,Tawhid wal Jihad,Unity and Holy War,false,Egypt,Middle East,88,88,88
+2005,538,384,Jamaat Jund al-Sahaba,Soldiers of the Prophet's Companions,false,Iraq,Middle East,87,87,87
+2005,615,883,DHD,Dima Halam Daogah,false,India,Asia,54,79,84
+2005,624,1047,Indian Mujahideen,Indian Mujahideen,false,India,Asia,78,78,79
+2005,505,233,Ansar al-Islam,Supporters of Islam,false,Iraq,Middle East,76,76,77
+2005,481,116,Government of Iraq,Government of Iraq,true,Iraq,Middle East,72,72,134
+2005,569,528,FDLR-FOCA,Democratic Liberation Forces of Rwanda-Abacunzi Fighting Forces,false,DR Congo (Zaire),Africa,59,72,96
+2005,556,469,SLM/A,Sudan Liberation Movement/Army,false,Sudan,Africa,63,63,87
+2005,583,606,FNI,Nationalist and Integrationist Front,false,DR Congo (Zaire),Africa,55,55,55
+2005,693,71,Government of Gambia,Government of Gambia,true,"Gambia, Senegal",Africa,48,53,59
+2005,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,52,52,52
+2005,608,769,al-Qaida,The Base,false,"Pakistan, United Kingdom",Asia; Europe,52,52,54
+2005,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,43,43,50
+2005,444,6,Government of Haiti,Government of Haiti,true,Haiti,Americas,40,40,74
+2005,588,645,Mayi Mayi - Chinja Chinja,Mayi Mayi - Chinja Chinja,false,DR Congo (Zaire),Africa,28,37,37
+2005,482,117,Government of Egypt,Government of Egypt,true,Egypt,Middle East,36,36,36
+2005,448,22,Government of Brazil,Government of Brazil,true,Brazil,Americas,34,34,42
+2005,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,19,30,45
+2005,500,208,PIJ,Palestinian Islamic Jihad,false,Israel,Middle East,30,30,32
+2005,483,121,Government of Israel,Government of Israel,true,Israel,Middle East,26,27,39
+2005,709,114,Government of Iran,Government of Iran,true,Iran,Middle East,25,25,25
+2006,586,630,Janjaweed,Janjaweed,false,"Chad, Sudan",Africa,895,899,1473
+2006,506,234,IS,Islamic State,false,Iraq,Middle East,443,443,503
+2006,532,365,Patani insurgents,Patani insurgents,false,Thailand,Asia,329,329,329
+2006,480,112,Government of Sudan,Government of Sudan,true,"Chad, Sudan",Africa,252,252,362
+2006,446,17,Government of Colombia,Government of Colombia,true,"Colombia, Ecuador",Americas,221,221,222
+2006,624,1047,Indian Mujahideen,Indian Mujahideen,false,India,Asia,205,205,210
+2006,514,303,Taleban,Taleban,false,Afghanistan,Asia,194,196,253
+2006,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,189,192,208
+2006,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,190,190,201
+2006,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,165,165,173
+2006,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,154,154,162
+2006,464,86,Government of Central African Republic,Government of Central African Republic,true,Central African Republic,Africa,129,133,160
+2006,605,743,FARC,Revolutionary Armed Forces of Colombia,false,Colombia,Americas,122,122,136
+2006,481,116,Government of Iraq,Government of Iraq,true,Iraq,Middle East,15,84,109
+2006,610,771,AUC,United Self-Defence forces of Colombia,false,Colombia,Americas,81,81,81
+2006,520,320,LTTE,Liberation Tigers of Tamil Eelam,false,Sri Lanka,Asia,78,78,79
+2006,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,74,74,74
+2006,492,149,Government of Laos,Government of Laos,true,Laos,Asia,70,73,73
+2006,557,471,SLM/A - MM,Sudan Liberation Movement/Army - Minni Minawi faction,false,Sudan,Africa,72,72,100
+2006,538,384,Jamaat Jund al-Sahaba,Soldiers of the Prophet's Companions,false,Iraq,Middle East,69,69,74
+2006,507,258,CPN-M,Communist Party of Nepal-Maoist,false,Nepal,Asia,61,62,75
+2006,13132,5659,al-Mahdi Army,al-Mahdi Army,false,Iraq,Middle East,28,54,147
+2006,490,146,Government of Nepal,Government of Nepal,true,Nepal,Asia,46,47,51
+2006,559,488,LRA,Lord's Resistance Army,false,"DR Congo (Zaire), Sudan, Uganda",Africa,47,47,62
+2006,573,539,AQIM,al-Qaida Organization in the Islamic Maghreb,false,Algeria,Africa,37,37,39
+2006,523,326,ULFA,United Liberation Front of Assam,false,India,Asia,36,36,47
+2006,551,432,Palipehutu-FNL,Party for the Liberation of the Hutu People-Forces for National Liberation,false,Burundi,Africa,34,36,39
+2006,569,528,FDLR-FOCA,Democratic Liberation Forces of Rwanda-Abacunzi Fighting Forces,false,"DR Congo (Zaire), Uganda",Africa,32,36,38
+2006,13757,6506,Bloque Central Bolívar,Bloque Central Bolívar,false,Colombia,Americas,33,33,33
+2006,489,145,Government of Sri Lanka,Government of Sri Lanka,true,Sri Lanka,Asia,28,28,58
+2006,474,97,Government of Ethiopia,Government of Ethiopia,true,"Ethiopia, Sudan",Africa,26,26,26
+2007,506,234,IS,Islamic State,false,Iraq,Middle East,1436,1991,2089
+2007,532,365,Patani insurgents,Patani insurgents,false,Thailand,Asia,320,320,323
+2007,586,630,Janjaweed,Janjaweed,false,"Central African Republic, Chad, Sudan",Africa,303,303,514
+2007,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,220,292,400
+2007,446,17,Government of Colombia,Government of Colombia,true,"Colombia, Ecuador",Americas,234,234,234
+2007,523,326,ULFA,United Liberation Front of Assam,false,India,Asia,172,180,190
+2007,474,97,Government of Ethiopia,Government of Ethiopia,true,"Ethiopia, Somalia",Africa,162,162,250
+2007,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,140,142,148
+2007,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,133,133,165
+2007,514,303,Taleban,Taleban,false,Afghanistan,Asia,113,113,142
+2007,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,98,98,144
+2007,561,497,ONLF,Ogaden National Liberation Front,false,Ethiopia,Africa,82,82,82
+2007,610,771,AUC,United Self-Defence forces of Colombia,false,Colombia,Americas,80,80,80
+2007,13132,5659,al-Mahdi Army,al-Mahdi Army,false,Iraq,Middle East,67,70,83
+2007,626,1070,Lashkar-e-Taiba,Army of the Pure,false,India,Asia,0,68,68
+2007,481,116,Government of Iraq,Government of Iraq,true,Iraq,Middle East,63,63,109
+2007,559,488,LRA,Lord's Resistance Army,false,"Sudan, Uganda",Africa,62,62,62
+2007,530,356,TTP,Taleban Movement of Pakistan,false,Pakistan,Asia,58,58,58
+2007,601,704,SLDF,Sabaot Land Defence Force,false,Kenya,Africa,53,53,107
+2007,520,320,LTTE,Liberation Tigers of Tamil Eelam,false,Sri Lanka,Asia,46,46,121
+2007,550,426,CNDP,National Congress for the Defence of the People,false,DR Congo (Zaire),Africa,46,46,47
+2007,605,743,FARC,Revolutionary Armed Forces of Colombia,false,Colombia,Americas,46,46,61
+2007,458,77,Government of Guinea,Government of Guinea,true,Guinea,Africa,42,45,56
+2007,3395,2707,HuJI,Islamic Jihad Movement,false,India,Asia,44,44,44
+2007,469,91,Government of Kenya,Government of Kenya,true,Kenya,Africa,41,41,49
+2007,602,714,Mungiki,Mungiki,false,Kenya,Africa,40,40,40
+2007,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,38,38,39
+2007,569,528,FDLR-FOCA,Democratic Liberation Forces of Rwanda-Abacunzi Fighting Forces,false,"DR Congo (Zaire), Tanzania",Africa,37,37,37
+2007,464,86,Government of Central African Republic,Government of Central African Republic,true,Central African Republic,Africa,36,36,38
+2007,593,672,Rastas,Rastas,false,DR Congo (Zaire),Africa,22,33,37
+2007,3620,2933,Al-Khobar,Al-Khobar,false,Philippines,Asia,31,31,31
+2007,573,539,AQIM,al-Qaida Organization in the Islamic Maghreb,false,"Algeria, Mauritania",Africa,27,27,27
+2008,559,488,LRA,Lord's Resistance Army,false,"Central African Republic, DR Congo (Zaire), Sudan",Africa,734,734,1067
+2008,506,234,IS,Islamic State,false,Iraq,Middle East,510,526,542
+2008,476,101,Government of Zimbabwe (Rhodesia),Government of Rhodesia,true,Zimbabwe (Rhodesia),Africa,253,253,317
+2008,530,356,TTP,Taleban Movement of Pakistan,false,Pakistan,Asia,243,243,257
+2008,469,91,Government of Kenya,Government of Kenya,true,Kenya,Africa,195,220,254
+2008,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,186,186,357
+2008,520,320,LTTE,Liberation Tigers of Tamil Eelam,false,Sri Lanka,Asia,185,185,198
+2008,446,17,Government of Colombia,Government of Colombia,true,"Colombia, Ecuador",Americas,183,183,183
+2008,532,365,Patani insurgents,Patani insurgents,false,Thailand,Asia,180,180,180
+2008,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,167,167,175
+2008,626,1070,Lashkar-e-Taiba,Army of the Pure,false,India,Asia,148,148,148
+2008,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,146,146,150
+2008,624,1047,Indian Mujahideen,Indian Mujahideen,false,India,Asia,78,143,143
+2008,550,426,CNDP,National Congress for the Defence of the People,false,DR Congo (Zaire),Africa,112,112,231
+2008,514,303,Taleban,Taleban,false,Afghanistan,Asia,74,108,120
+2008,605,743,FARC,Revolutionary Armed Forces of Colombia,false,Colombia,Americas,88,101,101
+2008,531,363,NDFB,National Democratic Front for Bodoland,false,India,Asia,80,80,81
+2008,586,630,Janjaweed,Janjaweed,false,Sudan,Africa,60,60,99
+2008,15711,5632,Las Águilas Negras,Las Águilas Negras,false,Colombia,Americas,32,55,56
+2008,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,53,54,66
+2008,623,1046,Fedayeen Islam,Partisans of Islam,false,Pakistan,Asia,54,54,54
+2008,16429,9321,Dignidad por Arauca,Dignidad por Arauca,false,Colombia,Americas,45,52,52
+2008,486,135,Government of China,Government of China,true,China,Asia,51,51,151
+2008,601,704,SLDF,Sabaot Land Defence Force,false,Kenya,Africa,51,51,51
+2008,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,"DR Congo (Zaire), Uganda",Africa,50,50,50
+2008,604,717,Al-Shabaab,Al-Shabaab,false,Somalia,Africa,34,43,47
+2008,619,896,PARECO,Coalition of Congolese Patriotic Resistance,false,DR Congo (Zaire),Africa,41,41,41
+2008,509,276,MILF,Moro Islamic Liberation Front,false,Philippines,Asia,39,39,39
+2008,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,39,39,41
+2008,534,368,DHD - BW,Dima Halam Daogah - Black Widow faction,false,India,Asia,35,35,37
+2008,474,97,Government of Ethiopia,Government of Ethiopia,true,"Ethiopia, Somalia",Africa,33,33,57
+2008,569,528,FDLR-FOCA,Democratic Liberation Forces of Rwanda-Abacunzi Fighting Forces,false,DR Congo (Zaire),Africa,32,32,45
+2008,602,714,Mungiki,Mungiki,false,Kenya,Africa,29,29,32
+2008,622,1045,Buxton gang,Buxton gang,false,Guyana,Americas,29,29,30
+2008,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,27,27,63
+2009,559,488,LRA,Lord's Resistance Army,false,"Central African Republic, DR Congo (Zaire), Sudan",Africa,1358,1394,1464
+2009,569,528,FDLR-FOCA,Democratic Liberation Forces of Rwanda-Abacunzi Fighting Forces,false,DR Congo (Zaire),Africa,898,906,953
+2009,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,899,899,1107
+2009,506,234,IS,Islamic State,false,Iraq,Middle East,518,636,664
+2009,2744,2027,MLIA,Movement of Liberation and Allies,false,DR Congo (Zaire),Africa,188,251,501
+2009,520,320,LTTE,Liberation Tigers of Tamil Eelam,false,Sri Lanka,Asia,248,248,261
+2009,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,224,243,289
+2009,530,356,TTP,Taleban Movement of Pakistan,false,Pakistan,Asia,225,225,243
+2009,472,94,Government of Rwanda,Government of Rwanda,true,"DR Congo (Zaire), Rwanda",Africa,201,203,203
+2009,458,77,Government of Guinea,Government of Guinea,true,Guinea,Africa,159,160,160
+2009,514,303,Taleban,Taleban,false,Afghanistan,Asia,151,154,179
+2009,532,365,Patani insurgents,Patani insurgents,false,Thailand,Asia,118,120,131
+2009,15711,5632,Las Águilas Negras,Las Águilas Negras,false,Colombia,Americas,28,106,106
+2009,605,743,FARC,Revolutionary Armed Forces of Colombia,false,"Colombia, Panama",Americas,96,98,116
+2009,614,882,Ampatuan militia,Ampatuan militia,false,Philippines,Asia,57,58,58
+2009,709,114,Government of Iran,Government of Iran,true,Iran,Middle East,31,50,51
+2009,446,17,Government of Colombia,Government of Colombia,true,Colombia,Americas,39,39,39
+2009,573,539,AQIM,al-Qaida Organization in the Islamic Maghreb,false,"Algeria, Mali, Mauritania",Africa,36,38,42
+2009,602,714,Mungiki,Mungiki,false,Kenya,Africa,37,37,67
+2009,523,326,ULFA,United Liberation Front of Assam,false,India,Asia,33,36,36
+2009,618,886,AAH,The League of the Righteous,false,Iraq,Middle East,35,35,35
+2009,531,363,NDFB,National Democratic Front for Bodoland,false,India,Asia,27,33,35
+2009,478,106,Government of Madagascar,Government of Madagascar,true,Madagascar (Malagasy),Africa,28,31,50
+2009,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,30,30,40
+2009,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,29,29,68
+2009,15259,5621,Los Rastrojos,Los Rastrojos,false,Colombia,Americas,22,29,29
+2009,518,310,Jondullah,Army of God,false,Iran,Middle East,25,25,30
+2010,506,234,IS,Islamic State,false,Iraq,Middle East,602,738,773
+2010,530,356,TTP,Taleban Movement of Pakistan,false,Pakistan,Asia,536,549,618
+2010,559,488,LRA,Lord's Resistance Army,false,"Central African Republic, DR Congo (Zaire), Sudan",Africa,454,464,493
+2010,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,263,321,361
+2010,15720,8488,"FDLR-FOCA, Forces of Nsengiyumva, NDC","Democratic Liberation Forces of Rwanda-Abacunzi Fighting Forces, Forces of Lieutenant Colonel Emmanuel Nsengiyumva, Ndumba Defense of Congo",false,DR Congo (Zaire),Africa,287,287,287
+2010,514,303,Taleban,Taleban,false,Afghanistan,Asia,184,185,286
+2010,540,388,LeJ,Army of Jhangvi,false,Pakistan,Asia,124,166,186
+2010,1977,1185,PCPA,People's Committee against Police Atrocities,false,India,Asia,146,146,146
+2010,532,365,Patani insurgents,Patani insurgents,false,Thailand,Asia,138,138,139
+2010,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,Nigeria,Africa,87,92,103
+2010,604,717,Al-Shabaab,Al-Shabaab,false,"Somalia, Uganda",Africa,87,89,96
+2010,629,1088,Los Zetas,The Zetas,false,Mexico,Americas,85,85,85
+2010,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,69,69,85
+2010,569,528,FDLR-FOCA,Democratic Liberation Forces of Rwanda-Abacunzi Fighting Forces,false,DR Congo (Zaire),Africa,46,69,76
+2010,533,367,Forces of the Caucasus Emirate,Forces of the Caucasus Emirate,false,Russia (Soviet Union),Europe,58,58,60
+2010,457,76,Government of Ivory Coast,Government of Ivory Coast,true,Ivory Coast,Africa,40,44,143
+2010,560,489,ADF,Alliance of Democratic Forces,false,DR Congo (Zaire),Africa,44,44,45
+2010,586,630,Janjaweed,Janjaweed,false,Sudan,Africa,41,41,70
+2010,625,1066,NDFB - RD,National Democratic Front for Bodoland - Ranjan Daimary faction,false,India,Asia,30,32,32
+2010,513,287,BLA,Balochistan Liberation Army,false,Pakistan,Asia,31,31,38
+2010,631,1114,Mayi Mayi Complet,Mayi Mayi Complet,false,DR Congo (Zaire),Africa,27,27,27
+2010,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,25,25,25
+2010,510,277,ASG,Abu Sayyaf Group,false,Philippines,Asia,25,25,30
+2010,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,25,25,25
+2011,711,118,Government of Syria,Government of Syria,true,"Lebanon, Syria",Middle East,2990,3114,3493
+2011,629,1088,Los Zetas,The Zetas,false,"Guatemala, Mexico",Americas,371,403,656
+2011,457,76,Government of Ivory Coast,Government of Ivory Coast,true,Ivory Coast,Africa,339,373,522
+2011,506,234,IS,Islamic State,false,Iraq,Middle East,300,322,341
+2011,14434,7163,FRGO,Resistance Forces of the Great West,false,Ivory Coast,Africa,262,315,315
+2011,715,123,Government of Yemen (North Yemen),Government of North Yemen,true,Yemen (North Yemen),Middle East,216,297,300
+2011,559,488,LRA,Lord's Resistance Army,false,"Central African Republic, DR Congo (Zaire), Sudan",Africa,211,211,211
+2011,1923,1131,AJPSN,Alliance of Young Patriots for national revival,false,Ivory Coast,Africa,198,206,220
+2011,1049,558,FRCI,Republican Forces of Ivory Coast,false,Ivory Coast,Africa,205,205,205
+2011,530,356,TTP,Taleban Movement of Pakistan,false,Pakistan,Asia,198,198,198
+2011,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,189,189,196
+2011,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,155,155,343
+2011,479,111,Government of Libya,Government of Libya,true,Libya,Africa,152,152,168
+2011,540,388,LeJ,Army of Jhangvi,false,"Afghanistan, Pakistan",Asia,121,121,152
+2011,532,365,Patani insurgents,Patani insurgents,false,Thailand,Asia,115,115,134
+2011,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,89,89,93
+2011,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,Nigeria,Africa,78,82,192
+2011,514,303,Taleban,Taleban,false,Afghanistan,Asia,76,76,163
+2011,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,63,65,89
+2011,604,717,Al-Shabaab,Al-Shabaab,false,"Kenya, Somalia",Africa,35,44,56
+2011,533,367,Forces of the Caucasus Emirate,Forces of the Caucasus Emirate,false,Russia (Soviet Union),Europe,39,40,45
+2011,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,35,36,92
+2011,473,95,Government of Somalia,Government of Somalia,true,Somalia,Africa,35,36,53
+2011,718,126,Government of Bahrain,Government of Bahrain,true,Bahrain,Middle East,28,29,34
+2011,573,539,AQIM,al-Qaida Organization in the Islamic Maghreb,false,"Algeria, Mali, Morocco",Africa,27,27,32
+2011,624,1047,Indian Mujahideen,Indian Mujahideen,false,India,Asia,26,26,26
+2012,711,118,Government of Syria,Government of Syria,true,"Lebanon, Syria",Middle East,2505,2954,3547
+2012,506,234,IS,Islamic State,false,Iraq,Middle East,714,769,772
+2012,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,Nigeria,Africa,276,455,517
+2012,3731,4149,"Mayi Mayi Kifuafua, Raia Mutomboki","Mayi Mayi Kifuafua, Raia Mutomboki",false,DR Congo (Zaire),Africa,241,241,241
+2012,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,212,212,212
+2012,569,528,FDLR-FOCA,Democratic Liberation Forces of Rwanda-Abacunzi Fighting Forces,false,DR Congo (Zaire),Africa,183,187,227
+2012,530,356,TTP,Taleban Movement of Pakistan,false,Pakistan,Asia,166,166,166
+2012,13299,4456,Syrian insurgents,Syrian insurgents,false,Syria,Middle East,129,142,211
+2012,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,136,136,140
+2012,532,365,Patani insurgents,Patani insurgents,false,Thailand,Asia,111,113,134
+2012,604,717,Al-Shabaab,Al-Shabaab,false,"Kenya, Somalia",Africa,100,112,152
+2012,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,88,105,121
+2012,1979,1187,PLFI,People's Liberation Front of India,false,India,Asia,102,105,105
+2012,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,102,104,117
+2012,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,88,88,153
+2012,514,303,Taleban,Taleban,false,Afghanistan,Asia,82,83,132
+2012,559,488,LRA,Lord's Resistance Army,false,"Central African Republic, DR Congo (Zaire), South Sudan",Africa,65,65,66
+2012,708,113,Government of South Sudan,Government of South Sudan,true,South Sudan,Africa,51,65,93
+2012,480,112,Government of Sudan,Government of Sudan,true,"South Sudan, Sudan",Africa,53,53,65
+2012,1991,1199,Raia Mutomboki,Raia Mutomboki,false,DR Congo (Zaire),Africa,52,52,52
+2012,3732,3047,TTP-Islahi,Taleban Movement of Pakistan - Islahi faction,false,Pakistan,Asia,42,42,42
+2012,464,86,Government of Central African Republic,Government of Central African Republic,true,Central African Republic,Africa,36,36,36
+2012,1224,775,Sinaloa Cartel,Sinaloa Cartel,false,Mexico,Americas,34,35,43
+2012,1990,1198,Mayi Mayi Simba,Mayi Mayi Simba,false,DR Congo (Zaire),Africa,34,34,104
+2012,628,1077,FRPI,Patriotic Force of Resistance in Ituri,false,DR Congo (Zaire),Africa,31,31,31
+2012,473,95,Government of Somalia,Government of Somalia,true,Somalia,Africa,26,29,31
+2012,923,399,Lashkar-e-Islam,Army of Islam,false,Pakistan,Asia,29,29,29
+2012,3725,3040,Nyatura,Nyatura,false,DR Congo (Zaire),Africa,27,27,27
+2013,711,118,Government of Syria,Government of Syria,true,Syria,Middle East,2518,2722,2809
+2013,506,234,IS,Islamic State,false,"Iraq, Syria",Middle East,2149,2267,2343
+2013,464,86,Government of Central African Republic,Government of Central African Republic,true,Central African Republic,Africa,1005,1375,1829
+2013,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,"Cameroon, Nigeria",Africa,813,839,1028
+2013,11705,4201,anti-Balaka,anti-Balaka,false,Central African Republic,Africa,611,765,830
+2013,708,113,Government of South Sudan,Government of South Sudan,true,South Sudan,Africa,580,580,745
+2013,530,356,TTP,Taleban Movement of Pakistan,false,Pakistan,Asia,496,496,496
+2013,11706,4007,FPRC,Popular Front for the Rebirth of the Central African Republic,false,Central African Republic,Africa,474,474,475
+2013,540,388,LeJ,Army of Jhangvi,false,Pakistan,Asia,311,311,320
+2013,14964,7669,"IS, Syrian insurgents","Islamic State, Syrian insurgents",false,Syria,Middle East,173,207,226
+2013,604,717,Al-Shabaab,Al-Shabaab,false,"Kenya, Somalia",Africa,145,185,209
+2013,11403,3967,Kata Katanga,Kata Katanga,false,DR Congo (Zaire),Africa,173,173,174
+2013,13299,4456,Syrian insurgents,Syrian insurgents,false,Syria,Middle East,133,148,158
+2013,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,95,121,124
+2013,11732,4226,SPLM/A - IO,Sudan People´s Liberation Army/Movement in Opposition,false,South Sudan,Africa,103,103,128
+2013,3722,3037,NDC,Ndumba Defense of Congo,false,DR Congo (Zaire),Africa,92,92,92
+2013,482,117,Government of Egypt,Government of Egypt,true,Egypt,Middle East,35,83,88
+2013,560,489,ADF,Alliance of Democratic Forces,false,DR Congo (Zaire),Africa,83,83,83
+2013,514,303,Taleban,Taleban,false,Afghanistan,Asia,62,64,80
+2013,532,365,Patani insurgents,Patani insurgents,false,Thailand,Asia,60,60,60
+2013,1952,1160,M23,March 23 Movement,false,DR Congo (Zaire),Africa,56,56,59
+2013,14436,7165,THKP-C Acilciler,People's Liberation Party-Front of Turkey-Cephesi -Acilciler,false,Turkey,Middle East,0,52,53
+2013,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,41,50,50
+2013,559,488,LRA,Lord's Resistance Army,false,"Central African Republic, DR Congo (Zaire), South Sudan",Africa,47,48,52
+2013,11736,4233,ADP,Arab Democratic Party,false,Lebanon,Middle East,47,47,47
+2013,13432,4163,PYD,Democratic Union Party,false,Syria,Middle East,32,45,45
+2013,1047,554,Seleka,Union,false,Central African Republic,Africa,44,44,44
+2013,3725,3040,Nyatura,Nyatura,false,DR Congo (Zaire),Africa,43,43,43
+2013,533,367,Forces of the Caucasus Emirate,Forces of the Caucasus Emirate,false,Russia (Soviet Union),Europe,40,40,43
+2013,480,112,Government of Sudan,Government of Sudan,true,"South Sudan, Sudan",Africa,27,27,40
+2013,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,26,27,37
+2013,454,72,Government of Mali,Government of Mali,true,Mali,Africa,26,26,26
+2013,4150,3481,Signed-in-Blood Battalion,Signed-in-Blood Battalion,false,Algeria,Africa,26,26,26
+2014,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,"Cameroon, Chad, Nigeria",Africa,5033,5134,6476
+2014,506,234,IS,Islamic State,false,"Iraq, Syria",Middle East,4112,4598,5028
+2014,11705,4201,anti-Balaka,anti-Balaka,false,Central African Republic,Africa,1022,1293,1622
+2014,11706,4007,FPRC,Popular Front for the Rebirth of the Central African Republic,false,Central African Republic,Africa,633,642,678
+2014,11732,4226,SPLM/A - IO,Sudan People´s Liberation Army/Movement in Opposition,false,South Sudan,Africa,582,582,676
+2014,711,118,Government of Syria,Government of Syria,true,Syria,Middle East,338,464,655
+2014,604,717,Al-Shabaab,Al-Shabaab,false,"Djibouti, Kenya, Somalia",Africa,214,261,312
+2014,13299,4456,Syrian insurgents,Syrian insurgents,false,Syria,Middle East,238,261,284
+2014,514,303,Taleban,Taleban,false,Afghanistan,Asia,237,240,297
+2014,560,489,ADF,Alliance of Democratic Forces,false,DR Congo (Zaire),Africa,226,227,237
+2014,708,113,Government of South Sudan,Government of South Sudan,true,South Sudan,Africa,205,205,211
+2014,13388,5999,UPC,Union for Peace in the Central African Republic,false,Central African Republic,Africa,184,184,204
+2014,530,356,TTP,Taleban Movement of Pakistan,false,Pakistan,Asia,174,174,187
+2014,13230,5826,NDFB-S,National Democratic Front of Bodoland-Songbijit,false,India,Asia,16,135,178
+2014,14080,6802,"ADF, Mayi Mayi Mayangose","Alliance of Democratic Forces, Mayi Mayi Mayangose",false,DR Congo (Zaire),Africa,99,119,239
+2014,4219,3554,FPR,Popular Front for Reconstruction,false,Central African Republic,Africa,109,109,109
+2014,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,94,94,174
+2014,13432,4163,PYD,Democratic Union Party,false,Syria,Middle East,80,87,103
+2014,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,61,76,80
+2014,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,45,45,51
+2014,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,13,43,67
+2014,540,388,LeJ,Army of Jhangvi,false,Pakistan,Asia,43,43,43
+2014,3870,3192,UBA,United Baloch Army,false,Pakistan,Asia,43,43,43
+2014,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,41,41,41
+2014,465,87,Government of Chad,Government of Chad,true,Central African Republic,Africa,40,40,44
+2014,559,488,LRA,Lord's Resistance Army,false,"Central African Republic, DR Congo (Zaire)",Africa,37,37,38
+2014,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,33,35,58
+2014,13293,5895,Jaish-ul-Islam,Army of Islam,false,Pakistan,Asia,35,35,35
+2014,532,365,Patani insurgents,Patani insurgents,false,Thailand,Asia,25,32,41
+2014,641,10,Government of Mexico,Government of Mexico,true,Mexico,Americas,32,32,36
+2014,695,78,Government of Burkina Faso,Government of Burkina Faso,true,Burkina Faso,Africa,24,28,28
+2015,506,234,IS,Islamic State,false,"Afghanistan, Bangladesh, Cameroon, Chad, Egypt, France, Iraq, Kuwait, Libya, Niger, Nigeria, Pakistan, Russia (Soviet Union), Saudi Arabia, Syria, Tunisia, Turkey, United States of America, Yemen (North Yemen)",Middle East; Africa; Asia; Americas; Europe,6161,6335,6948
+2015,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,"Cameroon, Chad, Niger, Nigeria",Africa,1269,1282,1681
+2015,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,371,371,590
+2015,708,113,Government of South Sudan,Government of South Sudan,true,South Sudan,Africa,340,349,537
+2015,711,118,Government of Syria,Government of Syria,true,Syria,Middle East,150,264,286
+2015,474,97,Government of Ethiopia,Government of Ethiopia,true,"Ethiopia, Somalia",Africa,258,258,262
+2015,560,489,ADF,Alliance of Democratic Forces,false,DR Congo (Zaire),Africa,214,257,278
+2015,604,717,Al-Shabaab,Al-Shabaab,false,"Kenya, Somalia",Africa,203,212,212
+2015,514,303,Taleban,Taleban,false,Afghanistan,Asia,161,161,246
+2015,11706,4007,FPRC,Popular Front for the Rebirth of the Central African Republic,false,Central African Republic,Africa,160,160,160
+2015,13299,4456,Syrian insurgents,Syrian insurgents,false,Syria,Middle East,129,155,177
+2015,13388,5999,UPC,Union for Peace in the Central African Republic,false,Central African Republic,Africa,122,122,122
+2015,481,116,Government of Iraq,Government of Iraq,true,Iraq,Middle East,56,108,124
+2015,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,77,80,102
+2015,11705,4201,anti-Balaka,anti-Balaka,false,Central African Republic,Africa,74,74,77
+2015,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,67,70,83
+2015,13529,6185,Elements (Luba militia),Elements,false,DR Congo (Zaire),Africa,70,70,70
+2015,569,528,FDLR-FOCA,Democratic Liberation Forces of Rwanda-Abacunzi Fighting Forces,false,DR Congo (Zaire),Africa,59,59,62
+2015,530,356,TTP,Taleban Movement of Pakistan,false,Pakistan,Asia,55,55,59
+2015,540,388,LeJ,Army of Jhangvi,false,Pakistan,Asia,49,49,52
+2015,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,48,48,60
+2015,13531,6186,Perci (Batwa militia),Perci,false,DR Congo (Zaire),Africa,47,47,47
+2015,2393,1645,FDPC,Democratic Front for the People of Central Africa,false,Central African Republic,Africa,39,39,39
+2015,13432,4163,PYD,Democratic Union Party,false,Syria,Middle East,8,35,42
+2015,462,83,Government of Cameroon,Government of Cameroon,true,Cameroon,Africa,34,34,34
+2015,495,169,CPP,Communist Party of the Philippines,false,Philippines,Asia,34,34,35
+2015,13720,6288,SDF,Syrian Democratic Forces,false,Syria,Middle East,26,34,36
+2015,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,32,32,39
+2015,559,488,LRA,Lord's Resistance Army,false,"Central African Republic, DR Congo (Zaire), South Sudan",Africa,32,32,50
+2015,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,30,30,33
+2015,532,365,Patani insurgents,Patani insurgents,false,Thailand,Asia,22,27,33
+2016,506,234,IS,Islamic State,false,"Afghanistan, Bangladesh, Belgium, Cameroon, Chad, Egypt, France, Germany, Iraq, Lebanon, Libya, Niger, Nigeria, Pakistan, Philippines, Russia (Soviet Union), Saudi Arabia, Syria, Turkey, Yemen (North Yemen)",Middle East; Europe; Africa; Asia,4311,4393,4728
+2016,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,446,448,500
+2016,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,296,321,329
+2016,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,301,301,307
+2016,13388,5999,UPC,Union for Peace in the Central African Republic,false,Central African Republic,Africa,284,284,292
+2016,530,356,TTP,Taleban Movement of Pakistan,false,Pakistan,Asia,230,230,233
+2016,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,"Cameroon, Nigeria",Africa,208,208,227
+2016,708,113,Government of South Sudan,Government of South Sudan,true,South Sudan,Africa,194,194,228
+2016,560,489,ADF,Alliance of Democratic Forces,false,DR Congo (Zaire),Africa,174,177,196
+2016,514,303,Taleban,Taleban,false,"Afghanistan, Pakistan",Asia,149,149,285
+2016,711,118,Government of Syria,Government of Syria,true,Syria,Middle East,99,135,151
+2016,481,116,Government of Iraq,Government of Iraq,true,Iraq,Middle East,84,114,119
+2016,604,717,Al-Shabaab,Al-Shabaab,false,"Kenya, Somalia",Africa,99,109,123
+2016,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,90,90,101
+2016,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,62,85,101
+2016,13818,6587,Mayi Mayi Mazembe,Mayi Mayi Mazembe,false,DR Congo (Zaire),Africa,74,74,74
+2016,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,71,71,71
+2016,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,60,60,97
+2016,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,38,56,56
+2016,11706,4007,FPRC,Popular Front for the Rebirth of the Central African Republic,false,Central African Republic,Africa,52,52,52
+2016,13870,6641,3R,"Return, Reclamation, Rehabilitation",false,Central African Republic,Africa,50,50,50
+2016,13299,4456,Syrian insurgents,Syrian insurgents,false,Syria,Middle East,47,48,49
+2016,573,539,AQIM,al-Qaida Organization in the Islamic Maghreb,false,"Burkina Faso, Ivory Coast, Mali",Africa,41,41,47
+2016,11732,4226,SPLM/A - IO,Sudan People´s Liberation Army/Movement in Opposition,false,South Sudan,Africa,41,41,41
+2016,13925,6699,"FPRC, MPC","Patriotic Movement for the Central African Republic , Popular Front for the Rebirth of the Central African Republic",false,Central African Republic,Africa,37,37,37
+2016,737,154,Government of Philippines,Government of Philippines,true,Philippines,Asia,32,32,46
+2016,14085,6807,"ADF, Vuba militia","Alliance of Democratic Forces, Vuba militia",false,DR Congo (Zaire),Africa,31,31,31
+2016,569,528,FDLR-FOCA,Democratic Liberation Forces of Rwanda-Abacunzi Fighting Forces,false,DR Congo (Zaire),Africa,28,28,40
+2016,472,94,Government of Rwanda,Government of Rwanda,true,Rwanda,Africa,26,27,27
+2016,9237,6590,Kamuina Nsapu,Kamuina Nsapu,false,DR Congo (Zaire),Africa,26,26,27
+2016,14245,6845,Anti-Balaka - Mokom,Anti-Balaka - Maxime Mokom,false,Central African Republic,Africa,25,25,25
+2017,506,234,IS,Islamic State,false,"Afghanistan, Bangladesh, Burkina Faso, Chad, Egypt, Iraq, Libya, Mali, Niger, Nigeria, Pakistan, Philippines, Spain, Sweden, Syria, Turkey, United States of America",Middle East; Asia; Africa; Europe; Americas,2773,2797,2965
+2017,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,1651,1776,1891
+2017,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,"Cameroon, Niger, Nigeria",Africa,909,909,979
+2017,9237,6590,Kamuina Nsapu,Kamuina Nsapu,false,DR Congo (Zaire),Africa,557,559,579
+2017,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,346,384,871
+2017,13967,6739,Bana Mura,Bana Mura,false,DR Congo (Zaire),Africa,339,339,420
+2017,13388,5999,UPC,Union for Peace in the Central African Republic,false,Central African Republic,Africa,254,278,366
+2017,708,113,Government of South Sudan,Government of South Sudan,true,South Sudan,Africa,226,230,239
+2017,11705,4201,anti-Balaka,anti-Balaka,false,Central African Republic,Africa,141,177,191
+2017,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,173,173,188
+2017,711,118,Government of Syria,Government of Syria,true,Syria,Middle East,131,131,133
+2017,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,129,129,138
+2017,604,717,Al-Shabaab,Al-Shabaab,false,"Kenya, Somalia",Africa,114,124,135
+2017,481,116,Government of Iraq,Government of Iraq,true,Iraq,Middle East,102,102,102
+2017,540,388,LeJ,Army of Jhangvi,false,Pakistan,Asia,102,102,102
+2017,514,303,Taleban,Taleban,false,Afghanistan,Asia,95,96,136
+2017,13870,6641,3R,"Return, Reclamation, Rehabilitation",false,Central African Republic,Africa,88,88,88
+2017,13992,6692,ARSA,Arakan Rohingya Salvation Army,false,Myanmar (Burma),Asia,88,88,98
+2017,447,18,Government of Venezuela,Government of Venezuela,true,"Colombia, Venezuela",Americas,77,77,114
+2017,13818,6587,Mayi Mayi Mazembe,Mayi Mayi Mazembe,false,DR Congo (Zaire),Africa,68,72,75
+2017,14244,6968,"Anti-Balaka - Mokom, FPRC, MPC, RPRC","Anti-Balaka - Maxime Mokom, Patriotic Movement for the Central African Republic , Patriotic Rally for Renewal in the CAR or Gathering for Reconciliation among Central Africans , Popular Front for the Rebirth of the Central African Republic",false,Central African Republic,Africa,69,69,78
+2017,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,65,65,77
+2017,13690,6354,MPC,Patriotic Movement for the Central African Republic,false,Central African Republic,Africa,55,55,55
+2017,446,17,Government of Colombia,Government of Colombia,true,Colombia,Americas,42,50,50
+2017,462,83,Government of Cameroon,Government of Cameroon,true,Cameroon,Africa,50,50,119
+2017,14486,7214,EGC,Gaitanista Army of Colombia,false,Colombia,Americas,47,48,126
+2017,469,91,Government of Kenya,Government of Kenya,true,Kenya,Africa,43,43,44
+2017,530,356,TTP,Taleban Movement of Pakistan,false,Pakistan,Asia,42,42,65
+2017,471,93,Government of Burundi,Government of Burundi,true,"Burundi, Tanzania",Africa,38,39,60
+2017,560,489,ADF,Alliance of Democratic Forces,false,DR Congo (Zaire),Africa,34,34,34
+2017,606,744,ELN,National Liberation Army,false,Colombia,Americas,30,33,35
+2017,13999,6648,Ansaroul Islam,Ansaroul Islam,false,"Burkina Faso, Mali",Africa,7,33,35
+2017,14208,6920,CMC,Coalition for movements of change,false,DR Congo (Zaire),Africa,29,29,31
+2017,13959,6683,"Mayi Mayi Mazembe, NDC-R","Mayi Mayi Mazembe, Reformed Nduma Defence of Congo",false,DR Congo (Zaire),Africa,27,27,27
+2017,559,488,LRA,Lord's Resistance Army,false,"Central African Republic, DR Congo (Zaire)",Africa,26,26,28
+2017,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,25,25,25
+2017,13299,4456,Syrian insurgents,Syrian insurgents,false,Syria,Middle East,25,25,30
+2017,13987,6769,Dozos (Mali),Dozos (Mali),false,Mali,Africa,25,25,35
+2018,506,234,IS,Islamic State,false,"Afghanistan, Australia, Belgium, Burkina Faso, Cameroon, DR Congo (Zaire), Egypt, France, Iraq, Libya, Mali, Niger, Nigeria, Pakistan, Philippines, Russia (Soviet Union), Somalia, South Africa, Syria, Tajikistan",Middle East; Africa; Europe; Asia,1947,2040,2179
+2018,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,"Cameroon, Chad, Niger, Nigeria",Africa,505,519,673
+2018,474,97,Government of Ethiopia,Government of Ethiopia,true,"Ethiopia, Somalia",Africa,181,189,252
+2018,708,113,Government of South Sudan,Government of South Sudan,true,South Sudan,Africa,160,166,170
+2018,14411,7092,Dan na Ambassagou,Hunters who Trust in God,false,Mali,Africa,134,157,181
+2018,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,135,136,146
+2018,514,303,Taleban,Taleban,false,Afghanistan,Asia,115,122,158
+2018,14303,7032,ASWJ,Followers of the Prophetic Tradition,false,Mozambique,Africa,119,119,125
+2018,604,717,Al-Shabaab,Al-Shabaab,false,"Kenya, Somalia",Africa,82,107,111
+2018,13987,6769,Dozos (Mali),Dozos (Mali),false,Mali,Africa,105,105,110
+2018,462,83,Government of Cameroon,Government of Cameroon,true,Cameroon,Africa,101,101,152
+2018,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,87,87,120
+2018,471,93,Government of Burundi,Government of Burundi,true,"Burundi, Somalia",Africa,68,87,92
+2018,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,75,75,84
+2018,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,75,75,91
+2018,695,78,Government of Burkina Faso,Government of Burkina Faso,true,Burkina Faso,Africa,73,73,96
+2018,444,6,Government of Haiti,Government of Haiti,true,Haiti,Americas,71,71,71
+2018,9237,6590,Kamuina Nsapu,Kamuina Nsapu,false,DR Congo (Zaire),Africa,63,63,63
+2018,13968,6716,JNIM,Group for the Support of Islam and Muslims,false,"Burkina Faso, Mali",Africa,59,59,61
+2018,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,54,54,55
+2018,13299,4456,Syrian insurgents,Syrian insurgents,false,Syria,Middle East,54,54,57
+2018,454,72,Government of Mali,Government of Mali,true,Mali,Africa,53,53,67
+2018,11705,4201,anti-Balaka,anti-Balaka,false,Central African Republic,Africa,52,52,53
+2018,14218,6930,MNLC,National Movement for the Liberation of Central African Republic,false,Central African Republic,Africa,48,48,60
+2018,14416,6837,"GATIA, MSA","Groupe autodéfense touareg Imghad et alliés, Movement for the Salvation of Azawad",false,"Mali, Niger",Africa,44,47,79
+2018,14486,7214,EGC,Gaitanista Army of Colombia,false,Colombia,Americas,35,45,81
+2018,13388,5999,UPC,Union for Peace in the Central African Republic,false,Central African Republic,Africa,44,44,44
+2018,15697,8468,FARC-EMC,Revolutionary Armed Forces of Colombia - Central General Staff,false,Colombia,Americas,29,43,46
+2018,606,744,ELN,National Liberation Army,false,"Colombia, Venezuela",Americas,36,42,48
+2018,11706,4007,FPRC,Popular Front for the Rebirth of the Central African Republic,false,Central African Republic,Africa,37,37,40
+2018,14649,7372,Yan Sakai,Yan Sakai,false,Nigeria,Africa,35,35,35
+2018,15698,7974,Frente Oliver Sinisterra,Frente Oliver Sinisterra,false,Colombia,Americas,32,32,32
+2018,530,356,TTP,Taleban Movement of Pakistan,false,Pakistan,Asia,31,31,39
+2018,469,91,Government of Kenya,Government of Kenya,true,"Kenya, Somalia",Africa,28,30,30
+2018,14578,7306,"FPRC, MPC, Self-Defense Mujahidin (CAR)","Patriotic Movement for the Central African Republic , Popular Front for the Rebirth of the Central African Republic, Self-Defense Mujahidin (CAR)",false,Central African Republic,Africa,30,30,31
+2018,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,28,28,29
+2018,446,17,Government of Colombia,Government of Colombia,true,Colombia,Americas,27,27,28
+2018,11732,4226,SPLM/A - IO,Sudan People´s Liberation Army/Movement in Opposition,false,South Sudan,Africa,27,27,44
+2018,13766,6513,RED-TABARA,Resistance for the Rule of Law in Burundi,false,Burundi,Africa,26,26,26
+2018,14166,6684,RMDC,Rwandan Movement for Democratic Change,false,"DR Congo (Zaire), Rwanda",Africa,26,26,26
+2018,532,365,Patani insurgents,Patani insurgents,false,Thailand,Asia,25,25,28
+2019,506,234,IS,Islamic State,false,"Afghanistan, Benin, Burkina Faso, Cameroon, Chad, DR Congo (Zaire), Egypt, Iraq, Libya, Mali, Mozambique, Niger, Nigeria, Philippines, Sri Lanka, Syria, Tanzania, United Kingdom",Middle East; Africa; Asia; Europe,1535,1663,1826
+2019,13968,6716,JNIM,Group for the Support of Islam and Muslims,false,"Burkina Faso, Mali",Africa,217,428,468
+2019,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,"Cameroon, Chad, Nigeria",Africa,313,318,414
+2019,14203,6857,Koglweogo,Koglweogo,false,Burkina Faso,Africa,130,287,293
+2019,709,114,Government of Iran,Government of Iran,true,Iran,Middle East,119,252,380
+2019,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,212,218,263
+2019,14411,7092,Dan na Ambassagou,Hunters who Trust in God,false,Mali,Africa,176,186,196
+2019,695,78,Government of Burkina Faso,Government of Burkina Faso,true,Burkina Faso,Africa,131,183,249
+2019,14745,7463,URDPC,Union of Revolutionaries for the Defense of the Congolese People,false,DR Congo (Zaire),Africa,133,170,179
+2019,514,303,Taleban,Taleban,false,Afghanistan,Asia,156,168,209
+2019,14303,7032,ASWJ,Followers of the Prophetic Tradition,false,Mozambique,Africa,152,167,169
+2019,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,140,141,150
+2019,604,717,Al-Shabaab,Al-Shabaab,false,"Kenya, Somalia",Africa,105,117,122
+2019,13987,6769,Dozos (Mali),Dozos (Mali),false,Mali,Africa,98,110,113
+2019,3728,3043,CNPSC,National Coalition of the People for the Sovereignty of the Congo,false,DR Congo (Zaire),Africa,9,109,109
+2019,481,116,Government of Iraq,Government of Iraq,true,Iraq,Middle East,57,104,155
+2019,13870,6641,3R,"Return, Reclamation, Rehabilitation",false,Central African Republic,Africa,92,92,106
+2019,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,80,87,104
+2019,708,113,Government of South Sudan,Government of South Sudan,true,South Sudan,Africa,46,84,105
+2019,447,18,Government of Venezuela,Government of Venezuela,true,Venezuela,Americas,78,78,96
+2019,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,76,77,88
+2019,14106,6491,NDC-R,Reformed Nduma Defence of Congo,false,DR Congo (Zaire),Africa,75,75,75
+2019,462,83,Government of Cameroon,Government of Cameroon,true,Cameroon,Africa,69,69,86
+2019,13299,4456,Syrian insurgents,Syrian insurgents,false,Syria,Middle East,66,66,81
+2019,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,43,59,69
+2019,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,34,34,36
+2019,11732,4226,SPLM/A - IO,Sudan People´s Liberation Army/Movement in Opposition,false,South Sudan,Africa,1,34,35
+2019,559,488,LRA,Lord's Resistance Army,false,"Central African Republic, DR Congo (Zaire)",Africa,11,29,29
+2019,484,130,Government of Afghanistan,Government of Afghanistan,true,Afghanistan,Asia,28,28,34
+2019,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,20,26,75
+2019,530,356,TTP,Taleban Movement of Pakistan,false,Pakistan,Asia,26,26,32
+2019,3855,3176,PCC,First Command of the Capital,false,Brazil,Americas,26,26,27
+2019,13388,5999,UPC,Union for Peace in the Central African Republic,false,Central African Republic,Africa,25,25,25
+2020,506,234,IS,Islamic State,false,"Afghanistan, Austria, Bangladesh, Burkina Faso, Cameroon, Chad, DR Congo (Zaire), Egypt, Iraq, Libya, Mali, Mozambique, Niger, Nigeria, Pakistan, Somalia, South Africa, Syria",Africa; Middle East; Asia; Europe,2136,2483,2656
+2020,699,98,Government of Eritrea,Government of Eritrea,true,Ethiopia,Africa,1289,1522,2134
+2020,15226,7963,"Government of Eritrea, Government of Ethiopia",n/a,true,Ethiopia,Africa,469,546,1158
+2020,474,97,Government of Ethiopia,Government of Ethiopia,true,"Ethiopia, Sudan",Africa,445,512,595
+2020,14745,7463,URDPC,Union of Revolutionaries for the Defense of the Congolese People,false,DR Congo (Zaire),Africa,453,468,582
+2020,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,"Cameroon, Chad, Niger, Nigeria",Africa,268,328,362
+2020,934,410,TPLF,Tigrean People’s Liberation Front,false,Ethiopia,Africa,280,280,528
+2020,454,72,Government of Mali,Government of Mali,true,Mali,Africa,256,257,257
+2020,695,78,Government of Burkina Faso,Government of Burkina Faso,true,Burkina Faso,Africa,175,175,256
+2020,514,303,Taleban,Taleban,false,Afghanistan,Asia,160,174,248
+2020,456,75,Government of Niger,Government of Niger,true,"Mali, Niger",Africa,140,141,212
+2020,13968,6716,JNIM,Group for the Support of Islam and Muslims,false,"Burkina Faso, Mali",Africa,111,140,147
+2020,462,83,Government of Cameroon,Government of Cameroon,true,Cameroon,Africa,128,133,187
+2020,15080,7793,G9,Revolutionary Force G9 Family and Allies (Touch One Touch All),false,Haiti,Americas,130,131,131
+2020,700,100,Government of Mozambique,Government of Mozambique,true,Mozambique,Africa,69,110,143
+2020,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,107,108,114
+2020,604,717,Al-Shabaab,Al-Shabaab,false,"Kenya, Somalia",Africa,72,98,98
+2020,15043,7644,FPIC Chambre noire sanduku,Patriotic and Integrationist Forces of the Congo Chambre noire sanduku.,false,DR Congo (Zaire),Africa,65,92,92
+2020,14605,7332,Ambazonia insurgents,Ambazonia insurgents,false,Cameroon,Africa,87,88,88
+2020,14893,7595,OLA,Oromo Liberation Army,false,Ethiopia,Africa,69,78,97
+2020,14106,6491,NDC-R,Reformed Nduma Defence of Congo,false,DR Congo (Zaire),Africa,72,73,161
+2020,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,72,72,72
+2020,13987,6769,Dozos (Mali),Dozos (Mali),false,Mali,Africa,43,69,71
+2020,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,40,64,82
+2020,3728,3043,CNPSC,National Coalition of the People for the Sovereignty of the Congo,false,DR Congo (Zaire),Africa,55,58,58
+2020,446,17,Government of Colombia,Government of Colombia,true,Colombia,Americas,54,54,54
+2020,14411,7092,Dan na Ambassagou,Hunters who Trust in God,false,Mali,Africa,18,54,54
+2020,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,52,52,58
+2020,715,123,Government of Yemen (North Yemen),Government of North Yemen,true,Yemen (North Yemen),Middle East,32,52,53
+2020,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,38,43,115
+2020,14203,6857,Koglweogo,Koglweogo,false,Burkina Faso,Africa,43,43,44
+2020,15044,7734,Zaire self-defense group,Zaire self-defense group,false,DR Congo (Zaire),Africa,14,39,39
+2020,14208,6920,CMC,Coalition for movements of change,false,DR Congo (Zaire),Africa,38,38,44
+2020,15697,8468,FARC-EMC,Revolutionary Armed Forces of Colombia - Central General Staff,false,Colombia,Americas,38,38,46
+2020,15345,7938,CODECO-BTD,Bon Temple de Dieu,false,DR Congo (Zaire),Africa,20,37,37
+2020,481,116,Government of Iraq,Government of Iraq,true,Iraq,Middle East,24,36,43
+2020,15167,7886,"Delmas 19 gang , Delmas 6 gang, Delmas 95 gang, Forces of Micanor Altes, Nan Barozi gang, Nan Belekou gang, Nan Boston gang, Nan Chabón, Nan Ti Bwa gang, Pilate Base gang, Simon Pele gang","Delmas 19 gang , Delmas 6 gang, Delmas 95 gang, Forces of Micanor Altes, Nan Barozi gang, Nan Belekou gang, Nan Boston gang, Nan Chabon, Nan Ti Bwa gang, Pilate Base gang, Simon Pele gang",false,Haiti,Americas,34,34,34
+2020,569,528,FDLR-FOCA,Democratic Liberation Forces of Rwanda-Abacunzi Fighting Forces,false,DR Congo (Zaire),Africa,13,32,32
+2020,13818,6587,Mayi Mayi Mazembe,Mayi Mayi Mazembe,false,DR Congo (Zaire),Africa,32,32,32
+2020,708,113,Government of South Sudan,Government of South Sudan,true,"DR Congo (Zaire), South Sudan",Africa,29,29,47
+2020,14356,6918,Twiganeho,Twiganeho,false,DR Congo (Zaire),Africa,28,29,29
+2020,14486,7214,EGC,Gaitanista Army of Colombia,false,Colombia,Americas,29,29,57
+2020,709,114,Government of Iran,Government of Iran,true,Iran,Middle East,2,27,53
+2020,495,169,CPP,Communist Party of the Philippines,false,Philippines,Asia,25,25,25
+2020,711,118,Government of Syria,Government of Syria,true,Syria,Middle East,18,25,30
+2021,506,234,IS,Islamic State,false,"Afghanistan, Burkina Faso, Chad, DR Congo (Zaire), Egypt, India, Iraq, Mali, Mozambique, Niger, Nigeria, Pakistan, Syria, Tanzania, Uganda",Asia; Africa; Middle East,3475,3791,4204
+2021,699,98,Government of Eritrea,Government of Eritrea,true,"Ethiopia, Yemen (North Yemen)",Africa; Middle East,1246,1513,1708
+2021,15226,7963,"Government of Eritrea, Government of Ethiopia",n/a,true,Ethiopia,Africa,1239,1440,1931
+2021,474,97,Government of Ethiopia,Government of Ethiopia,true,"Ethiopia, Sudan",Africa,1161,1294,1806
+2021,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,600,600,600
+2021,934,410,TPLF,Tigrean People’s Liberation Front,false,Ethiopia,Africa,475,523,574
+2021,14745,7463,URDPC,Union of Revolutionaries for the Defense of the Congolese People,false,DR Congo (Zaire),Africa,403,410,419
+2021,13968,6716,JNIM,Group for the Support of Islam and Muslims,false,"Burkina Faso, Mali",Africa,286,299,309
+2021,15044,7734,Zaire self-defense group,Zaire self-defense group,false,DR Congo (Zaire),Africa,179,182,182
+2021,514,303,Taleban,Taleban,false,Afghanistan,Asia,152,156,229
+2021,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,100,102,102
+2021,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,"Cameroon, Niger, Nigeria",Africa,97,102,109
+2021,484,130,Government of Afghanistan,Government of Afghanistan,true,Afghanistan,Asia,40,87,319
+2021,604,717,Al-Shabaab,Al-Shabaab,false,"Kenya, Somalia",Africa,85,87,87
+2021,15516,8060,NUG,National Unity Government,false,Myanmar (Burma),Asia,82,82,111
+2021,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,81,81,81
+2021,15208,7870,CPC,Coalition of Patriots for Change,false,Central African Republic,Africa,76,79,122
+2021,700,100,Government of Mozambique,Government of Mozambique,true,Mozambique,Africa,31,70,76
+2021,15080,7793,G9,Revolutionary Force G9 Family and Allies (Touch One Touch All),false,Haiti,Americas,69,69,89
+2021,462,83,Government of Cameroon,Government of Cameroon,true,Cameroon,Africa,52,58,82
+2021,15043,7644,FPIC Chambre noire sanduku,Patriotic and Integrationist Forces of the Congo Chambre noire sanduku.,false,DR Congo (Zaire),Africa,56,57,62
+2021,15697,8468,FARC-EMC,Revolutionary Armed Forces of Colombia - Central General Staff,false,Colombia,Americas,57,57,66
+2021,14605,7332,Ambazonia insurgents,Ambazonia insurgents,false,"Cameroon, Nigeria",Africa,53,53,66
+2021,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,38,52,52
+2021,13388,5999,UPC,Union for Peace in the Central African Republic,false,Central African Republic,Africa,50,50,50
+2021,454,72,Government of Mali,Government of Mali,true,Mali,Africa,34,48,90
+2021,2003,1212,Government of eSwatini (Swaziland),Government of Kingdom of eSwatini (Swaziland),true,Kingdom of eSwatini (Swaziland),Africa,22,48,83
+2021,708,113,Government of South Sudan,Government of South Sudan,true,South Sudan,Africa,46,46,46
+2021,464,86,Government of Central African Republic,Government of Central African Republic,true,Central African Republic,Africa,45,45,54
+2021,1222,772,Comando Vermelho,Red Command,false,Brazil,Americas,43,43,44
+2021,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,39,40,41
+2021,13903,6287,IPOB,Indigenous People of Biafra,false,Nigeria,Africa,17,37,62
+2021,606,744,ELN,National Liberation Army,false,"Colombia, Venezuela",Americas,36,36,36
+2021,695,78,Government of Burkina Faso,Government of Burkina Faso,true,Burkina Faso,Africa,35,35,35
+2021,481,116,Government of Iraq,Government of Iraq,true,Iraq,Middle East,17,34,43
+2021,715,123,Government of Yemen (North Yemen),Government of North Yemen,true,Yemen (North Yemen),Middle East,24,34,36
+2021,446,17,Government of Colombia,Government of Colombia,true,Colombia,Americas,33,33,34
+2021,15379,8058,Bonta Boys,Bonta Boys,false,Nigeria,Africa,33,33,33
+2021,14649,7372,Yan Sakai,Yan Sakai,false,Nigeria,Africa,32,32,37
+2021,14486,7214,EGC,Gaitanista Army of Colombia,false,Colombia,Americas,29,31,40
+2021,15312,7735,"AFP-Gutabara, Ngumino","Alliance of Patriotic Federalists-Gutabara, Ngumino",false,DR Congo (Zaire),Africa,30,30,80
+2021,16023,8803,OLA - Fekade Abdisa faction,Oromo Liberation Army - Fekade Abdisa faction,false,Ethiopia,Africa,29,29,29
+2021,641,10,Government of Mexico,Government of Mexico,true,Mexico,Americas,26,26,26
+2021,709,114,Government of Iran,Government of Iran,true,Iran,Middle East,12,26,38
+2021,496,180,KNU,Karen National Union,false,Myanmar (Burma),Asia,25,25,25
+2021,14893,7595,OLA,Oromo Liberation Army,false,Ethiopia,Africa,25,25,97
+2022,506,234,IS,Islamic State,false,"Afghanistan, Burkina Faso, Cameroon, DR Congo (Zaire), Egypt, Iraq, Mali, Mozambique, Niger, Nigeria, Pakistan, Philippines, Syria",Africa; Middle East; Asia,3289,3809,4717
+2022,453,57,Government of Russia (Soviet Union),Government of Russia (Soviet Union),true,Ukraine,Europe,676,1132,1691
+2022,699,98,Government of Eritrea,Government of Eritrea,true,Ethiopia,Africa,924,974,1418
+2022,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,616,616,662
+2022,14745,7463,URDPC,Union of Revolutionaries for the Defense of the Congolese People,false,DR Congo (Zaire),Africa,557,595,613
+2022,13968,6716,JNIM,Group for the Support of Islam and Muslims,false,"Burkina Faso, Mali, Niger, Togo",Africa,450,510,548
+2022,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,373,378,562
+2022,1952,1160,M23,March 23 Movement,false,DR Congo (Zaire),Africa,252,300,421
+2022,454,72,Government of Mali,Government of Mali,true,Mali,Africa,275,275,303
+2022,15109,7819,FDBC,Defense Force against the Balkanization of Congo,false,DR Congo (Zaire),Africa,247,258,294
+2022,15364,8118,Fano,Fano,false,Ethiopia,Africa,179,237,287
+2022,709,114,Government of Iran,Government of Iran,true,Iran,Middle East,203,211,321
+2022,695,78,Government of Burkina Faso,Government of Burkina Faso,true,Burkina Faso,Africa,196,196,218
+2022,484,130,Government of Afghanistan,Government of Afghanistan,true,Afghanistan,Asia,126,189,242
+2022,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,"Cameroon, Niger, Nigeria",Africa,133,178,201
+2022,15044,7734,Zaire self-defense group,Zaire self-defense group,false,DR Congo (Zaire),Africa,154,154,154
+2022,16775,9630,Los Monos,Los Monos,false,Argentina,Americas,138,138,138
+2022,14605,7332,Ambazonia insurgents,Ambazonia insurgents,false,"Cameroon, Nigeria",Africa,126,130,140
+2022,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,121,121,128
+2022,14893,7595,OLA,Oromo Liberation Army,false,Ethiopia,Africa,117,117,813
+2022,16725,9661,MS-13,Mara Salvatrucha,false,"El Salvador, Guatemala, Honduras",Americas,98,99,99
+2022,708,113,Government of South Sudan,Government of South Sudan,true,"DR Congo (Zaire), South Sudan",Africa,95,95,96
+2022,604,717,Al-Shabaab,Al-Shabaab,false,"Kenya, Somalia",Africa,84,88,88
+2022,15516,8060,NUG,National Unity Government,false,Myanmar (Burma),Asia,86,86,88
+2022,934,410,TPLF,Tigrean People’s Liberation Front,false,Ethiopia,Africa,78,78,98
+2022,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,71,77,93
+2022,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,74,74,74
+2022,472,94,Government of Rwanda,Government of Rwanda,true,DR Congo (Zaire),Africa,58,69,70
+2022,15043,7644,FPIC Chambre noire sanduku,Patriotic and Integrationist Forces of the Congo Chambre noire sanduku.,false,DR Congo (Zaire),Africa,63,63,63
+2022,1222,772,Comando Vermelho,Red Command,false,Brazil,Americas,60,61,61
+2022,14854,7559,ALC,Alliance for the Liberation of Congo,false,DR Congo (Zaire),Africa,61,61,65
+2022,15300,7889,400 Mawozo,400 Mawozo,false,Haiti,Americas,61,61,62
+2022,15208,7870,CPC,Coalition of Patriots for Change,false,Central African Republic,Africa,57,57,57
+2022,15345,7938,CODECO-BTD,Bon Temple de Dieu,false,DR Congo (Zaire),Africa,55,55,55
+2022,15039,7743,"AFP-Gutabara, Ngumino, Twiganeho","Alliance of Patriotic Federalists-Gutabara, Ngumino, Twiganeho",false,DR Congo (Zaire),Africa,54,54,54
+2022,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,46,48,48
+2022,15697,8468,FARC-EMC,Revolutionary Armed Forces of Colombia - Central General Staff,false,Colombia,Americas,48,48,55
+2022,462,83,Government of Cameroon,Government of Cameroon,true,Cameroon,Africa,42,47,58
+2022,15080,7793,G9,Revolutionary Force G9 Family and Allies (Touch One Touch All),false,Haiti,Americas,43,43,43
+2022,14486,7214,EGC,Gaitanista Army of Colombia,false,Colombia,Americas,40,40,51
+2022,471,93,Government of Burundi,Government of Burundi,true,"Burundi, DR Congo (Zaire)",Africa,39,39,45
+2022,464,86,Government of Central African Republic,Government of Central African Republic,true,Central African Republic,Africa,35,35,35
+2022,1224,775,Sinaloa Cartel,Sinaloa Cartel,false,Mexico,Americas,32,33,33
+2022,3855,3176,PCC,First Command of the Capital,false,Brazil,Americas,33,33,34
+2022,606,744,ELN,National Liberation Army,false,"Colombia, Venezuela",Americas,29,29,30
+2022,13734,6009,Los Ardillos,Los Ardillos,false,Mexico,Americas,27,27,27
+2022,715,123,Government of Yemen (North Yemen),Government of North Yemen,true,Yemen (North Yemen),Middle East,17,26,29
+2022,1943,1151,Jalisco Cartel New Generation,Jalisco Cartel New Generation,false,"Ecuador, Mexico",Americas,26,26,26
+2022,15510,8279,Bonde do Maluco,Bonde do Maluco,false,Brazil,Americas,26,26,26
+2022,15713,8478,Comandos de la Frontera,Comandos de la Frontera,false,Colombia,Americas,26,26,27
+2022,15145,7846,"FPIC Chambre noire sanduku, URDPC","Patriotic and Integrationist Forces of the Congo Chambre noire sanduku., Union of Revolutionaries for the Defense of the Congolese People",false,DR Congo (Zaire),Africa,25,25,25
+2022,15718,8485,Mayi Mayi Chini ya Tuna,Mayi Mayi Chini ya Tuna,false,DR Congo (Zaire),Africa,20,25,25
+2023,15913,8635,RSF,Rapid Support Forces,false,Sudan,Africa,2299,2310,3755
+2023,506,234,IS,Islamic State,false,"Afghanistan, Belgium, Burkina Faso, Cameroon, DR Congo (Zaire), France, Iraq, Mali, Mozambique, Niger, Nigeria, Pakistan, Philippines, Somalia, Syria, Uganda",Africa; Middle East; Asia; Europe,1973,2218,2417
+2023,13968,6716,JNIM,Group for the Support of Islam and Muslims,false,"Benin, Burkina Faso, Mali, Niger, Togo",Africa,1040,1064,1163
+2023,14745,7463,URDPC,Union of Revolutionaries for the Defense of the Congolese People,false,DR Congo (Zaire),Africa,733,760,792
+2023,501,209,Hamas,Islamic Resistance Movement,false,Israel,Middle East,673,673,678
+2023,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,593,593,598
+2023,695,78,Government of Burkina Faso,Government of Burkina Faso,true,Burkina Faso,Africa,381,381,533
+2023,453,57,Government of Russia (Soviet Union),Government of Russia (Soviet Union),true,"Georgia, Ukraine",Europe,13,314,417
+2023,15893,8632,Mobondo,Mobondo,false,DR Congo (Zaire),Africa,203,208,212
+2023,454,72,Government of Mali,Government of Mali,true,Mali,Africa,204,204,473
+2023,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,189,190,480
+2023,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,"Cameroon, Chad, Niger, Nigeria",Africa,127,166,186
+2023,1952,1160,M23,March 23 Movement,false,DR Congo (Zaire),Africa,165,166,206
+2023,14486,7214,EGC,Gaitanista Army of Colombia,false,"Colombia, Venezuela",Americas,138,149,169
+2023,14893,7595,OLA,Oromo Liberation Army,false,Ethiopia,Africa,148,148,160
+2023,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,134,136,185
+2023,15364,8118,Fano,Fano,false,Ethiopia,Africa,131,131,147
+2023,14605,7332,Ambazonia insurgents,Ambazonia insurgents,false,"Cameroon, Nigeria",Africa,89,105,107
+2023,472,94,Government of Rwanda,Government of Rwanda,true,DR Congo (Zaire),Africa,78,100,108
+2023,1222,772,Comando Vermelho,Red Command,false,Brazil,Americas,89,90,97
+2023,444,6,Government of Haiti,Government of Haiti,true,Haiti,Americas,84,84,87
+2023,15697,8468,FARC-EMC,Revolutionary Armed Forces of Colombia - Central General Staff,false,Colombia,Americas,76,79,118
+2023,16094,8876,Terre Noire,Terre Noire,false,Haiti,Americas,72,72,72
+2023,15962,8746,"5 Segond, Taliban","5 Segond, Taliban",false,Haiti,Americas,70,70,70
+2023,15979,7849,Grand Ravine,Grand Ravine,false,Haiti,Americas,65,65,65
+2023,15044,7734,Zaire self-defense group,Zaire self-defense group,false,DR Congo (Zaire),Africa,61,61,64
+2023,604,717,Al-Shabaab,Al-Shabaab,false,"Kenya, Somalia",Africa,54,60,61
+2023,16066,8832,VDP,Patriotic Defence Volunteers,false,DR Congo (Zaire),Africa,56,58,62
+2023,16330,9195,Forces of Terwase Akwanza,Forces of Terwase Akwanza,false,Nigeria,Africa,58,58,74
+2023,16081,8104,G-Pep,G-Pep,false,Haiti,Americas,49,49,49
+2023,483,121,Government of Israel,Government of Israel,true,Israel,Middle East,44,46,51
+2023,15043,7644,FPIC Chambre noire sanduku,Patriotic and Integrationist Forces of the Congo Chambre noire sanduku.,false,DR Congo (Zaire),Africa,44,44,44
+2023,484,130,Government of Afghanistan,Government of Afghanistan,true,Afghanistan,Asia,17,43,99
+2023,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,41,43,43
+2023,471,93,Government of Burundi,Government of Burundi,true,"Burundi, DR Congo (Zaire)",Africa,37,39,39
+2023,708,113,Government of South Sudan,Government of South Sudan,true,South Sudan,Africa,1,38,44
+2023,463,84,Government of Nigeria,Government of Nigeria,true,Nigeria,Africa,31,36,52
+2023,606,744,ELN,National Liberation Army,false,"Colombia, Venezuela",Americas,34,34,41
+2023,15699,8469,FARC - Segunda Marquetalia,FARC - Segunda Marquetalia,false,Colombia,Americas,33,34,44
+2023,15510,8279,Bonde do Maluco,Bonde do Maluco,false,Brazil,Americas,32,32,32
+2023,16101,8885,AFC,Congo River Alliance,false,DR Congo (Zaire),Africa,15,32,32
+2023,833,266,OPM,Organization for a Free Papua,false,Indonesia,Asia,28,28,28
+2023,15208,7870,CPC,Coalition of Patriots for Change,false,Central African Republic,Africa,27,28,30
+2023,1943,1151,Jalisco Cartel New Generation,Jalisco Cartel New Generation,false,Mexico,Americas,27,27,27
+2023,462,83,Government of Cameroon,Government of Cameroon,true,Cameroon,Africa,20,25,25
+2023,15844,8586,Bonde dos 40,Group of the 40 thieves,false,Brazil,Americas,25,25,32
+2023,16724,9660,M18,Mara Barrio 18,false,"Guatemala, Honduras",Americas,24,25,28
+2024,506,234,IS,Islamic State,false,"Afghanistan, Burkina Faso, Cameroon, DR Congo (Zaire), Germany, Iran, Iraq, Mali, Mozambique, Niger, Nigeria, Pakistan, Russia (Soviet Union), Syria, Turkey",Africa; Middle East; Asia; Europe,3642,3808,4443
+2024,15913,8635,RSF,Rapid Support Forces,false,Sudan,Africa,1512,1851,1922
+2024,13968,6716,JNIM,Group for the Support of Islam and Muslims,false,"Benin, Burkina Faso, Mali, Niger, Togo",Africa,1106,1396,1859
+2024,695,78,Government of Burkina Faso,Government of Burkina Faso,true,Burkina Faso,Africa,653,795,933
+2024,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,322,725,859
+2024,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,115,465,465
+2024,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,421,421,423
+2024,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,51,353,362
+2024,16265,9067,Viv Ansanm,Viv Ansanm,false,Haiti,Americas,300,347,347
+2024,14745,7463,URDPC,Union of Revolutionaries for the Defense of the Congolese People,false,DR Congo (Zaire),Africa,295,340,371
+2024,16369,9249,"Government of Mali, Government of Russia (Soviet Union)","Government of Mali, Government of Russia (Soviet Union)",true,Mali,Africa,233,299,636
+2024,15364,8118,Fano,Fano,false,Ethiopia,Africa,227,285,310
+2024,16101,8885,AFC,Congo River Alliance,false,DR Congo (Zaire),Africa,228,250,291
+2024,700,100,Government of Mozambique,Government of Mozambique,true,Mozambique,Africa,197,230,297
+2024,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,"Cameroon, Chad, Niger, Nigeria",Africa,169,223,225
+2024,16733,7847,Forces of Micanor Altes,Forces of Micanor Altes,false,Haiti,Americas,207,207,207
+2024,15163,7863,Gran Grif,Gran Grif,false,Haiti,Americas,177,179,200
+2024,453,57,Government of Russia (Soviet Union),Government of Russia (Soviet Union),true,"Central African Republic, Mali, Ukraine",Europe; Africa,134,151,188
+2024,15697,8468,FARC-EMC,Revolutionary Armed Forces of Colombia - Central General Staff,false,Colombia,Americas,90,107,121
+2024,3736,3051,ULA,United League of Arakan,false,Myanmar (Burma),Asia,55,106,205
+2024,14859,7542,BRAS,Baloch National Freedom Movement,false,Pakistan,Asia,31,100,101
+2024,15208,7870,CPC,Coalition of Patriots for Change,false,"Central African Republic, DR Congo (Zaire)",Africa,98,99,100
+2024,14486,7214,EGC,Gaitanista Army of Colombia,false,Colombia,Americas,68,97,119
+2024,604,717,Al-Shabaab,Al-Shabaab,false,"Kenya, Somalia",Africa,90,92,92
+2024,15893,8632,Mobondo,Mobondo,false,DR Congo (Zaire),Africa,86,86,93
+2024,16329,9194,Forces of Ayongou,Forces of Ayongou,false,Nigeria,Africa,19,75,75
+2024,16066,8832,VDP,Patriotic Defence Volunteers,false,DR Congo (Zaire),Africa,70,71,94
+2024,15080,7793,G9,Revolutionary Force G9 Family and Allies (Touch One Touch All),false,Haiti,Americas,66,66,66
+2024,15047,5986,UPLD,Union of Patriots for Liberation and Development,false,DR Congo (Zaire),Africa,25,65,65
+2024,1222,772,Comando Vermelho,Red Command,false,Brazil,Americas,56,60,73
+2024,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,51,54,54
+2024,483,121,Government of Israel,Government of Israel,true,"Israel, Syria",Middle East,53,53,54
+2024,1943,1151,Jalisco Cartel New Generation,Jalisco Cartel New Generation,false,Mexico,Americas,39,53,55
+2024,14893,7595,OLA,Oromo Liberation Army,false,Ethiopia,Africa,47,52,161
+2024,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,48,51,53
+2024,444,6,Government of Haiti,Government of Haiti,true,Haiti,Americas,45,45,47
+2024,16724,9660,M18,Mara Barrio 18,false,"Guatemala, Honduras",Americas,40,45,50
+2024,1224,775,Sinaloa Cartel,Sinaloa Cartel,false,Mexico,Americas,35,44,57
+2024,16103,8633,AAKG,Azande Ani Kpi Gbe,false,Central African Republic,Africa,41,44,44
+2024,484,130,Government of Afghanistan,Government of Afghanistan,true,"Afghanistan, Pakistan",Asia,10,40,82
+2024,708,113,Government of South Sudan,Government of South Sudan,true,South Sudan,Africa,0,39,39
+2024,16462,9363,Force Résistance Chandelle,Force Résistance Chandelle,false,Haiti,Americas,39,39,39
+2024,15044,7734,Zaire self-defense group,Zaire self-defense group,false,DR Congo (Zaire),Africa,33,37,60
+2024,14605,7332,Ambazonia insurgents,Ambazonia insurgents,false,Cameroon,Africa,31,34,34
+2024,16338,9191,EMBF,General Staff of the Blocs and Front,false,Colombia,Americas,30,34,34
+2024,606,744,ELN,National Liberation Army,false,Colombia,Americas,17,30,33
+2024,13987,6769,Dozos (Mali),Dozos (Mali),false,Mali,Africa,30,30,60
+2024,454,72,Government of Mali,Government of Mali,true,Mali,Africa,17,29,33
+2024,569,528,FDLR-FOCA,Democratic Liberation Forces of Rwanda-Abacunzi Fighting Forces,false,DR Congo (Zaire),Africa,7,27,27
+2024,15979,7849,Grand Ravine,Grand Ravine,false,Haiti,Americas,26,27,27
+2024,715,123,Government of Yemen (North Yemen),Government of North Yemen,true,Yemen (North Yemen),Middle East,14,26,47
+2024,731,143,Government of Bangladesh,Government of Bangladesh,true,Bangladesh,Asia,23,26,26
+2024,16282,9083,I don't care,I don't care,false,Papua New Guinea,Asia,25,26,63
+2024,16775,9630,Los Monos,Los Monos,false,Argentina,Americas,26,26,26
+2025,16712,9645,SFA,Sudan Founding Alliance,false,Sudan,Africa,8288,61973,77011
+2025,506,234,IS,Islamic State,false,"Afghanistan, Burkina Faso, Cameroon, DR Congo (Zaire), Iraq, Mali, Mozambique, Niger, Nigeria, Pakistan, Philippines, Syria",Africa; Asia; Middle East,2302,2399,2506
+2025,711,118,Government of Syria,Government of Syria,true,Syria,Middle East,1415,1721,1993
+2025,16101,8885,AFC,Congo River Alliance,false,DR Congo (Zaire),Africa,1070,1390,1583
+2025,470,92,Government of Tanzania,Government of Tanzania,true,Tanzania,Africa,408,1009,2692
+2025,16265,9067,Viv Ansanm,Viv Ansanm,false,Haiti,Americas,923,960,972
+2025,695,78,Government of Burkina Faso,Government of Burkina Faso,true,"Burkina Faso, Mali",Africa,784,784,863
+2025,13968,6716,JNIM,Group for the Support of Islam and Muslims,false,"Benin, Burkina Faso, Mali, Niger",Africa,590,592,875
+2025,474,97,Government of Ethiopia,Government of Ethiopia,true,Ethiopia,Africa,111,574,625
+2025,480,112,Government of Sudan,Government of Sudan,true,Sudan,Africa,389,437,437
+2025,14745,7463,URDPC,Union of Revolutionaries for the Defense of the Congolese People,false,DR Congo (Zaire),Africa,398,425,427
+2025,1850,1051,JAS,People Committed to Propagating the Prophet's Teachings and Jihad,false,"Cameroon, Chad, Nigeria",Africa,293,389,496
+2025,15913,8635,RSF,Rapid Support Forces,false,Sudan,Africa,358,358,591
+2025,16369,9249,"Government of Mali, Government of Russia (Soviet Union)","Government of Mali, Government of Russia (Soviet Union)",true,Mali,Africa,299,322,371
+2025,16564,9449,Military Council for the Liberation of Syria,Military Council for the Liberation of Syria,false,Syria,Middle East,211,211,211
+2025,488,144,Government of Myanmar (Burma),Government of Myanmar (Burma),true,Myanmar (Burma),Asia,204,207,211
+2025,467,89,Government of DR Congo (Zaire),Government of Democratic Republic of the Congo (Zaire),true,DR Congo (Zaire),Africa,71,187,193
+2025,16066,8832,VDP,Patriotic Defence Volunteers,false,DR Congo (Zaire),Africa,75,186,310
+2025,15163,7863,Gran Grif,Gran Grif,false,Haiti,Americas,174,175,177
+2025,15364,8118,Fano,Fano,false,Ethiopia,Africa,102,160,181
+2025,14859,7542,BRAS,Baloch National Freedom Movement,false,Pakistan,Asia,39,158,158
+2025,14486,7214,EGC,Gaitanista Army of Colombia,false,Colombia,Americas,50,110,127
+2025,454,72,Government of Mali,Government of Mali,true,Mali,Africa,88,109,132
+2025,453,57,Government of Russia (Soviet Union),Government of Russia (Soviet Union),true,"Central African Republic, Mali, Russia (Soviet Union), Sudan, Ukraine",Africa; Europe,89,106,108
+2025,700,100,Government of Mozambique,Government of Mozambique,true,Mozambique,Africa,77,96,190
+2025,483,121,Government of Israel,Government of Israel,true,Israel,Middle East,89,91,93
+2025,14893,7595,OLA,Oromo Liberation Army,false,Ethiopia,Africa,90,90,90
+2025,606,744,ELN,National Liberation Army,false,Colombia,Americas,60,81,92
+2025,15697,8468,FARC-EMC,Revolutionary Armed Forces of Colombia - Central General Staff,false,Colombia,Americas,61,74,82
+2025,1222,772,Comando Vermelho,Red Command,false,Brazil,Americas,42,68,72
+2025,15893,8632,Mobondo,Mobondo,false,DR Congo (Zaire),Africa,58,68,71
+2025,471,93,Government of Burundi,Government of Burundi,true,Burundi,Africa,53,62,63
+2025,16382,9110,Forces of Bello Turji,Forces of Bello Turji,false,Nigeria,Africa,48,61,61
+2025,16592,9506,La Coalition,La Coalition,false,Haiti,Americas,55,55,55
+2025,472,94,Government of Rwanda,Government of Rwanda,true,DR Congo (Zaire),Africa,54,54,267
+2025,16373,9156,Forces of Barbaru,Forces of Barbaru,false,Nigeria,Africa,53,53,53
+2025,13903,6287,IPOB,Indigenous People of Biafra,false,Nigeria,Africa,0,50,101
+2025,715,123,Government of Yemen (North Yemen),Government of North Yemen,true,Yemen (North Yemen),Middle East,12,46,51
+2025,16775,9630,Los Monos,Los Monos,false,Argentina,Americas,45,45,45
+2025,14605,7332,Ambazonia insurgents,Ambazonia insurgents,false,Cameroon,Africa,34,44,47
+2025,522,325,Kashmir insurgents,Kashmir insurgents,false,India,Asia,41,43,43
+2025,730,142,Government of Pakistan,Government of Pakistan,true,"Afghanistan, Pakistan",Asia,39,39,56
+2025,499,195,CPI-Maoist,Communist Party of India-Maoist,false,India,Asia,36,38,42
+2025,1224,775,Sinaloa Cartel,Sinaloa Cartel,false,Mexico,Americas,24,37,41
+2025,16625,9132,Forces of Dan Saadiya,Forces of Dan Saadiya,false,Nigeria,Africa,37,37,57
+2025,16813,9771,Saraya Ansar al-Sunna,Saraya Ansar al-Sunna,false,Syria,Middle East,35,35,35
+2025,16103,8633,AAKG,Azande Ani Kpi Gbe,false,Central African Republic,Africa,30,30,30
+2025,1943,1151,Jalisco Cartel New Generation,Jalisco Cartel New Generation,false,Mexico,Americas,13,28,28
+2025,484,130,Government of Afghanistan,Government of Afghanistan,true,"Afghanistan, Iran",Asia; Middle East,18,27,54
+2025,15189,7922,Autodefensas Conquistadoras de la Sierra Nevada,Autodefensas Conquistadoras de la Sierra Nevada,false,Colombia,Americas,17,27,30
+2025,16085,8869,Kokorat sans ras,Kokorat sans ras,false,Haiti,Americas,26,27,27
+2025,16885,8895,Full Force,Full Force,false,Nigeria,Africa,27,27,27
+2025,15044,7734,Zaire self-defense group,Zaire self-defense group,false,DR Congo (Zaire),Africa,23,26,30
+2025,16154,8442,Los Costenos,Los Costenos,false,Colombia,Americas,25,26,28
+2025,16371,9237,Lakurawa,Lakurawa,false,"Niger, Nigeria",Africa,24,26,28
