@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where wars send people</title>
+<meta name="description" content="Fourteen refugee crises, 1989–2025: when refugee numbers peaked, how far people got, and whether the numbers came down.">
+<meta property="og:title" content="Where wars send people"><meta property="og:description" content="Fourteen refugee crises, 1989–2025: when refugee numbers peaked, how far people got, and whether the numbers came down."><meta property="og:type" content="website"><meta property="og:url" content="https://nishantchetia.github.io/where-wars-send-people/"><meta property="og:image" content="https://nishantchetia.github.io/where-wars-send-people/docs/social.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23120f1b'/%3E%3Ccircle cx='13' cy='17' r='8' fill='%233a93f0'/%3E%3Ccircle cx='25' cy='10' r='4' fill='%23f0703a'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--bg:#120f1b;--ink:#f4f1f8;--mut:#b1aabd;--line:#2d2839;--sel:#231d35;--near:#3a93f0;--far:#f0703a;--dead:#9d95a8;--deep:#0c0a13}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(115deg,var(--bg) 45%,#1c162d) var(--bg);color:var(--ink);font:14px/1.4 Inter,system-ui,sans-serif;display:flex;flex-direction:column;height:100vh;min-height:600px;padding:14px 22px 8px;overflow-x:clip}
+h1,h2{font-family:Spectral,Georgia,serif;font-weight:500;margin:0;line-height:1.08}
+h1{font-size:40px;letter-spacing:-.01em;grid-column:1/-1}h2{font-size:25px}p{margin:0}
+button,select{font:inherit;color:var(--ink);background:#1b1628;border:1px solid #453e58;border-radius:6px;padding:5px 10px;min-height:32px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:2px solid var(--near);outline-offset:2px}
+header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 28px;align-items:end;padding-bottom:9px;border-bottom:1px solid #4a4360}
+header p{font-size:15px;color:var(--mut);margin-top:5px;max-width:98ch}
+.ctl{display:flex;gap:14px;flex:none;align-items:end}.ctl label,.grp{font-size:13px;color:var(--mut)}.ctl select{display:block}
+.grp>span{display:block}.seg{display:flex}.seg button{border-radius:0;margin-left:-1px}.seg button:first-child{border-radius:6px 0 0 6px}.seg button:last-child{border-radius:0 6px 6px 0}
+main{flex:1;display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:26px;min-height:0;padding-top:8px}
+section{display:flex;flex-direction:column;min-height:0}
+.key{display:flex;flex-wrap:wrap;gap:3px 16px;font-size:13px;color:var(--mut)}.key svg{vertical-align:-2px;margin-right:5px}
+svg.v{flex:1;width:100%;min-height:0;display:block;touch-action:pan-y}
+text{fill:var(--ink);font-size:13px}.m{fill:var(--mut)}.s{font-size:12px}.b{font-weight:600}
+.row{cursor:pointer}.row .bg{fill:transparent}.row.on .bg{fill:var(--sel)}.row:hover .bg{fill:var(--sel)}
+.near{fill:var(--near)}.far{fill:var(--far)}.dead{fill:var(--dead)}
+.lag{stroke:var(--ink);stroke-width:3;stroke-linecap:round}.base{stroke:var(--line)}.halo{paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
+#ev{display:flex;gap:6px;margin:2px 0 0;flex-wrap:wrap}#ev button{flex:1 1 0;text-align:left;line-height:1.25;padding:5px 9px;font-size:13px;color:var(--mut);transition:background .25s,color .25s}#ev b{display:block;color:var(--ink);font-weight:600}
+#ev button.now{background:var(--ink);color:#38324a;border-color:var(--ink)}#ev button.now b{color:var(--deep)}
+.time{display:flex;gap:10px;align-items:center;margin:8px 0 6px}.time input{flex:1;accent-color:var(--ink)}
+#yl{font:500 27px/1 Spectral,Georgia,serif;width:60px;text-align:right}.fig{display:flex;gap:22px;margin:7px 0 0}.fig b{display:block;font-size:21px;font-weight:600;line-height:1.15}.fig div{font-size:13px;color:var(--mut)}.fig b{color:var(--ink)}
+.hint,#say{font-size:13px;color:var(--mut);margin-top:3px}.hint b{color:var(--ink);font-weight:600}#say{color:var(--ink);font-size:14px;min-height:40px}.top{display:flex;justify-content:space-between;gap:10px;align-items:start}
+#tbl{flex:1;overflow:auto;min-height:0}table{border-collapse:collapse;width:100%}td,th{text-align:right;padding:3px 6px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left}th{font-weight:500;color:var(--mut);position:sticky;top:0;background:var(--bg)}
+footer{font-size:12px;color:var(--mut);padding-top:5px;line-height:1.35}footer a{color:inherit}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--deep);padding:7px 10px;border-radius:6px;font-size:13px;opacity:0;max-width:260px;z-index:9}
+[hidden]{display:none!important}
+@media(max-width:1000px){body{height:auto;padding:14px 14px 20px}main{grid-template-columns:minmax(0,1fr)}header{grid-template-columns:minmax(0,1fr);gap:10px}.ctl{flex-wrap:wrap}#main{height:760px;flex:none}#swarm,#tbl{height:380px;flex:none}}
+@media(max-width:600px){h1{font-size:28px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>/*FONTS*/</style></head><body>
+<header><h1>Refugee numbers often peak years after the killing does</h1>
+<p id="lede"></p>
+<div class="ctl"><label>Sort crises by<select id="sort"><option value="dk">Deadliest year</option><option value="lag">Lag to refugee peak</option><option value="size">Most refugees</option><option value="share">Share in neighbouring countries</option><option value="left">Still abroad in 2025</option></select></label>
+<div class="grp"><span>Time axis</span><div class="seg" id="align"><button data-v="0" aria-pressed="true">Calendar</button><button data-v="1" aria-pressed="false">Years from deadliest</button></div></div>
+<div class="grp"><span>Row scale</span><div class="seg" id="scale"><button data-v="0" aria-pressed="true">Own peak</button><button data-v="1" aria-pressed="false">Same for all</button></div></div></div></header>
+<main><section aria-label="Timelines of fourteen crises">
+<div class="key"><span><svg width="12" height="12"><rect class="near" width="12" height="12"/></svg>Refugees next door</span><span><svg width="12" height="12"><rect class="far" width="12" height="12"/></svg>Refugees further away</span><span><svg width="12" height="12"><rect class="dead" width="12" height="12"/></svg>Deaths, hanging below</span><span><svg width="34" height="12"><line class="lag" x1="5" x2="29" y1="6" y2="6"/><circle cx="5" cy="6" r="4.5" fill="var(--ink)"/><circle cx="29" cy="6" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/></svg>Lag from deadliest year to refugee peak</span></div><p class="hint"><b>Click a crisis</b> to see where its refugees went. <span id="hint"></span></p>
+<svg class="v" id="main"></svg></section>
+<section aria-label="Destinations of the selected crisis"><div class="top"><h2 id="who"></h2><button id="view" aria-pressed="false">Show table</button></div>
+<p id="say"></p><div class="fig" id="fig"></div>
+<div class="time"><button id="play">Play</button><input type="range" id="yr" min="1989" max="2025" aria-label="Year"><b id="yl"></b></div><div id="ev" aria-label="Key moments"></div>
+<svg class="v" id="swarm"></svg><div id="tbl" hidden></div></section></main>
+<footer>Refugees: UNHCR year-end stocks (refugees package 2026.6.1), excluding asylum-seekers, people displaced inside their own country and Palestine refugees under UNRWA. Deaths: UCDP v26.1 best estimates of battle, one-sided and non-state violence. Crises: origins whose refugee peak passed 600,000 after 1992. Deadliest year is the worst in the decade up to the refugee peak, so a lag can't be negative. Afghanistan’s 2022–23 jump partly reflects new population estimates in Iran and Pakistan. Up to 57k deaths by actors UCDP lists across several countries could not be placed. UNHCR and UCDP data: CC BY 4.0; capitals: Natural Earth.</footer>
+<div id="tip" role="status"></div>
+<script>/*D3*/</script>
+<script>
+{
+const DATA=/*DATA*/;
+const Y0=DATA.y0,Y1=DATA.y1,YS=d3.range(Y0,Y1+1),O=DATA.o,$=i=>document.getElementById(i);
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const fmt=v=>v>=1e6?(v/1e6).toFixed(1)+'M':v>=1e4?Math.round(v/1e3)+'k':v>=1e3?(v/1e3).toFixed(1)+'k':String(v);
+const full=d3.format(','),pct=v=>v>0&&v<.01?'<1%':Math.round(v*100)+'%';
+O.forEach(o=>{o.peak=o.all[o.pk];o.dmax=d3.max(o.d);o.lag=o.pk-o.dk;o.left=o.all.at(-1)/o.peak;o.share=o.near[o.pk]/o.peak;
+  o.dest.forEach(q=>q.at=k=>q.v[k-q.s]||0)});
+const EV={AFG:[[1992,'Kabul falls to the mujahideen'],[2001,'US-led invasion'],[2021,'Taliban return to power']],BDI:[[1993,'President Ndadaye assassinated'],[2000,'Arusha peace accord'],[2015,'Third-term crisis']],BIH:[[1992,'War begins'],[1995,'Srebrenica, then the Dayton peace']],CAF:[[2013,'Séléka rebels seize Bangui'],[2014,'UN peacekeepers deploy'],[2019,'Peace deal with 14 armed groups']],COD:[[1996,'First Congo War'],[1998,'Second Congo War'],[2025,'M23 rebels take Goma']],IRQ:[[1991,'Gulf War'],[2003,'US-led invasion'],[2014,'Islamic State takes Mosul']],LBR:[[1990,'War reaches Monrovia'],[1997,'Charles Taylor elected'],[2003,'Second war ends']],MMR:[[2017,'Rohingya driven into Bangladesh'],[2021,'Military coup']],RWA:[[1994,'Genocide against the Tutsi'],[1996,'Mass return from Zaire']],SDN:[[2003,'War in Darfur'],[2011,'South Sudan secedes'],[2023,'Army and RSF go to war']],SOM:[[1991,'The state collapses'],[2006,'Ethiopia intervenes'],[2011,'Famine declared']],SSD:[[2011,'Independence'],[2013,'Civil war begins'],[2018,'Peace deal']],SYR:[[2011,'Uprising begins'],[2015,'Russia intervenes'],[2024,'Assad falls']],UKR:[[2014,'Crimea annexed, war in Donbas'],[2022,'Full-scale Russian invasion']]};
+let run=null;                      // the running sweep, or null
+const S={iso:'SYR',year:2021,hover:null,sort:'dk',align:0,scale:0,table:false};
+const later=O.filter(o=>o.lag>0).length,pool=d3.sum(O,o=>o.near[o.pk])/d3.sum(O,o=>o.peak);
+$('lede').textContent=`That happened in ${later} of these ${O.length} crises, with a lag of up to ${d3.max(O,o=>o.lag)} years. At the peaks, ${pct(pool)} of refugees were in a country next door.`;
+const sel=()=>O.find(o=>o.iso===S.iso),yr=()=>S.hover??S.year;
+const order={dk:(a,b)=>a.dk-b.dk||a.pk-b.pk,lag:(a,b)=>b.lag-a.lag||a.dk-b.dk,size:(a,b)=>b.peak-a.peak,share:(a,b)=>b.share-a.share,left:(a,b)=>b.left-a.left};
+/* ---------- left: mirrored timelines ---------- */
+const svg=d3.select('#main'),axisG=svg.append('g'),rowsG=svg.append('g'),cross=svg.append('g').style('pointer-events','none');
+const DCAP=110000,RMAX=d3.max(O,o=>o.peak);
+svg.append('clipPath').attr('id','cp').append('rect');
+const defs=svg.append('defs');for(const [id,c] of[['gn','--near'],['gf','--far']]){const g=defs.append('linearGradient').attr('id',id).attr('x1',0).attr('x2',0).attr('y1',0).attr('y2',1);g.append('stop').attr('offset',0).style('stop-color',`var(${c})`);g.append('stop').attr('offset',1).style('stop-color',`color-mix(in srgb,var(${c}) 78%,var(--bg))`)}
+let G={};
+const rows=rowsG.selectAll('g.row').data(O,o=>o.iso).join(e=>{const g=e.append('g').attr('class','row').attr('tabindex',0).attr('role','button').attr('aria-label',o=>o.name);
+  g.append('rect').attr('class','bg');g.append('text').attr('class','n b');g.append('text').attr('class','p m s');
+  const c=g.append('g').attr('clip-path','url(#cp)').append('g').attr('class','c');
+  c.append('path').attr('class','near').style('fill','url(#gn)');c.append('path').attr('class','far').style('fill','url(#gf)');c.append('g').attr('class','bars');c.append('text').attr('class','cut s halo');
+  c.append('line').attr('class','base');const q=c.append('g').attr('class','lg');q.append('line').attr('class','lag');q.append('circle').attr('class','d');q.append('circle').attr('class','k');
+  g.append('text').attr('class','l1');g.append('text').attr('class','l2');g.append('text').attr('class','l3');g.append('rect').attr('class','lb');g.append('rect').attr('class','lf');return g});
+function geom(){const W=svg.node().clientWidth,H=svg.node().clientHeight,L=W<560?104:148,R=W<560?0:212,T=36,B=22;
+  const dom=S.align?[-15,32]:[Y0-.5,Y1+.5];
+  G={W,H,L,R,T,B,h:(H-T-B)/O.length,x:d3.scaleLinear(dom,[L,W-R-8]),up:.60,dn:.27}}
+const xv=(o,k)=>G.x(S.align?k-o.dk:Y0+k);
+function draw(anim){geom();const {W,H,L,R,T,h,x}=G,base=h*.66,t=anim&&!still?svg.transition().duration(700):svg.transition().duration(0);
+  if(W<50)return;
+  const list=[...O].sort(order[S.sort]),pos=new Map(list.map((o,i)=>[o.iso,T+i*h]));
+  svg.select('#cp rect').attr('x',L-6).attr('y',-4).attr('width',run?Math.max(0,xv(sel(),run.t)-L+6):W-R-L+4).attr('height',h+8);
+  const ticks=S.align?d3.range(-15,33,5):d3.range(1990,2026,5);
+  axisG.selectAll('line').data(ticks).join('line').attr('x1',x).attr('x2',x).attr('y1',T).attr('y2',H-G.B).attr('stroke','var(--line)').attr('stroke-width',d=>S.align&&d===0?2:1);
+  axisG.selectAll('text.t').data(ticks).join('text').attr('class','t m s').attr('x',x).attr('y',H-6).attr('text-anchor','middle').text(d=>S.align?(d>0?'+'+d:d===0?'Deadliest':'\u2212'+-d):d);
+  const hd=R?[[W-R+34,'Lag',''],[W-R+100,'Fell to half','after peak'],[W-26,'2025 total','as % of peak']]:[];
+  axisG.selectAll('text.h').data(hd.flatMap(d=>d[2]?[[d[0],15,d[1]],[d[0],29,d[2]]]:[[d[0],29,d[1]]])).join('text').attr('class','h m s').attr('x',d=>d[0]).attr('y',d=>d[1]).attr('text-anchor',d=>d[0]>W-60?'end':'middle').text(d=>d[2]).filter(d=>d[0]>W-60).attr('x',W-2);
+  axisG.selectAll('text.q').data(h<32?[]:[[15,'Peak refugees'],[29,'and worst-year deaths']]).join('text').attr('class','q m s').attr('x',4).attr('y',d=>d[0]).text(d=>d[1]);
+  rows.classed('on',o=>o.iso===S.iso).transition(t).attr('transform',o=>`translate(0,${pos.get(o.iso)})`);
+  rows.select('.bg').attr('width',W).attr('height',h);
+  rows.select('.n').attr('x',4).attr('y',h<32?h*.5+5:h*.5-2).text(o=>o.name);
+  rows.select('.p').style('display',h<32?'none':null).attr('x',4).attr('y',h*.5+13).text(o=>`${fmt(o.peak)} · ${fmt(o.dmax)} deaths`);
+  const y=o=>d3.scaleLinear([0,S.scale?RMAX:o.peak],[0,h*G.up]),dy=o=>d3.scaleLinear([0,S.scale?DCAP:o.dmax],[0,h*G.dn]).clamp(true);
+  const bw=Math.max(2,(x(1)-x(0))-1.5);
+  rows.each(function(o){const g=d3.select(this),Y=y(o),D=dy(o),a=(f0,f1)=>d3.area().x((_,k)=>xv(o,k)).y0((_,k)=>base-Y(f0(k))).y1((_,k)=>base-Y(f1(k))).curve(d3.curveMonotoneX)(YS);
+    g.select('path.near').transition(t).attr('d',a(()=>0,k=>o.near[k]));g.select('path.far').transition(t).attr('d',a(k=>o.near[k],k=>o.all[k]));
+    g.select('.bars').selectAll('rect').data(o.d).join('rect').attr('class','dead').transition(t).attr('x',(_,k)=>xv(o,k)-bw/2).attr('y',base+2.5).attr('width',bw).attr('height',v=>v?Math.max(.8,D(v)):0);
+    const over=S.scale&&o.dmax>DCAP;g.select('.cut').attr('x',xv(o,o.d.indexOf(o.dmax))+bw).attr('y',base+h*G.dn).text(over?`off the scale: ${fmt(o.dmax)}`:'');
+    g.select('.base').attr('x1',L).attr('x2',W-R-8).attr('y1',base).attr('y2',base);
+    g.select('.lag').transition(t).attr('x1',xv(o,o.dk)).attr('x2',xv(o,o.pk)).attr('y1',base).attr('y2',base);
+    g.select('.d').attr('fill','var(--ink)').transition(t).attr('cx',xv(o,o.dk)).attr('cy',base).attr('r',4.5);
+    g.select('.k').attr('fill','var(--bg)').attr('stroke','var(--ink)').attr('stroke-width',2).transition(t).attr('cx',xv(o,o.pk)).attr('cy',base).attr('r',o.lag?4:2)});
+  const m=h*.5+5,sh=R?null:'none';
+  rows.select('.l1').style('display',sh).attr('x',W-R+34).attr('y',m).attr('text-anchor','middle').attr('class','l1 b').text(o=>o.lag?`${o.lag} yr`:'0');
+  rows.select('.l2').style('display',sh).attr('x',W-R+100).attr('y',m).attr('text-anchor','middle').attr('class',o=>'l2'+(o.half?'':' m')).text(o=>o.half?`${o.half-o.pk} yr`:o.pk===YS.length-1?'at peak':'not yet');
+  rows.select('.l3').style('display',sh).attr('x',W-2).attr('y',m).attr('text-anchor','end').text(o=>pct(o.left));
+  rows.select('.lb').style('display',sh).attr('x',W-70).attr('y',m-9).attr('width',30).attr('height',8).attr('fill','var(--line)');
+  rows.select('.lf').style('display',sh).attr('x',W-70).attr('y',m-9).attr('width',o=>30*o.left).attr('height',8).attr('fill','var(--ink)');
+  $('hint').textContent=S.scale?'All rows share one scale, so sizes compare; deaths are cut off at 110k.':'Each row is scaled to its own peaks, given under its name, so compare timing, not height.';
+  crosshair()}
+function crosshair(){const o=sel(),k=run?run.t:yr()-Y0,X=xv(o,k);cross.selectAll('*').remove();if(!(X>=G.L-4&&X<=G.W-G.R))return;
+  cross.append('line').attr('x1',X).attr('x2',X).attr('y1',G.T-3).attr('y2',G.H-G.B).attr('stroke','var(--ink)').attr('stroke-dasharray','2 3');
+  cross.append('text').attr('class','b halo').attr('x',X).attr('y',G.T-7).attr('text-anchor','middle').text(yr())}
+function yearAt(o,px){const v=G.x.invert(px);return Math.max(Y0,Math.min(Y1,Math.round(S.align?v+o.dk+Y0:v)))}
+const tip=$('tip'),show=(e,h)=>{tip.innerHTML=h;tip.style.opacity=1;const w=tip.offsetWidth,q=tip.offsetHeight;tip.style.left=Math.min(innerWidth-w-8,e.clientX+14)+'px';tip.style.top=Math.max(8,Math.min(innerHeight-q-8,e.clientY+14))+'px'},hide=()=>tip.style.opacity=0;
+rows.on('pointermove',(e,o)=>{const px=d3.pointer(e,svg.node())[0];if(px<G.L||px>G.W-G.R)return hide();const y=yearAt(o,px),k=y-Y0;
+    show(e,`<b>${o.name}, ${y}</b><br>${full(o.all[k])} refugees abroad<br>${o.all[k]?pct(o.near[k]/o.all[k]):'0%'} in neighbouring countries<br>${full(o.d[k])} deaths (range ${full(o.lo[k])}–${full(o.hi[k])})`);
+    if(!run&&o.iso===S.iso&&S.hover!==y){S.hover=y;crosshair();side()}})
+  .on('pointerleave',()=>{hide();if(S.hover!==null){S.hover=null;crosshair();side()}})
+  .on('click',(e,o)=>{stop();const px=d3.pointer(e,svg.node())[0];S.year=px>=G.L&&px<=G.W-G.R?yearAt(o,px):Y0+o.pk;S.iso=o.iso;S.hover=null;rows.classed('on',r=>r.iso===S.iso);crosshair();side()})
+  .on('keydown',(e,o)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();stop();S.iso=o.iso;S.year=Y0+o.pk;rows.classed('on',r=>r.iso===S.iso);crosshair();side()}});
+/* ---------- right: how far they got ---------- */
+const sw=d3.select('#swarm'),sAx=sw.append('g'),sB=sw.append('g'),sL=sw.append('g').style('pointer-events','none');
+function pack(list,mid,top,bot){const P=[];for(const c of list){const goal=c.goal??mid,ys=[goal,mid];for(const q of P){const dx=c.x-q.x,R=c.r+q.r+1.5;if(Math.abs(dx)<R){const u=Math.sqrt(R*R-dx*dx);ys.push(q.y-u,q.y+u)}}
+  ys.sort((a,b)=>Math.abs(a-goal)-Math.abs(b-goal));
+  c.y=ys.find(y=>y-c.r>=top&&y+c.r<=bot&&P.every(q=>(c.x-q.x)**2+(y-q.y)**2>=(c.r+q.r+1.4)**2))??null;if(c.y===null)return null;P.push(c)}return P}
+const fit={};
+function radius(o,x,top,bot,W){const key=[o.iso,W,bot].join();if(fit[key])return fit[key];   /* one size scale per crisis: the largest at which every year fits */
+  const vm=d3.max(o.dest,q=>d3.max(q.v));let R=Math.min(W*.17,(bot-top)*.24);
+  /* The peak year is packed first; other years keep each host as near as possible to that seat, so circles grow in place. */
+  for(;R>8;R*=.94){const r=d3.scaleSqrt([0,vm],[0,R]),mid=(top+bot)/2,seat={},go=k=>{const L=place(o,k,x,r,seat);return L.every(c=>c.x-c.r>=0)&&pack(L,mid,top,bot)};
+    const pk=go(o.pk);if(!pk)continue;pk.forEach(c=>seat[c.q.c]=c.y);
+    if(YS.every((_,k)=>go(k)))return fit[key]={r,seat}}
+  return fit[key]={r:d3.scaleSqrt([0,vm],[0,8]),seat:{}}}
+function place(o,k,x,r,seat){return o.dest.map(q=>({q,v:q.at(k),m:q.m??=d3.max(q.v)})).filter(d=>d.v).sort((a,b)=>b.m-a.m).map(d=>{const R=Math.max(1.6,r(d.v));return{...d,r:R,x:x(d.q.km),goal:seat[d.q.c]}})}
+function side(){const o=sel(),Y=yr(),k=Y-Y0,all=o.all[k],near=o.near[k];
+  $('who').textContent=`${o.name}: how far refugees got`;$('yl').textContent=Y;$('yr').value=Y;
+  const worst=o.d[o.dk]===o.dmax?'the deadliest year':'that decade’s deadliest year';
+  const ab=o.half?`They fell to half within ${o.half-o.pk} ${o.half-o.pk>1?'years':'year'}`:o.pk===YS.length-1?'They have not started to fall':'They have not yet fallen to half';
+  $('say').textContent=(o.lag?`Refugee numbers peaked in ${Y0+o.pk}, ${o.lag} ${o.lag>1?'years':'year'} after ${worst}.`:`Refugee numbers peaked in ${Y0+o.pk}, also ${worst}.`)+` ${ab}${o.pk===YS.length-1?'.':`; the 2025 total is ${pct(o.left)} of the peak.`}`;
+  $('fig').innerHTML=`<div><b>${fmt(all)}</b>refugees abroad</div><div><b>${all?pct(near/all):'–'}</b>in neighbouring countries</div><div><b>${fmt(o.d[k])}</b>deaths in ${Y}</div>`;
+  if($('ev').dataset.iso!==o.iso){$('ev').dataset.iso=o.iso;$('ev').innerHTML=EV[o.iso].map(([y,s])=>`<button data-y="${y}"><b>${y}</b>${s}</button>`).join('')}
+  for(const b of $('ev').children)b.classList.toggle('now',+b.dataset.y===Y);
+  const D=o.dest.map(q=>({q,v:q.at(k)})).filter(d=>d.v).sort((a,b)=>b.v-a.v);
+  $('tbl').innerHTML=`<table><thead><tr><th>Host country</th><th>Refugees</th><th>Distance, km</th><th>Neighbour</th></tr></thead><tbody>${D.map(d=>`<tr><td>${d.q.n}</td><td>${full(d.v)}</td><td>${full(d.q.km)}</td><td>${d.q.nb?'yes':'no'}</td></tr>`).join('')}</tbody></table>`;
+  const W=sw.node().clientWidth,H=sw.node().clientHeight;if(W<50||S.table)return;
+  const x=d3.scaleSqrt([0,17500],[Math.min(46,W*.1),W-14]),top=22,bot=H-38,mid=(top+bot)/2,vm=d3.max(o.dest,q=>d3.max(q.v)),{r,seat}=radius(o,x,top,bot,W);
+  const tk=[0,250,1000,2500,5000,10000,15000];
+  sAx.selectAll('line').data(tk).join('line').attr('x1',x).attr('x2',x).attr('y1',top).attr('y2',bot+6).attr('stroke','var(--line)');
+  sAx.selectAll('text.t').data(tk).join('text').attr('class','t m s').attr('x',x).attr('y',bot+19).attr('text-anchor','middle').text(d=>full(d));
+  sAx.selectAll('circle.o').data([0]).join('circle').attr('class','o').attr('cx',x(0)).attr('cy',mid).attr('r',5).attr('fill','var(--ink)').attr('stroke','var(--ink)').attr('stroke-opacity',.25).attr('stroke-width',9);
+  sAx.selectAll('text.o').data([0]).join('text').attr('class','o s b').attr('x',x(0)).attr('y',top-7).attr('text-anchor','middle').text('Home');
+  sAx.selectAll('text.c').data([0]).join('text').attr('class','c m s').attr('x',W/2).attr('y',H-4).attr('text-anchor','middle').text('Distance from home, km (capital to capital, scale stretched near home)');
+  sAx.selectAll('text.z').data([0]).join('text').attr('class','z m s').attr('x',W-2).attr('y',12).attr('text-anchor','end').text(`Circle area = refugees. Largest ever: ${fmt(vm)}`);
+  const P=pack(place(o,k,x,r,seat),mid,top,bot)||[],t=sw.transition().duration(still||S.hover!==null?0:run?run.ms*1.6:420).ease(d3.easeCubicOut);
+  sB.selectAll('circle').data(P,d=>d.q.c).join(e=>e.append('circle').attr('cx',x(0)).attr('cy',mid).attr('r',0),u=>u,z=>z.transition().duration(still?0:300).attr('cx',x(0)).attr('cy',mid).attr('r',0).remove()).attr('class',d=>d.q.nb?'near':'far')
+    .on('pointermove',(e,d)=>show(e,`<b>${d.q.n}</b><br>${full(d.v)} refugees (${pct(d.v/all)})<br>${full(d.q.km)} km between capitals${d.q.nb?', shares a border':''}`)).on('pointerleave',hide)
+    .transition(t).attr('cx',d=>d.x).attr('cy',d=>d.y).attr('r',d=>d.r);
+  /* labels: inside big circles, otherwise beside, only where there is room */
+  const boxes=[],labs=[],hit=(b,self)=>boxes.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1])||P.some(c=>c!==self&&b[0]<c.x+c.r&&b[2]>c.x-c.r&&b[1]<c.y+c.r&&b[3]>c.y-c.r);
+  for(const c of [...P].sort((a,b)=>b.v-a.v).slice(0,14).filter(c=>c.v>=all*.005)){const w=c.q.n.length*6.7+4;if(w<c.r*1.9){labs.push({c,x:c.x,y:c.y-2,a:'middle',v:1,i:1});continue}
+    const opts=[[c.x+c.r+4,c.y+4,'start'],[c.x-c.r-4,c.y+4,'end'],[c.x,c.y-c.r-5,'middle'],[c.x,c.y+c.r+14,'middle']];
+    for(const [X,Yy,a] of opts){const l=a==='start'?X:a==='end'?X-w:X-w/2,b=[l,Yy-11,l+w,Yy+4];if(b[0]<0||b[2]>W||b[1]<top-6||b[3]>bot+2||hit(b,c))continue;boxes.push(b);labs.push({c,x:X,y:Yy,a});break}}
+  const L=sL.selectAll('text').data(labs,d=>d.c.q.c).join('text').attr('text-anchor',d=>d.a).attr('class',d=>d.i?'b':'halo').style('fill',d=>d.i?(1?'#0c0a13':''):null);
+  L.each(function(d){const e=d3.select(this);e.text(null);e.append('tspan').attr('x',d.x).attr('y',d.y).text(d.c.q.n);if(d.v)e.append('tspan').attr('x',d.x).attr('y',d.y+16).text(fmt(d.c.v))});
+}
+/* ---------- controls ---------- */
+/* Playing sweeps the years from left to right and hides the future; the lags are drawn when it ends. */
+const extras='.l1,.l2,.l3,.lb,.lf';
+function stop(){if(!run)return;const full=run.t>=YS.length-1.01,intro=run.intro;run.timer.stop();run=null;$('play').textContent='Play';
+  if(intro){S.year=Y0+sel().pk;rows.selectAll(extras).transition().duration(still?0:600).style('opacity',1)}
+  svg.select('#cp rect').transition().duration(full||still?0:500).attr('width',G.W-G.R-G.L+4);
+  rows.select('.lg').style('opacity',1);
+  rows.each(function(o){const g=d3.select(this),i=[...O].sort(order[S.sort]).indexOf(o),T=()=>svg.transition().delay(still?0:120+i*55).duration(still?0:650);
+    g.select('.d').attr('r',0).transition(T()).attr('r',4.5);
+    g.select('.lag').attr('x2',xv(o,o.dk)).transition(T()).attr('x2',xv(o,o.pk));
+    g.select('.k').attr('cx',xv(o,o.dk)).attr('r',0).transition(T()).attr('cx',xv(o,o.pk)).attr('r',o.lag?4:2)});
+  crosshair();side()}
+function sweep(from,ms,intro){stop();S.hover=null;S.year=from;run={t:from-Y0,ms,intro};$('play').textContent='Pause';rows.select('.lg').style('opacity',0);if(intro)rows.selectAll(extras).style('opacity',0);crosshair();side();
+  run.timer=d3.timer(e=>{run.t=Math.min(YS.length-1,from-Y0+e/ms);svg.select('#cp rect').attr('width',Math.max(0,xv(sel(),run.t)-G.L+6+(run.t>=YS.length-1?20:0)));
+    const y=Y0+Math.floor(run.t);if(y!==S.year){S.year=y;side()}crosshair();if(run.t>=YS.length-1)stop()})}
+$('play').onclick=()=>run?stop():sweep(S.year>=Y1?Y0:S.year,300);
+$('ev').onclick=e=>{const b=e.target.closest('button');if(!b)return;stop();S.hover=null;S.year=+b.dataset.y;crosshair();side()};
+$('yr').oninput=e=>{stop();S.hover=null;S.year=+e.target.value;crosshair();side()};
+$('sort').onchange=e=>{stop();S.sort=e.target.value;draw(true)};
+for(const id of['align','scale'])$(id).onclick=e=>{const b=e.target.closest('button');if(!b)return;stop();S[id]=+b.dataset.v;for(const q of $(id).children)q.setAttribute('aria-pressed',q===b);draw(true)};
+$('view').onclick=()=>{S.table=!S.table;$('view').setAttribute('aria-pressed',S.table);$('view').textContent=S.table?'Show chart':'Show table';$('tbl').hidden=!S.table;$('swarm').style.display=S.table?'none':'';side()};
+addEventListener('pointerdown',e=>{if(run?.intro&&e.target.id!=='play')stop()},true);
+const ro=new ResizeObserver(()=>{draw();side()});ro.observe(svg.node());ro.observe(sw.node());draw();side();
+if(!still&&innerWidth>1000)sweep(Y0,175,true);        // opening: 37 years in about six seconds; any click ends it
+}
+</script></body></html>
